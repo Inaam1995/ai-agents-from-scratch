@@ -1,0 +1,32 @@
+[
+ {
+  "id": "sale",
+  "from": "Marcus",
+  "rule": "A sale item comes back like any other: yes, to his card, and he pays the postage",
+  "text": "Subject: Refund for the throw\n\nHi, I bought the wool throw in your sale (order #1187) and it came on Friday. In the photos it looked rust coloured, but in my living room it's a lot brighter than I pictured and it doesn't go with anything. It's still folded in the bag it came in.\n\nCan I send it back and get the money back on my card? Let me know what I need to do.\n\nMarcus"
+ },
+ {
+  "id": "express",
+  "from": "Hannah",
+  "rule": "The refund covers the standard delivery charge, not the extra for express",
+  "text": "Subject: return?\n\nHi there, the reading light I ordered last week (order 2240) is lovely but it's too big for my bedside table. I haven't used it and it's back in its box. I paid extra for express delivery. Do I get that back as well when I return it?\n\nthanks\nHannah"
+ },
+ {
+  "id": "broken",
+  "from": "Kofi",
+  "rule": "Damaged on arrival: a replacement or a full refund, and nothing to send back",
+  "text": "Subject: Mug arrived broken\n\nOne of the four mugs in the set I ordered (#2315) arrived yesterday with its handle snapped off. Photo attached. The other three are fine.\n\nDo you need me to send the whole set back? I'd rather just get on with using them, to be honest.\n\nKofi"
+ },
+ {
+  "id": "late",
+  "from": "Elena",
+  "rule": "More than 30 days after delivery: no refund, and no swap either",
+  "text": "Subject: Returning a gift\n\nHello, my sister gave me one of your wall clocks for my birthday. It was delivered to her seven weeks ago (she says the order number is #1422). It's a lovely clock but I already have one very like it, and it has never been out of its box.\n\nIs there any chance of a refund, or of swapping it for something else?\n\nElena"
+ },
+ {
+  "id": "refund",
+  "from": "Tariq",
+  "rule": "A fact the model cannot see: has the parcel reached the shop?",
+  "text": "Subject: WHERE IS MY REFUND\n\nI sent the bookends back NINE days ago. Order #2051. I have the post office receipt. Your own policy says 5 working days. I've heard nothing, and I'm about to call my bank and dispute the charge.\n\nTariq"
+ }
+]

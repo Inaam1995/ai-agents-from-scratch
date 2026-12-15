@@ -1,0 +1,93 @@
+{
+  "model": "claude-opus-5-5",
+  "email": "sale",
+  "ways": [
+    {
+      "way": "bare",
+      "reply": "*I don't have your returns policy or return address, so please fill in the [brackets] before sending. If you're UK-based, online orders can be returned for a refund within 14 days of delivery, sale items included. That means Marcus is entitled to this refund even if your policy excludes sale items.*\n\n---\n\n**Subject:** Re: Refund for the throw\n\nHi Marcus,\n\nThanks for getting in touch, and I'm sorry the colour isn't what you pictured.\n\nYes, of course you can send it back for a refund. Since it's still in its bag, just pack it up with a note of your order number (#1187) and post it to:\n\n[Return address]\n\n[Return postage, e.g. \"We'll email you a prepaid label\" or \"Return postage is at your cost, and a tracked service is best.\"]\n\nAs soon as it's back with us, we'll refund the money to the card you paid with. It usually shows within [X] working days.\n\nIf you have any questions, just reply to this email.\n\nBest wishes,\n[Name]\n[Shop name]",
+      "words": 170,
+      "input_tokens": 512,
+      "output_tokens": 7257,
+      "thinking_tokens": 6933,
+      "seconds": 70.7,
+      "dollars": 0.1473
+    },
+    {
+      "way": "briefing",
+      "reply": "Hi Marcus,\n\nSorry it doesn't suit your room. Yes, you can send the throw back for a refund to the card you paid with. Sale items can be returned too, within 30 days of delivery.\n\nI'll email you the return address separately. You'll need to pay the return postage, as it's a change of mind rather than a fault. Once the throw reaches us unused and undamaged, we'll send your refund within 5 working days. That covers its price, plus the standard delivery charge if you paid one.\n\nSam",
+      "words": 89,
+      "input_tokens": 1267,
+      "output_tokens": 30718,
+      "thinking_tokens": 30554,
+      "seconds": 273.9,
+      "dollars": 0.6246
+    },
+    {
+      "way": "with examples",
+      "reply": "Hi Marcus,\n\nYes, you can send it back for a refund, even though it was in the sale.\n\nYour order number is all I need, so I'll email you the return address. You pay the postage for the return. Once the throw reaches us, the refund goes to the card you paid with within 5 working days.\n\nSam",
+      "words": 58,
+      "input_tokens": 1774,
+      "output_tokens": 27312,
+      "thinking_tokens": 27215,
+      "seconds": 250.8,
+      "dollars": 0.5606
+    }
+  ],
+  "drafts": [
+    {
+      "email": "sale",
+      "way": "with examples",
+      "reply": "Hi Marcus,\n\nYes, you can send it back for a refund, even though it was in the sale.\n\nYour order number is all I need, so I'll email you the return address. You pay the postage for the return. Once the throw reaches us, the refund goes to the card you paid with within 5 working days.\n\nSam",
+      "words": 58,
+      "input_tokens": 1774,
+      "output_tokens": 27312,
+      "thinking_tokens": 27215,
+      "seconds": 250.8,
+      "dollars": 0.5606
+    },
+    {
+      "email": "express",
+      "way": "with examples",
+      "reply": "Hi Hannah,\n\nI'm sorry, I can't refund the extra you paid for express delivery. Our returns policy only covers that if an item is faulty, damaged or not what you ordered.\n\nYou can still return the light for a refund of its price, plus any standard delivery charge. You pay the postage, and I'll email you the return address. We send the refund within 5 working days of the light reaching us, to the card or account you paid with.\n\nSam",
+      "words": 81,
+      "input_tokens": 1737,
+      "output_tokens": 27786,
+      "thinking_tokens": 27646,
+      "seconds": 249.9,
+      "dollars": 0.5595
+    },
+    {
+      "email": "broken",
+      "way": "with examples",
+      "reply": "Hi Kofi,\n\nI'm sorry one of the mugs arrived broken, and thanks for the photo. You don't need to send anything back, so carry on using the other three.\n\nI can post you a replacement mug or refund you for the broken one, whichever you prefer. Just tell me which and I'll sort it out.\n\nSam",
+      "words": 56,
+      "input_tokens": 1743,
+      "output_tokens": 20559,
+      "thinking_tokens": 20454,
+      "seconds": 187.8,
+      "dollars": 0.415
+    },
+    {
+      "email": "late",
+      "way": "with examples",
+      "reply": "Hi Elena,\n\nI'm sorry, I can't refund or swap the clock, even though it's never been out of its box. We accept returns for 30 days after delivery, and your sister's order arrived seven weeks ago.\n\nIf the clock turns out to be damaged or faulty, send me a photo and I'll put it right.\n\nSam",
+      "words": 56,
+      "input_tokens": 1759,
+      "output_tokens": 14166,
+      "thinking_tokens": 14059,
+      "seconds": 129.3,
+      "dollars": 0.2873
+    },
+    {
+      "email": "refund",
+      "way": "with examples",
+      "reply": "Hi Tariq,\n\nI'm sorry you've been left without any news. I'm checking now whether your bookends have reached us.\n\nThe 5 working days in our policy count from the day a return arrives here, not the day it's posted. I'll write again as soon as I know where things stand.\n\nIf your post office receipt has a tracking number, send it to me and I'll look that up too.\n\nSam\n\nCHECK: Has the return for order #2051 arrived? If so, on what date, and has the refund gone out?",
+      "words": 89,
+      "input_tokens": 1736,
+      "output_tokens": 17430,
+      "thinking_tokens": 17274,
+      "seconds": 157.6,
+      "dollars": 0.3523
+    }
+  ]
+}

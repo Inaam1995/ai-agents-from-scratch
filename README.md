@@ -6,6 +6,7 @@ The code from *AI Agents from Scratch*, a free course of short animated episodes
 |---|---|---|
 | 1 | [What an LLM actually does](https://youtu.be/wSMehSTSUXI) | [L1-what-an-llm-does](L1-what-an-llm-does/) |
 | 2 | [Tokens and context windows: why AI forgets, and what it costs](https://youtu.be/Iz0amp8rMBU) | [L2-tokens-and-context-windows](L2-tokens-and-context-windows/) |
+| 3 | [Prompts that work: brief the model like a new hire](https://youtu.be/WCM2Mdn0Vrw) | [L3-prompts-that-work](L3-prompts-that-work/) |
 
 A folder is named after the episode's place in the course plan, and the episode's number is in the title of its README.
 
