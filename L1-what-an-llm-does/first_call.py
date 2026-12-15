@@ -1,7 +1,7 @@
 """A first call to Claude: send the customer's email, print the reply as it arrives.
 
 It goes through the Claude Agent SDK, signed in with a Claude subscription. No API key.
-Sign in once (handoff.md, "Examples"), then:
+Sign in once (../README.md, "Sign in to Claude"), then:
     docker compose run --rm examples python L1-what-an-llm-does/first_call.py
 It saves first_call.json for the video.
 """
