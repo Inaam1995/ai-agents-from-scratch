@@ -1,0 +1,39 @@
+# Runs the code of every episode in Docker, so nothing else needs installing.
+#   docker compose run --rm examples python L1-what-an-llm-does/next_token.py
+# Each container has a ceiling on the CPU and memory it may use.
+services:
+  # The Python of the episodes. The folder of this repository is mounted at /app/examples, so a
+  # program saves what it finds beside itself, as the videos read it.
+  examples:
+    build: .
+    volumes:
+      - .:/app/examples
+    environment:
+      # Your Claude sign-in, from .env (README.md). ANTHROPIC_API_KEY stays out of this list:
+      # Claude Code would use a key in preference to the sign-in, and bill it.
+      CLAUDE_CODE_OAUTH_TOKEN: ${CLAUDE_CODE_OAUTH_TOKEN:-}
+      LOCAL_MODEL_URL: http://local-model:8080
+    depends_on:
+      local-model: {condition: service_healthy}
+    cpus: 2
+    mem_limit: 2g
+
+  # llama.cpp's server with a small open model, for the episodes that look inside one. It is
+  # pinned to one build (13043, 7 December 2026), the one the videos were made with. The model,
+  # about 385 MB, downloads on the first start and is kept in a volume.
+  # --threads matches the CPU limit, and --cache-ram 0 stops it keeping old prompts in memory.
+  local-model:
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:fd349ea1bebb5b2eb1e31987260d955261d6c9f2d72bf7768d7922e76f0dcb1a
+    command: -hf HuggingFaceTB/SmolLM2-360M-Instruct-GGUF --host 0.0.0.0 --port 8080 --threads 4 --cache-ram 0
+    volumes:
+      - models:/root/.cache/huggingface
+    cpus: 4
+    mem_limit: 2g
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8080/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+
+volumes:
+  models:

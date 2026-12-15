@@ -1,0 +1,36 @@
+# AI Agents from Scratch
+
+The code from *AI Agents from Scratch*, a free course of short animated episodes [on YouTube](https://www.youtube.com/@jiddatlabs) by [Jiddat Labs](https://jiddatlabs.com). Each episode has a folder here with the Python programs it shows, the data they use, and what their last run saved, which is where the numbers in the video come from.
+
+| Episode | Title | Code |
+|---|---|---|
+| 1 | What an LLM actually does | [L1-what-an-llm-does](L1-what-an-llm-does/) |
+
+A folder is named after the episode's place in the course plan, and the episode's number is in the title of its README.
+
+## Run the code
+
+Everything runs in Docker, so you need Docker and nothing else (Docker Desktop on a Mac or Windows). In this folder:
+
+```sh
+cp .env.example .env
+docker compose run --rm examples python L1-what-an-llm-does/next_token.py
+```
+
+The first run builds the image and downloads a small open model of about 385 MB. Each episode's README says what to run, what it needs, and what the last run showed.
+
+## Sign in to Claude
+
+Some programs call Claude through the Claude Agent SDK, signed in with a Claude subscription. No API key is involved. Each episode's README says which of its programs do: episode 1's `next_token.py`, for one, needs no sign-in. Sign in once:
+
+```sh
+docker compose run --rm --no-deps examples claude setup-token
+```
+
+Open the link it prints and approve. The browser shows a code: paste it back into the terminal, which then prints the token. Put the token, not the browser's code, in `.env` as `CLAUDE_CODE_OAUTH_TOKEN=...`. It lasts a year. Treat it as a password.
+
+Signing in with a subscription is meant for your own work on your own computer. Anthropic's terms say that a product you build for other people must use an API key instead, and must not pass your subscription sign-in on to them.
+
+## Found a mistake?
+
+If something here is wrong, or no longer runs, please open an issue.

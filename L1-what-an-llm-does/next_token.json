@@ -1,0 +1,348 @@
+{
+  "model": {
+    "name": "SmolLM2-360M-Instruct",
+    "parameters": 361821120,
+    "vocabulary": 49152
+  },
+  "sentence": "It still hasn't arrived, and nobody has answered my last two emails.",
+  "tokens": [
+    {
+      "id": 1589,
+      "piece": "It"
+    },
+    {
+      "id": 1361,
+      "piece": " still"
+    },
+    {
+      "id": 14636,
+      "piece": " hasn"
+    },
+    {
+      "id": 982,
+      "piece": "'t"
+    },
+    {
+      "id": 6612,
+      "piece": " arrived"
+    },
+    {
+      "id": 28,
+      "piece": ","
+    },
+    {
+      "id": 284,
+      "piece": " and"
+    },
+    {
+      "id": 14938,
+      "piece": " nobody"
+    },
+    {
+      "id": 553,
+      "piece": " has"
+    },
+    {
+      "id": 11739,
+      "piece": " answered"
+    },
+    {
+      "id": 957,
+      "piece": " my"
+    },
+    {
+      "id": 1596,
+      "piece": " last"
+    },
+    {
+      "id": 827,
+      "piece": " two"
+    },
+    {
+      "id": 14902,
+      "piece": " emails"
+    },
+    {
+      "id": 30,
+      "piece": "."
+    }
+  ],
+  "email_tokens": 64,
+  "opening": "Dear Dana,\n\nI am very sorry that your",
+  "without_email": [
+    {
+      "token": " daughter",
+      "percent": 15.9
+    },
+    {
+      "token": " son",
+      "percent": 11.7
+    },
+    {
+      "token": " child",
+      "percent": 6.8
+    },
+    {
+      "token": " family",
+      "percent": 4.9
+    },
+    {
+      "token": " request",
+      "percent": 3.1
+    }
+  ],
+  "with_email": [
+    {
+      "picked": " order",
+      "top": [
+        {
+          "token": " order",
+          "percent": 92.9
+        },
+        {
+          "token": " purchase",
+          "percent": 1.1
+        },
+        {
+          "token": " item",
+          "percent": 0.5
+        },
+        {
+          "token": " request",
+          "percent": 0.5
+        },
+        {
+          "token": " shipment",
+          "percent": 0.5
+        }
+      ]
+    },
+    {
+      "picked": " did",
+      "top": [
+        {
+          "token": " did",
+          "percent": 28.7
+        },
+        {
+          "token": " has",
+          "percent": 25.4
+        },
+        {
+          "token": " was",
+          "percent": 10.9
+        },
+        {
+          "token": " is",
+          "percent": 7.7
+        },
+        {
+          "token": " #",
+          "percent": 4.2
+        }
+      ]
+    },
+    {
+      "picked": " not",
+      "top": [
+        {
+          "token": " not",
+          "percent": 99.9
+        },
+        {
+          "token": " NOT",
+          "percent": 0.0
+        },
+        {
+          "token": " arrive",
+          "percent": 0.0
+        },
+        {
+          "token": "\n",
+          "percent": 0.0
+        },
+        {
+          "token": " get",
+          "percent": 0.0
+        }
+      ]
+    },
+    {
+      "picked": " arrive",
+      "top": [
+        {
+          "token": " arrive",
+          "percent": 90.0
+        },
+        {
+          "token": " reach",
+          "percent": 4.4
+        },
+        {
+          "token": " come",
+          "percent": 1.8
+        },
+        {
+          "token": " ship",
+          "percent": 0.6
+        },
+        {
+          "token": " get",
+          "percent": 0.6
+        }
+      ]
+    },
+    {
+      "picked": " as",
+      "top": [
+        {
+          "token": " as",
+          "percent": 31.2
+        },
+        {
+          "token": " on",
+          "percent": 23.9
+        },
+        {
+          "token": " by",
+          "percent": 12.3
+        },
+        {
+          "token": ".",
+          "percent": 10.4
+        },
+        {
+          "token": " in",
+          "percent": 3.2
+        }
+      ]
+    },
+    {
+      "picked": " you",
+      "top": [
+        {
+          "token": " you",
+          "percent": 38.3
+        },
+        {
+          "token": " expected",
+          "percent": 25.3
+        },
+        {
+          "token": " scheduled",
+          "percent": 6.9
+        },
+        {
+          "token": " promised",
+          "percent": 4.9
+        },
+        {
+          "token": " requested",
+          "percent": 2.8
+        }
+      ]
+    },
+    {
+      "picked": " were",
+      "top": [
+        {
+          "token": " requested",
+          "percent": 35.6
+        },
+        {
+          "token": " expected",
+          "percent": 29.0
+        },
+        {
+          "token": " had",
+          "percent": 11.8
+        },
+        {
+          "token": " were",
+          "percent": 7.4
+        },
+        {
+          "token": " expect",
+          "percent": 3.1
+        }
+      ]
+    },
+    {
+      "picked": " expecting",
+      "top": [
+        {
+          "token": " expecting",
+          "percent": 95.7
+        },
+        {
+          "token": " hoping",
+          "percent": 2.1
+        },
+        {
+          "token": " told",
+          "percent": 0.8
+        },
+        {
+          "token": " instructed",
+          "percent": 0.3
+        },
+        {
+          "token": " supposed",
+          "percent": 0.2
+        }
+      ]
+    },
+    {
+      "picked": ".",
+      "top": [
+        {
+          "token": ".",
+          "percent": 71.4
+        },
+        {
+          "token": " it",
+          "percent": 22.5
+        },
+        {
+          "token": ",",
+          "percent": 2.9
+        },
+        {
+          "token": " and",
+          "percent": 0.7
+        },
+        {
+          "token": " on",
+          "percent": 0.4
+        }
+      ]
+    }
+  ],
+  "end_token": "<|im_end|>",
+  "invented": {
+    "opening": "Dear Dana,\n\nYour order #1042 was shipped on",
+    "text": " December 12, 2015.",
+    "top": [
+      {
+        "token": " December",
+        "percent": 14.8
+      },
+      {
+        "token": " November",
+        "percent": 8.2
+      },
+      {
+        "token": " the",
+        "percent": 6.7
+      },
+      {
+        "token": " January",
+        "percent": 6.6
+      },
+      {
+        "token": " ",
+        "percent": 6.3
+      }
+    ]
+  }
+}
