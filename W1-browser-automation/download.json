@@ -1,0 +1,61 @@
+{
+  "file": "BL-2291.csv",
+  "lines": [
+    "invoice_number,date,description,quantity,unit_price",
+    "BL-2291,3 March 2026,desk lamp (brass),12,18.50",
+    "BL-2291,3 March 2026,reading light,6,11.00"
+  ],
+  "seconds": 1.4,
+  "moves": [
+    {
+      "what": "the portal opens",
+      "at": 0.0
+    },
+    {
+      "what": "it signs in",
+      "at": 2.12
+    },
+    {
+      "what": "the invoices page opens",
+      "at": 2.13
+    },
+    {
+      "what": "the invoices arrive",
+      "at": 3.34
+    },
+    {
+      "what": "the file arrives",
+      "at": 3.47
+    }
+  ],
+  "link": {
+    "x": 958.90625,
+    "y": 448,
+    "width": 144.609375,
+    "height": 43
+  },
+  "tree": "- main:\n  - heading \"Sign in to see your invoices\" [level=2]\n  - text: Email\n  - textbox \"Email\"\n  - text: Password\n  - textbox \"Password\"\n  - button \"Sign in\"\n  - paragraph: Practice site. Sign in as sam@oakandwick.example, password practice-only.",
+  "table": "- main:\n  - heading \"Your invoices\" [level=2]\n  - table:\n    - rowgroup:\n      - row \"Invoice Date Amount File\":\n        - columnheader \"Invoice\"\n        - columnheader \"Date\"\n        - columnheader \"Amount\"\n        - columnheader \"File\"\n    - rowgroup:\n      - row \"BL-2218 6 January 2026 210.50 Download invoice BL-2218\":\n        - cell \"BL-2218\"\n        - cell \"6 January 2026\"\n        - cell \"210.50\"\n        - cell \"Download invoice BL-2218\":\n          - link \"Download invoice BL-2218\":\n            - /url: /portal/invoices/BL-2218.csv\n            - text: Download\n      - row \"BL-2254 3 February 2026 166.00 Download invoice BL-2254\":\n        - cell \"BL-2254\"\n        - cell \"3 February 2026\"\n        - cell \"166.00\"\n        - cell \"Download invoice BL-2254\":\n          - link \"Download invoice BL-2254\":\n            - /url: /portal/invoices/BL-2254.csv\n            - text: Download\n      - row \"BL-2291 3 March 2026 288.00 Download invoice BL-2291\":\n        - cell \"BL-2291\"\n        - cell \"3 March 2026\"\n        - cell \"288.00\"\n        - cell \"Download invoice BL-2291\":\n          - link \"Download invoice BL-2291\":\n            - /url: /portal/invoices/BL-2291.csv\n            - text: Download\n      - row \"BL-2330 7 April 2026 199.50 Download invoice BL-2330\":\n        - cell \"BL-2330\"\n        - cell \"7 April 2026\"\n        - cell \"199.50\"\n        - cell \"Download invoice BL-2330\":\n          - link \"Download invoice BL-2330\":\n            - /url: /portal/invoices/BL-2330.csv\n            - text: Download\n      - row \"BL-2372 5 May 2026 354.50 Download invoice BL-2372\":\n        - cell \"BL-2372\"\n        - cell \"5 May 2026\"\n        - cell \"354.50\"\n        - cell \"Download invoice BL-2372\":\n          - link \"Download invoice BL-2372\":\n            - /url: /portal/invoices/BL-2372.csv\n            - text: Download\n      - row \"BL-2409 2 June 2026 240.00 Download invoice BL-2409\":\n        - cell \"BL-2409\"\n        - cell \"2 June 2026\"\n        - cell \"240.00\"\n        - cell \"Download invoice BL-2409\":\n          - link \"Download invoice BL-2409\":\n            - /url: /portal/invoices/BL-2409.csv\n            - text: Download",
+  "redesigns": [
+    {
+      "portal": "/portal/",
+      "changed": "nothing",
+      "by role and name": "worked",
+      "by path": "worked"
+    },
+    {
+      "portal": "/portal-2/",
+      "changed": "the layout: a banner on top, and one more column",
+      "by role and name": "worked",
+      "by path": "Locator.click: Timeout 4000ms exceeded.",
+      "stuck on": "- text: \"New: from July you can pay an invoice here, by card.\"\n- banner:\n  - heading \"Brightside Lighting\" [level=1]\n  - text: Oak & Wick \u00b7\n  - link \"Sign out\":\n    - /url: /portal-2/\n- main:\n  - heading \"Your invoices\" [level=2]\n  - table:\n    - rowgroup:\n      - row \"Status Invoice Date Amount File\":\n        - columnheader \"Status\"\n        - columnheader \"Invoice\"\n        - columnheader \"Date\"\n        - columnheader \"Amount\"\n        - columnheader \"File\"\n    - rowgroup:\n      - row \"Paid BL-2218 6 January 2026 210.50 Download invoice BL-2218\":\n        - cell \"Paid\"\n        - cell \"BL-2218\"\n        - cell \"6 January 2026\"\n        - cell \"210.50\"\n        - cell \"Download invoice BL-2218\":\n          - link \"Download invoice BL-2218\":\n            - /url: /portal-2/invoices/BL-2218.csv\n            - text: Download\n      - row \"Paid BL-2254 3 February 2026 166.00 Download invoice BL-2254\":\n        - cell \"Paid\"\n        - cell \"BL-2254\"\n        - cell \"3 February 2026\"\n        - cell \"166.00\"\n        - cell \"Download invoice BL-2254\":\n          - link \"Download invoice BL-2254\":\n            - /url: /portal-2/invoices/BL-2254.csv\n            - text: Download\n      - row \"Paid BL-2291 3 March 2026 288.00 Download invoice BL-2291\":\n        - cell \"Paid\"\n        - cell \"BL-2291\"\n        - cell \"3 March 2026\"\n        - cell \"288.00\"\n        - cell \"Download invoice BL-2291\":\n          - link \"Download invoice BL-2291\":\n            - /url: /portal-2/invoices/BL-2291.csv\n            - text: Download\n      - row \"Paid BL-2330 7 April 2026 199.50 Download invoice BL-2330\":\n        - cell \"Paid\"\n        - cell \"BL-2330\"\n        - cell \"7 April 2026\"\n        - cell \"199.50\"\n        - cell \"Download invoice BL-2330\":\n          - link \"Download invoice BL-2330\":\n            - /url: /portal-2/invoices/BL-2330.csv\n            - text: Download\n      - row \"Paid BL-2372 5 May 2026 354.50 Download invoice BL-2372\":\n        - cell \"Paid\"\n        - cell \"BL-2372\"\n        - cell \"5 May 2026\"\n        - cell \"354.50\"\n        - cell \"Download invoice BL-2372\":\n          - link \"Download invoice BL-2372\":\n            - /url: /portal-2/invoices/BL-2372.csv\n            - text: Download\n      - row \"Paid BL-2409 2 June 2026 240.00 Download invoice BL-2409\":\n        - cell \"Paid\"\n        - cell \"BL-2409\"\n        - cell \"2 June 2026\"\n        - cell \"240.00\"\n        - cell \"Download invoice BL-2409\":\n          - link \"Download invoice BL-2409\":\n            - /url: /portal-2/invoices/BL-2409.csv\n            - text: Download"
+    },
+    {
+      "portal": "/portal-3/",
+      "changed": "the words: the button is called Log in",
+      "by role and name": "Locator.click: Timeout 4000ms exceeded.",
+      "stuck on": "- banner:\n  - heading \"Brightside Lighting\" [level=1]\n  - text: Customer portal\n- main:\n  - heading \"Sign in to see your invoices\" [level=2]\n  - text: Email\n  - textbox \"Email\": sam@oakandwick.example\n  - text: Password\n  - textbox \"Password\": practice-only\n  - button \"Log in\"\n  - paragraph: Practice site. Sign in as sam@oakandwick.example, password practice-only.",
+      "by path": "worked"
+    }
+  ]
+}

@@ -53,7 +53,7 @@ The model is SmolLM2-360M-Instruct. Its window holds 8,192 tokens.
   | What is on the desk | Tokens in | Time | It answered |
   |---|---|---|---|
   | The first 10 emails | 762 | 8.2 s | "Order #1042". Right. |
-  | The newest 119 emails, which is what fits. Dana's email has fallen off. | 8,040 | 179.3 s | "…is 2656." Made up. |
+  | The newest 119 emails, which is what fits. Dana's email has fallen off. | 8,040 | 179.3 s | "…is 2656." Another customer's order: Chloe's, from email 168, which was still on the desk. |
   | The oldest 119 emails. Dana's email is on the desk, at the far end. | 8,078 | 181.6 s | "…is 1069." Wrong, although the answer was in front of it. |
 
 - In pieces of at most 1,000 tokens of email, the year is 14 pieces. With one more call on the 14 notes, that is 15 calls: 14,824 tokens in, 744 tokens out, 197 seconds.

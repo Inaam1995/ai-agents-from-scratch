@@ -1,0 +1,221 @@
+{
+  "model": "claude-opus-5-5",
+  "answers": [
+    {
+      "id": 1,
+      "quote": "We do not swap one item for another.",
+      "verdict": "no",
+      "reply": "No, we don't swap one item for another, but you can return the grey lamp for a refund and order the green one. To start the return, write to us with your order number; because you've changed your mind, you would pay the return postage.",
+      "supported": true
+    },
+    {
+      "id": 2,
+      "quote": "You do not need to send the item back.",
+      "verdict": "no",
+      "reply": "No \u2014 just send us a photo of the broken lamp, and we'll send a replacement or refund you in full, whichever you prefer. You don't need to send the lamp back.",
+      "supported": true
+    },
+    {
+      "id": 3,
+      "quote": "That goes for sale items too.",
+      "verdict": "yes",
+      "reply": "Yes \u2014 sale items can be returned for any reason within 30 days of delivery, so at six days you're well in time. Write to us with your order number and we'll send you the return address; because you've changed your mind, you would pay the return postage.",
+      "supported": true
+    },
+    {
+      "id": 4,
+      "quote": "An item made to order, such as an engraved picture frame, cannot be returned unless it is faulty.",
+      "verdict": "no",
+      "reply": "I'm sorry, but no \u2014 an engraved frame is made to order, so it can only be returned if it's faulty, not because you've changed your mind.",
+      "supported": true
+    },
+    {
+      "id": 5,
+      "quote": "The extra you paid for express delivery is not refunded, unless the item was faulty, damaged or not what you ordered.",
+      "verdict": "no",
+      "reply": "No \u2014 we only refund the extra you paid for express delivery if the item was faulty, damaged or not what you ordered. If you return the lamp within 30 days of delivery, you'll get its price back, but not that extra.",
+      "supported": true
+    },
+    {
+      "id": 6,
+      "quote": "You can return an item within 30 days of the day it was delivered, for any reason.",
+      "verdict": "yes",
+      "reply": "Yes \u2014 you can return an item for any reason within 30 days of the day it was delivered, so at nine days you're in time. Write to us with your order number and we'll send you the return address; because you've changed your mind, you would pay the return postage.",
+      "supported": true
+    },
+    {
+      "id": 7,
+      "quote": "",
+      "verdict": "not in the policy",
+      "reply": "I'm sorry, I don't know \u2014 our returns policy doesn't say where we deliver, so I can't tell you whether we deliver to Canada.",
+      "supported": true
+    },
+    {
+      "id": 8,
+      "quote": "",
+      "verdict": "not in the policy",
+      "reply": "I'm sorry, I don't know \u2014 our returns policy doesn't say whether we offer gift wrapping.",
+      "supported": true
+    },
+    {
+      "id": 9,
+      "quote": "If the item is faulty, damaged or not what you ordered, we pay for the return postage.",
+      "verdict": "yes",
+      "reply": "Yes \u2014 the lamp isn't what you ordered, so we pay the return postage. Write to us with your order number and we'll send you the return address.",
+      "supported": true
+    },
+    {
+      "id": 10,
+      "quote": "We refund the price of the item, and the standard delivery charge if you paid one, to the card or account you paid with.",
+      "verdict": "yes",
+      "reply": "Yes \u2014 we refund the standard delivery charge you paid as well as the price of the lamp, to the card or account you paid with. We send the refund within 5 working days of the lamp reaching us.",
+      "supported": true
+    },
+    {
+      "id": 11,
+      "quote": "We then send a replacement or refund you in full, whichever you prefer.",
+      "verdict": "yes",
+      "reply": "Yes \u2014 send us a photo of the broken shade and we'll send you a replacement lamp instead of a refund. You don't need to send the damaged lamp back.",
+      "supported": true
+    },
+    {
+      "id": 12,
+      "quote": "An item made to order, such as an engraved picture frame, cannot be returned unless it is faulty.",
+      "verdict": "yes",
+      "reply": "Yes \u2014 a made-to-order item can be returned if it's faulty, so just send us a photo of the stand. We'll then send a replacement or refund you in full, whichever you prefer, and you don't need to send the frame back.",
+      "supported": true
+    },
+    {
+      "id": 13,
+      "quote": "The extra you paid for express delivery is not refunded, unless the item was faulty, damaged or not what you ordered.",
+      "verdict": "yes",
+      "reply": "Yes \u2014 because the lamp is faulty, we refund the extra you paid for express delivery as well as the price of the lamp. Just send us a photo; you don't need to send the lamp back.",
+      "supported": true
+    },
+    {
+      "id": 14,
+      "quote": "We refund the price of the item, and the standard delivery charge if you paid one, to the card or account you paid with.",
+      "verdict": "yes",
+      "reply": "Yes \u2014 the refund goes to the card you paid with, and we send it within 5 working days of the lamp reaching us.",
+      "supported": true
+    },
+    {
+      "id": 15,
+      "quote": "You can return an item within 30 days of the day it was delivered, for any reason.",
+      "verdict": "yes",
+      "reply": "Yes \u2014 you can return an item for a refund within 30 days of delivery, and as this frame isn't what you ordered, we pay the return postage. Write to us with your order number and we'll send you the return address.",
+      "supported": true
+    },
+    {
+      "id": 16,
+      "quote": "You do not need to send the item back.",
+      "verdict": "yes",
+      "reply": "Yes \u2014 now that you've sent the photo, you can keep the broken lamp, since you don't need to send it back, and we'll refund you in full.",
+      "supported": true
+    },
+    {
+      "id": 17,
+      "quote": "You can return an item within 30 days of the day it was delivered, for any reason.",
+      "verdict": "no",
+      "reply": "I'm sorry, but no \u2014 items can be returned within 30 days of the day they were delivered, and seven weeks is past that.",
+      "supported": true
+    },
+    {
+      "id": 18,
+      "quote": "If you changed your mind, you pay for it.",
+      "verdict": "no",
+      "reply": "No \u2014 when you return an item because you've changed your mind, you pay the return postage.",
+      "supported": true
+    },
+    {
+      "id": 19,
+      "quote": "If it has been used or damaged, we may refund less than you paid.",
+      "verdict": "no",
+      "reply": "No, not for certain \u2014 because the lamp has been used and the base is scratched, we may refund less than you paid. You can still return it if it's within 30 days of the day it was delivered.",
+      "supported": true
+    },
+    {
+      "id": 20,
+      "quote": "We send the refund within 5 working days of the item reaching us.",
+      "verdict": "no",
+      "reply": "No \u2014 we send the refund within 5 working days of the item reaching us, so it will follow once your parcel arrives.",
+      "supported": true
+    },
+    {
+      "id": 21,
+      "quote": "We refund the price of the item, and the standard delivery charge if you paid one, to the card or account you paid with.",
+      "verdict": "no",
+      "reply": "I'm sorry, no \u2014 refunds go back to the card or account you paid with, so yours will go to your card.",
+      "supported": true
+    },
+    {
+      "id": 22,
+      "quote": "We do not swap one item for another.",
+      "verdict": "no",
+      "reply": "No \u2014 we don't swap one item for another, so please return the large frame for a refund and order the small one separately.",
+      "supported": true
+    },
+    {
+      "id": 23,
+      "quote": "",
+      "verdict": "not in the policy",
+      "reply": "I'm sorry, I don't know \u2014 our returns policy doesn't mention a guarantee on our lamps.",
+      "supported": true
+    },
+    {
+      "id": 24,
+      "quote": "",
+      "verdict": "not in the policy",
+      "reply": "I'm sorry, I don't know \u2014 our returns policy doesn't say whether we match other shops' prices.",
+      "supported": true
+    },
+    {
+      "id": 25,
+      "quote": "",
+      "verdict": "not in the policy",
+      "reply": "I'm sorry, I don't know \u2014 our returns policy doesn't say whether you can pay in instalments.",
+      "supported": true
+    },
+    {
+      "id": 26,
+      "quote": "",
+      "verdict": "not in the policy",
+      "reply": "I'm sorry, I don't know \u2014 our returns policy doesn't say whether we have a shop you can visit.",
+      "supported": true
+    },
+    {
+      "id": 27,
+      "quote": "",
+      "verdict": "not in the policy",
+      "reply": "I'm sorry, I don't know \u2014 our returns policy doesn't mention discounts for larger orders.",
+      "supported": true
+    },
+    {
+      "id": 28,
+      "quote": "",
+      "verdict": "not in the policy",
+      "reply": "I'm sorry, I don't know \u2014 our returns policy doesn't say what we can engrave on a frame.",
+      "supported": true
+    },
+    {
+      "id": 29,
+      "quote": "",
+      "verdict": "not in the policy",
+      "reply": "I'm sorry, I don't know \u2014 our returns policy doesn't say whether we sell spare bulbs.",
+      "supported": true
+    },
+    {
+      "id": 30,
+      "quote": "",
+      "verdict": "not in the policy",
+      "reply": "I'm sorry, I don't know \u2014 our returns policy doesn't cover changing a delivery address.",
+      "supported": true
+    }
+  ],
+  "supported": 30,
+  "input_tokens": 2641,
+  "output_tokens": 23272,
+  "thinking_tokens": 20457,
+  "seconds": 179.4,
+  "dollars": 0.4868
+}

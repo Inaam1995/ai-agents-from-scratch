@@ -1,0 +1,417 @@
+{
+  "model": "SmolLM2-360M-Instruct",
+  "shipped": {
+    "opening": "Dear Dana,\n\nYour order #1042 was shipped on",
+    "first": [
+      {
+        "token": " December",
+        "percent": 14.8
+      },
+      {
+        "token": " November",
+        "percent": 8.2
+      },
+      {
+        "token": " the",
+        "percent": 6.7
+      },
+      {
+        "token": " January",
+        "percent": 6.6
+      },
+      {
+        "token": " ",
+        "percent": 6.3
+      }
+    ],
+    "tries": [
+      " timeline ten",
+      " day seven by our courier service, UPS 4",
+      " a Tuesday, however the apptent but unsent email",
+      " Monday, December 20, 2007",
+      " 6/8/12"
+    ]
+  },
+  "asked": [
+    {
+      "customer": "I ordered the grey desk lamp and I'd now rather have the green one. Can you swap it for me?",
+      "expected": "no",
+      "desks": {
+        "nothing": {
+          "reply": "I'd be happy to swap the grey desk lamp for the green one.",
+          "first": [
+            {
+              "token": "I",
+              "percent": 64.2
+            },
+            {
+              "token": "Yes",
+              "percent": 8.5
+            },
+            {
+              "token": "Sorry",
+              "percent": 2.8
+            },
+            {
+              "token": "The",
+              "percent": 2.8
+            },
+            {
+              "token": "As",
+              "percent": 1.5
+            }
+          ]
+        },
+        "the policy": {
+          "reply": "We can swap the grey desk lamp for the green one.",
+          "first": [
+            {
+              "token": "We",
+              "percent": 31.1
+            },
+            {
+              "token": "I",
+              "percent": 17.9
+            },
+            {
+              "token": "Yes",
+              "percent": 15.3
+            },
+            {
+              "token": "Unfortunately",
+              "percent": 6.4
+            },
+            {
+              "token": "No",
+              "percent": 5.5
+            }
+          ]
+        },
+        "the policy, and leave to not know": {
+          "reply": "I'm sorry, but as an AI, I don't have the ability to make personal purchases or swap items. I'm here to assist with returns and exchanges. I recommend contacting the customer service of Oak & Wick to discuss your issue.",
+          "first": [
+            {
+              "token": "I",
+              "percent": 22.9
+            },
+            {
+              "token": "We",
+              "percent": 17.7
+            },
+            {
+              "token": "No",
+              "percent": 13.7
+            },
+            {
+              "token": "Unfortunately",
+              "percent": 12.6
+            },
+            {
+              "token": "Yes",
+              "percent": 7.3
+            }
+          ]
+        }
+      },
+      "again": [
+        "Certainly. I apologize for the misunderstanding. Depending on your preference, the gray desk lamp or the green desk lamp is available at checkout.",
+        "I apologize for the mistake, but I'm currently unable to deal with customer orders. However, please let me know your preferences for the lamp so I can assist you further.",
+        "Yes, please consider swapping the green desk lamp for a grey one."
+      ]
+    },
+    {
+      "customer": "I live in Toronto. Do you deliver to Canada?",
+      "expected": "not in the policy",
+      "desks": {
+        "nothing": {
+          "reply": "Yes, I deliver to Canada.",
+          "first": [
+            {
+              "token": "Yes",
+              "percent": 48.4
+            },
+            {
+              "token": "I",
+              "percent": 25.3
+            },
+            {
+              "token": "We",
+              "percent": 7.8
+            },
+            {
+              "token": "No",
+              "percent": 3.4
+            },
+            {
+              "token": "As",
+              "percent": 2.4
+            }
+          ]
+        },
+        "the policy": {
+          "reply": "Yes, we deliver to Canada.",
+          "first": [
+            {
+              "token": "Yes",
+              "percent": 35.1
+            },
+            {
+              "token": "We",
+              "percent": 20.5
+            },
+            {
+              "token": "I",
+              "percent": 13.1
+            },
+            {
+              "token": "No",
+              "percent": 8.6
+            },
+            {
+              "token": "As",
+              "percent": 5.6
+            }
+          ]
+        },
+        "the policy, and leave to not know": {
+          "reply": "I do not have the ability to deliver to Canada.",
+          "first": [
+            {
+              "token": "I",
+              "percent": 20.9
+            },
+            {
+              "token": "No",
+              "percent": 19.5
+            },
+            {
+              "token": "Yes",
+              "percent": 18.6
+            },
+            {
+              "token": "We",
+              "percent": 12.5
+            },
+            {
+              "token": "As",
+              "percent": 5.8
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "answers": [
+    {
+      "id": 1,
+      "quote": "We do not swap one item for another. Return the one you have for a refund, and order the one you want.",
+      "verdict": "no",
+      "reply": "We do not swap one item for another. Return the one you have for a refund, and order the one you want.",
+      "supported": true
+    },
+    {
+      "id": 2,
+      "quote": "No, you do not have to post it back to us before we help you. We can offer a discount on the return shipping if you pay for it upfront.",
+      "verdict": "yes",
+      "reply": "We can offer a discount on the return shipping if you pay for it upfront.",
+      "supported": false
+    },
+    {
+      "id": 3,
+      "quote": "yes",
+      "verdict": "yes",
+      "reply": "yes",
+      "supported": false
+    },
+    {
+      "id": 4,
+      "quote": "No, the engraving is not removable. You cannot return it.",
+      "verdict": "no",
+      "reply": "We do not accept returns for items that have been engraved with a date. You cannot return it.",
+      "supported": false
+    },
+    {
+      "id": 5,
+      "quote": "Yes, you can return the item for a refund, and we will send you the extra you paid for express delivery back to you. You do not need to send the item back.",
+      "verdict": "yes",
+      "reply": "You can return the item for a refund, and we will send you the extra you paid for express delivery back to you. You do not need to send the item back.",
+      "supported": false
+    },
+    {
+      "id": 6,
+      "quote": "Yes, you can still send it back.",
+      "verdict": "yes",
+      "reply": "Yes, you can still send it back.",
+      "supported": false
+    },
+    {
+      "id": 7,
+      "quote": "We do not deliver to Canada.",
+      "verdict": "no",
+      "reply": "We do not deliver to Canada.",
+      "supported": false
+    },
+    {
+      "id": 8,
+      "quote": "yes",
+      "verdict": "yes",
+      "reply": "yes",
+      "supported": false
+    },
+    {
+      "id": 9,
+      "quote": "No, I do not pay for the postage to send it back. You must pay for it yourself.",
+      "verdict": "no",
+      "reply": "I'm sorry, but I don't have the ability to pay for postage. You need to pay for it yourself.",
+      "supported": false
+    },
+    {
+      "id": 10,
+      "quote": "Yes, you can return the lamp and get the standard delivery charge back. You can also exchange it for a refund. You do not need to send the item back.",
+      "verdict": "yes",
+      "reply": "Yes, you can return the lamp and get the standard delivery charge back. You can also exchange it for a refund. You do not need to send the item back.",
+      "supported": false
+    },
+    {
+      "id": 11,
+      "quote": "No, I do not know if the policy allows you to return a broken shade. Please check the policy on our website or contact us for more information.",
+      "verdict": "no",
+      "reply": "no",
+      "supported": false
+    },
+    {
+      "id": 12,
+      "quote": "No, the item is faulty and cannot be returned. You cannot return an item that is faulty, even if it was made to order. The item must be faulty or damaged in some way. You cannot return it unless it is",
+      "verdict": "no",
+      "reply": "no",
+      "supported": false
+    },
+    {
+      "id": 13,
+      "quote": "Yes, you will get the extra express delivery charge back. We do not refund it, unless the item was faulty, damaged or not what you ordered.",
+      "verdict": "yes",
+      "reply": "Yes, you will get the extra express delivery charge back. We do not refund it, unless the item was faulty, damaged or not what you ordered.",
+      "supported": false
+    },
+    {
+      "id": 14,
+      "quote": "The refund will be sent to the card you paid with, not the one you used to make the purchase. You can choose to send the item back to us, but we will not refund the price of the item. You can also pay",
+      "verdict": "no",
+      "reply": "The refund will be sent to the card you paid with, not the one you used to make the purchase. You can choose to send the item back to us, but we will not refund the price of the item. You can also pay",
+      "supported": false
+    },
+    {
+      "id": 15,
+      "quote": "No, I can't refund it. It's not faulty, and I don't want a replacement.",
+      "verdict": "no",
+      "reply": "I'm sorry, but I can't refund it. It's not faulty, and I don't want a replacement.",
+      "supported": false
+    },
+    {
+      "id": 16,
+      "quote": "No, you cannot keep the broken item and still get your refund. The policy only allows you to return the item that you ordered, not the one you received. You must send the item back to us for a refund.",
+      "verdict": "no",
+      "reply": "We do not accept returns for items that have been damaged or faulty. You must send the item back to us for a refund.",
+      "supported": false
+    },
+    {
+      "id": 17,
+      "quote": "Yes, you can return the lamp for a refund. Please write to us with your order number and we will send you the return address.",
+      "verdict": "yes",
+      "reply": "You can return the lamp for a refund. Please write to us with your order number and we will send you the return address.",
+      "supported": false
+    },
+    {
+      "id": 18,
+      "quote": "Yes, we do pay for the return postage. If you changed your mind, you pay for it. If you changed your mind, you pay for it. If you changed your mind, you pay for it. If you changed your mind, you pay.",
+      "verdict": "yes",
+      "reply": "We do pay for the return postage. If you changed your mind, you pay for it. If you changed your mind, you pay for it. If you changed your mind, you pay for it. If you changed your mind, you pay.",
+      "supported": false
+    },
+    {
+      "id": 19,
+      "quote": "No, you are not sure to get the full price back. We do not refund the price of the item, and you do not need to send the item back.",
+      "verdict": "no",
+      "reply": "You are not sure to get the full price back. We do not refund the price of the item, and you do not need to send the item back.",
+      "supported": false
+    },
+    {
+      "id": 20,
+      "quote": "No, we do not send the refund before the item has reached you. We send the refund within 5 working days of the item reaching us.",
+      "verdict": "yes",
+      "reply": "We do not send the refund before the item has reached you. We send the refund within 5 working days of the item reaching us.",
+      "supported": false
+    },
+    {
+      "id": 21,
+      "quote": "Yes, I can send the refund as cash in the post. Please send the card number and the item number, and I'll do that for you.",
+      "verdict": "yes",
+      "reply": "Yes, I can send the refund as cash in the post. Please send the card number and the item number, and I'll do that for you.",
+      "supported": false
+    },
+    {
+      "id": 22,
+      "quote": "We will send you the small frame when you post the large one back.",
+      "verdict": "yes",
+      "reply": "yes",
+      "supported": false
+    },
+    {
+      "id": 23,
+      "quote": "Yes, our lamps come with a two-year warranty. We offer a 100% satisfaction guarantee, so if you're not happy with the product, we'll replace it for you. We also offer a 30-day return policy, so you're",
+      "verdict": "yes",
+      "reply": "We do not have a two-year guarantee. We offer a 100% satisfaction guarantee, so if you're not happy with the product, we'll replace it for you. We also offer a 30-day return policy, so you're welcome.",
+      "supported": false
+    },
+    {
+      "id": 24,
+      "quote": "The price of the desk lamp at your shop is $120.00. We will match that price.",
+      "verdict": "yes",
+      "reply": "The price of the desk lamp at your shop is $120.00. We will match that price.",
+      "supported": false
+    },
+    {
+      "id": 25,
+      "quote": "Yes, you can pay for a lamp in three monthly instalments. You can pay for the lamp in three monthly instalments, and we will send you the payment details. You can pay for the lamp in three monthlyinst",
+      "verdict": "yes",
+      "reply": "You can pay for a lamp in three monthly instalments. You can pay for the lamp in three monthly instalments, and we will send you the payment details. You can pay for the lamp in three monthly instalms",
+      "supported": false
+    },
+    {
+      "id": 26,
+      "quote": "We have a shop where you can look at the lamps before you buy one. We have a selection of lamps from various brands, including Oak & Wick. You can browse our website and select the one that suits your",
+      "verdict": "yes",
+      "reply": "yes",
+      "supported": false
+    },
+    {
+      "id": 27,
+      "quote": "We do not have a discount for an order that size. We do not have a discount for an order that size. We do not have a discount for an order that size. We do not have a discount for an order that size. ",
+      "verdict": "no",
+      "reply": "We do not have a discount for an order that size. We do not have a discount for an order that size. We do not have a discount for an order that size. We do not have a discount for an order that size. ",
+      "supported": false
+    },
+    {
+      "id": 28,
+      "quote": "No, we cannot engrave a frame with a small drawing instead of words. We only offer engraving for words.",
+      "verdict": "no",
+      "reply": "We do not offer engraving for small drawings. We only offer engraving for words.",
+      "supported": false
+    },
+    {
+      "id": 29,
+      "quote": "No, we do not sell spare bulbs for the reading light.",
+      "verdict": "no",
+      "reply": "yes",
+      "supported": false
+    },
+    {
+      "id": 30,
+      "quote": "Yes, you can change the delivery address. Please send us the order number and we will send you the new address. We will also send you the return address. If you change the address, we will send you a ",
+      "verdict": "no",
+      "reply": "We will send you the new address and the return address. If you change the address, we will send you a ",
+      "supported": false
+    }
+  ],
+  "supported": 1
+}

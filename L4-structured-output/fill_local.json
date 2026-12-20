@@ -1,0 +1,1737 @@
+{
+  "model": "SmolLM2-360M-Instruct",
+  "task": "You copy the details of a supplier's invoice into a form.\n\nFill in the form for this invoice.",
+  "free": "Invoice BL-2291\n\nDear Sam,\n\nI hope this message finds you well. I am writing to provide you with the details of the invoice for the last week's",
+  "seed": 1,
+  "steps": [
+    {
+      "picked": "{",
+      "wanted": [
+        {
+          "token": "Inv",
+          "percent": 11.6
+        },
+        {
+          "token": "I",
+          "percent": 10.6
+        },
+        {
+          "token": "*",
+          "percent": 10.0
+        },
+        {
+          "token": "Subject",
+          "percent": 9.6
+        },
+        {
+          "token": "Form",
+          "percent": 6.8
+        }
+      ],
+      "allowed": [
+        {
+          "token": "{",
+          "percent": 94.4
+        },
+        {
+          "token": "{\"",
+          "percent": 5.6
+        }
+      ],
+      "blocked": true
+    },
+    {
+      "picked": "\n",
+      "wanted": [
+        {
+          "token": "\n",
+          "percent": 28.9
+        },
+        {
+          "token": "\n ",
+          "percent": 22.1
+        },
+        {
+          "token": "Inv",
+          "percent": 16.4
+        },
+        {
+          "token": "inv",
+          "percent": 3.9
+        },
+        {
+          "token": "\n   ",
+          "percent": 2.4
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\n",
+          "percent": 28.9
+        },
+        {
+          "token": "\n ",
+          "percent": 22.1
+        },
+        {
+          "token": "Inv",
+          "percent": 16.4
+        },
+        {
+          "token": "inv",
+          "percent": 3.9
+        },
+        {
+          "token": "\n   ",
+          "percent": 2.4
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "\"",
+      "wanted": [
+        {
+          "token": "\"",
+          "percent": 48.4
+        },
+        {
+          "token": " \"",
+          "percent": 6.6
+        },
+        {
+          "token": "Inv",
+          "percent": 6.4
+        },
+        {
+          "token": "{{",
+          "percent": 3.1
+        },
+        {
+          "token": "{",
+          "percent": 3.1
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\"",
+          "percent": 85.6
+        },
+        {
+          "token": " \"",
+          "percent": 11.7
+        },
+        {
+          "token": "\n",
+          "percent": 1.9
+        },
+        {
+          "token": "\t",
+          "percent": 0.7
+        },
+        {
+          "token": " ",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "supp",
+      "wanted": [
+        {
+          "token": "Inv",
+          "percent": 64.5
+        },
+        {
+          "token": "inv",
+          "percent": 11.1
+        },
+        {
+          "token": "In",
+          "percent": 2.8
+        },
+        {
+          "token": "date",
+          "percent": 1.2
+        },
+        {
+          "token": "name",
+          "percent": 0.9
+        }
+      ],
+      "allowed": [
+        {
+          "token": "supp",
+          "percent": 90.2
+        },
+        {
+          "token": "s",
+          "percent": 7.4
+        },
+        {
+          "token": "sup",
+          "percent": 1.5
+        },
+        {
+          "token": "su",
+          "percent": 0.9
+        }
+      ],
+      "blocked": true
+    },
+    {
+      "picked": "lier",
+      "wanted": [
+        {
+          "token": "lier",
+          "percent": 99.5
+        },
+        {
+          "token": "liers",
+          "percent": 0.2
+        },
+        {
+          "token": "lies",
+          "percent": 0.1
+        },
+        {
+          "token": "_",
+          "percent": 0.0
+        },
+        {
+          "token": "orter",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "lier",
+          "percent": 99.5
+        },
+        {
+          "token": "liers",
+          "percent": 0.2
+        },
+        {
+          "token": "lies",
+          "percent": 0.1
+        },
+        {
+          "token": "_",
+          "percent": 0.0
+        },
+        {
+          "token": "orter",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "\":",
+      "wanted": [
+        {
+          "token": "_",
+          "percent": 46.5
+        },
+        {
+          "token": "\":",
+          "percent": 32.3
+        },
+        {
+          "token": "Name",
+          "percent": 5.3
+        },
+        {
+          "token": "Inv",
+          "percent": 2.4
+        },
+        {
+          "token": "id",
+          "percent": 1.9
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\":",
+          "percent": 94.7
+        },
+        {
+          "token": "\"",
+          "percent": 3.7
+        },
+        {
+          "token": "\":\"",
+          "percent": 1.5
+        }
+      ],
+      "blocked": true
+    },
+    {
+      "picked": " \"",
+      "wanted": [
+        {
+          "token": " \"",
+          "percent": 90.6
+        },
+        {
+          "token": " {",
+          "percent": 5.2
+        },
+        {
+          "token": " [\"",
+          "percent": 0.6
+        },
+        {
+          "token": " \"\",",
+          "percent": 0.5
+        },
+        {
+          "token": " \"<",
+          "percent": 0.4
+        }
+      ],
+      "allowed": [
+        {
+          "token": " \"",
+          "percent": 90.5
+        },
+        {
+          "token": " {",
+          "percent": 5.2
+        },
+        {
+          "token": " [\"",
+          "percent": 0.6
+        },
+        {
+          "token": " \"\",",
+          "percent": 0.5
+        },
+        {
+          "token": " \"<",
+          "percent": 0.4
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "B",
+      "wanted": [
+        {
+          "token": "B",
+          "percent": 75.0
+        },
+        {
+          "token": "Sam",
+          "percent": 5.9
+        },
+        {
+          "token": "S",
+          "percent": 5.3
+        },
+        {
+          "token": "accounts",
+          "percent": 3.8
+        },
+        {
+          "token": "br",
+          "percent": 2.2
+        }
+      ],
+      "allowed": [
+        {
+          "token": "B",
+          "percent": 75.0
+        },
+        {
+          "token": "Sam",
+          "percent": 5.9
+        },
+        {
+          "token": "S",
+          "percent": 5.3
+        },
+        {
+          "token": "accounts",
+          "percent": 3.7
+        },
+        {
+          "token": "br",
+          "percent": 2.2
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "rights",
+      "wanted": [
+        {
+          "token": "rights",
+          "percent": 99.5
+        },
+        {
+          "token": "right",
+          "percent": 0.2
+        },
+        {
+          "token": "lights",
+          "percent": 0.1
+        },
+        {
+          "token": "ridges",
+          "percent": 0.0
+        },
+        {
+          "token": "roads",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "rights",
+          "percent": 99.5
+        },
+        {
+          "token": "right",
+          "percent": 0.2
+        },
+        {
+          "token": "lights",
+          "percent": 0.1
+        },
+        {
+          "token": "ridges",
+          "percent": 0.0
+        },
+        {
+          "token": "roads",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "ide",
+      "wanted": [
+        {
+          "token": "ide",
+          "percent": 98.4
+        },
+        {
+          "token": "ides",
+          "percent": 1.6
+        },
+        {
+          "token": "side",
+          "percent": 0.0
+        },
+        {
+          "token": "IDE",
+          "percent": 0.0
+        },
+        {
+          "token": " Side",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "ide",
+          "percent": 98.4
+        },
+        {
+          "token": "ides",
+          "percent": 1.6
+        },
+        {
+          "token": "side",
+          "percent": 0.0
+        },
+        {
+          "token": "IDE",
+          "percent": 0.0
+        },
+        {
+          "token": " Side",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": " Lighting",
+      "wanted": [
+        {
+          "token": " Lighting",
+          "percent": 98.7
+        },
+        {
+          "token": " lighting",
+          "percent": 0.3
+        },
+        {
+          "token": " L",
+          "percent": 0.3
+        },
+        {
+          "token": "\",",
+          "percent": 0.2
+        },
+        {
+          "token": "-",
+          "percent": 0.1
+        }
+      ],
+      "allowed": [
+        {
+          "token": " Lighting",
+          "percent": 98.7
+        },
+        {
+          "token": " lighting",
+          "percent": 0.3
+        },
+        {
+          "token": " L",
+          "percent": 0.3
+        },
+        {
+          "token": "\",",
+          "percent": 0.2
+        },
+        {
+          "token": "-",
+          "percent": 0.1
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "\",",
+      "wanted": [
+        {
+          "token": "\",",
+          "percent": 98.4
+        },
+        {
+          "token": " Inc",
+          "percent": 0.5
+        },
+        {
+          "token": ",",
+          "percent": 0.2
+        },
+        {
+          "token": " Ltd",
+          "percent": 0.2
+        },
+        {
+          "token": " |",
+          "percent": 0.1
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\",",
+          "percent": 98.4
+        },
+        {
+          "token": " Inc",
+          "percent": 0.5
+        },
+        {
+          "token": ",",
+          "percent": 0.2
+        },
+        {
+          "token": " Ltd",
+          "percent": 0.2
+        },
+        {
+          "token": " |",
+          "percent": 0.1
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "\n",
+      "wanted": [
+        {
+          "token": "\n",
+          "percent": 99.6
+        },
+        {
+          "token": " ",
+          "percent": 0.2
+        },
+        {
+          "token": " \n",
+          "percent": 0.1
+        },
+        {
+          "token": " //",
+          "percent": 0.0
+        },
+        {
+          "token": "\n ",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\n",
+          "percent": 99.6
+        },
+        {
+          "token": " ",
+          "percent": 0.2
+        },
+        {
+          "token": " \n",
+          "percent": 0.1
+        },
+        {
+          "token": " //",
+          "percent": 0.0
+        },
+        {
+          "token": "\n ",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "\"",
+      "wanted": [
+        {
+          "token": "\"",
+          "percent": 99.9
+        },
+        {
+          "token": "\n",
+          "percent": 0.0
+        },
+        {
+          "token": " \"",
+          "percent": 0.0
+        },
+        {
+          "token": "}",
+          "percent": 0.0
+        },
+        {
+          "token": "\"...",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\"",
+          "percent": 99.9
+        },
+        {
+          "token": "\n",
+          "percent": 0.0
+        },
+        {
+          "token": " \"",
+          "percent": 0.0
+        },
+        {
+          "token": "}",
+          "percent": 0.0
+        },
+        {
+          "token": "\"...",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "inv",
+      "wanted": [
+        {
+          "token": "inv",
+          "percent": 39.4
+        },
+        {
+          "token": "product",
+          "percent": 15.0
+        },
+        {
+          "token": "date",
+          "percent": 4.4
+        },
+        {
+          "token": "item",
+          "percent": 4.1
+        },
+        {
+          "token": "order",
+          "percent": 3.6
+        }
+      ],
+      "allowed": [
+        {
+          "token": "inv",
+          "percent": 98.9
+        },
+        {
+          "token": "in",
+          "percent": 1.0
+        },
+        {
+          "token": "i",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "oice",
+      "wanted": [
+        {
+          "token": "oice",
+          "percent": 99.4
+        },
+        {
+          "token": "_",
+          "percent": 0.2
+        },
+        {
+          "token": "o",
+          "percent": 0.1
+        },
+        {
+          "token": "oic",
+          "percent": 0.1
+        },
+        {
+          "token": "oices",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "oice",
+          "percent": 99.4
+        },
+        {
+          "token": "_",
+          "percent": 0.2
+        },
+        {
+          "token": "o",
+          "percent": 0.1
+        },
+        {
+          "token": "oic",
+          "percent": 0.1
+        },
+        {
+          "token": "oices",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "_",
+      "wanted": [
+        {
+          "token": "_",
+          "percent": 70.5
+        },
+        {
+          "token": "\":",
+          "percent": 10.7
+        },
+        {
+          "token": "Number",
+          "percent": 3.6
+        },
+        {
+          "token": "Date",
+          "percent": 1.8
+        },
+        {
+          "token": "-",
+          "percent": 1.6
+        }
+      ],
+      "allowed": [
+        {
+          "token": "_",
+          "percent": 100.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "number",
+      "wanted": [
+        {
+          "token": "number",
+          "percent": 39.7
+        },
+        {
+          "token": "date",
+          "percent": 27.9
+        },
+        {
+          "token": "id",
+          "percent": 9.2
+        },
+        {
+          "token": "no",
+          "percent": 7.1
+        },
+        {
+          "token": "type",
+          "percent": 4.8
+        }
+      ],
+      "allowed": [
+        {
+          "token": "number",
+          "percent": 99.0
+        },
+        {
+          "token": "num",
+          "percent": 1.0
+        },
+        {
+          "token": "n",
+          "percent": 0.0
+        },
+        {
+          "token": "nu",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "\":",
+      "wanted": [
+        {
+          "token": "\":",
+          "percent": 99.6
+        },
+        {
+          "token": "_",
+          "percent": 0.2
+        },
+        {
+          "token": "\":\"",
+          "percent": 0.1
+        },
+        {
+          "token": "\"",
+          "percent": 0.1
+        },
+        {
+          "token": ":",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\":",
+          "percent": 99.6
+        },
+        {
+          "token": "_",
+          "percent": 0.2
+        },
+        {
+          "token": "\":\"",
+          "percent": 0.1
+        },
+        {
+          "token": "\"",
+          "percent": 0.1
+        },
+        {
+          "token": ":",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": " \"",
+      "wanted": [
+        {
+          "token": " \"",
+          "percent": 98.6
+        },
+        {
+          "token": " \"[",
+          "percent": 0.3
+        },
+        {
+          "token": " ",
+          "percent": 0.2
+        },
+        {
+          "token": " \"\",",
+          "percent": 0.2
+        },
+        {
+          "token": " \"$",
+          "percent": 0.1
+        }
+      ],
+      "allowed": [
+        {
+          "token": " \"",
+          "percent": 98.6
+        },
+        {
+          "token": " \"[",
+          "percent": 0.3
+        },
+        {
+          "token": " ",
+          "percent": 0.2
+        },
+        {
+          "token": " \"\",",
+          "percent": 0.2
+        },
+        {
+          "token": " \"$",
+          "percent": 0.1
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "BL",
+      "wanted": [
+        {
+          "token": "BL",
+          "percent": 99.4
+        },
+        {
+          "token": "1",
+          "percent": 0.1
+        },
+        {
+          "token": "2",
+          "percent": 0.1
+        },
+        {
+          "token": "Bl",
+          "percent": 0.1
+        },
+        {
+          "token": "0",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "BL",
+          "percent": 99.4
+        },
+        {
+          "token": "1",
+          "percent": 0.1
+        },
+        {
+          "token": "2",
+          "percent": 0.1
+        },
+        {
+          "token": "Bl",
+          "percent": 0.1
+        },
+        {
+          "token": "0",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "-",
+      "wanted": [
+        {
+          "token": "-",
+          "percent": 99.7
+        },
+        {
+          "token": "_",
+          "percent": 0.2
+        },
+        {
+          "token": "2",
+          "percent": 0.1
+        },
+        {
+          "token": "S",
+          "percent": 0.0
+        },
+        {
+          "token": " ",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "-",
+          "percent": 99.7
+        },
+        {
+          "token": "_",
+          "percent": 0.2
+        },
+        {
+          "token": "2",
+          "percent": 0.1
+        },
+        {
+          "token": "S",
+          "percent": 0.0
+        },
+        {
+          "token": " ",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "2",
+      "wanted": [
+        {
+          "token": "2",
+          "percent": 99.9
+        },
+        {
+          "token": "0",
+          "percent": 0.0
+        },
+        {
+          "token": "1",
+          "percent": 0.0
+        },
+        {
+          "token": "4",
+          "percent": 0.0
+        },
+        {
+          "token": "3",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "2",
+          "percent": 99.9
+        },
+        {
+          "token": "0",
+          "percent": 0.0
+        },
+        {
+          "token": "1",
+          "percent": 0.0
+        },
+        {
+          "token": "4",
+          "percent": 0.0
+        },
+        {
+          "token": "3",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "2",
+      "wanted": [
+        {
+          "token": "2",
+          "percent": 100.0
+        },
+        {
+          "token": "3",
+          "percent": 0.0
+        },
+        {
+          "token": "1",
+          "percent": 0.0
+        },
+        {
+          "token": "4",
+          "percent": 0.0
+        },
+        {
+          "token": "0",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "2",
+          "percent": 100.0
+        },
+        {
+          "token": "3",
+          "percent": 0.0
+        },
+        {
+          "token": "1",
+          "percent": 0.0
+        },
+        {
+          "token": "4",
+          "percent": 0.0
+        },
+        {
+          "token": "0",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "9",
+      "wanted": [
+        {
+          "token": "9",
+          "percent": 100.0
+        },
+        {
+          "token": "\",",
+          "percent": 0.0
+        },
+        {
+          "token": "1",
+          "percent": 0.0
+        },
+        {
+          "token": "8",
+          "percent": 0.0
+        },
+        {
+          "token": "0",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "9",
+          "percent": 100.0
+        },
+        {
+          "token": "\",",
+          "percent": 0.0
+        },
+        {
+          "token": "1",
+          "percent": 0.0
+        },
+        {
+          "token": "8",
+          "percent": 0.0
+        },
+        {
+          "token": "0",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "1",
+      "wanted": [
+        {
+          "token": "1",
+          "percent": 100.0
+        },
+        {
+          "token": "\",",
+          "percent": 0.0
+        },
+        {
+          "token": "2",
+          "percent": 0.0
+        },
+        {
+          "token": "0",
+          "percent": 0.0
+        },
+        {
+          "token": "4",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "1",
+          "percent": 100.0
+        },
+        {
+          "token": "\",",
+          "percent": 0.0
+        },
+        {
+          "token": "2",
+          "percent": 0.0
+        },
+        {
+          "token": "0",
+          "percent": 0.0
+        },
+        {
+          "token": "4",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "\",",
+      "wanted": [
+        {
+          "token": "\",",
+          "percent": 99.9
+        },
+        {
+          "token": "-",
+          "percent": 0.1
+        },
+        {
+          "token": "\"",
+          "percent": 0.0
+        },
+        {
+          "token": "_",
+          "percent": 0.0
+        },
+        {
+          "token": ".",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\",",
+          "percent": 99.8
+        },
+        {
+          "token": "-",
+          "percent": 0.1
+        },
+        {
+          "token": "\"",
+          "percent": 0.0
+        },
+        {
+          "token": "_",
+          "percent": 0.0
+        },
+        {
+          "token": ".",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "\n",
+      "wanted": [
+        {
+          "token": "\n",
+          "percent": 99.9
+        },
+        {
+          "token": " ",
+          "percent": 0.0
+        },
+        {
+          "token": " //",
+          "percent": 0.0
+        },
+        {
+          "token": "\n   ",
+          "percent": 0.0
+        },
+        {
+          "token": " \n",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\n",
+          "percent": 99.9
+        },
+        {
+          "token": " ",
+          "percent": 0.0
+        },
+        {
+          "token": " //",
+          "percent": 0.0
+        },
+        {
+          "token": "\n   ",
+          "percent": 0.0
+        },
+        {
+          "token": " \n",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "\"",
+      "wanted": [
+        {
+          "token": "\"",
+          "percent": 99.9
+        },
+        {
+          "token": "}",
+          "percent": 0.1
+        },
+        {
+          "token": "\n",
+          "percent": 0.0
+        },
+        {
+          "token": "\"...",
+          "percent": 0.0
+        },
+        {
+          "token": " \"",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\"",
+          "percent": 99.9
+        },
+        {
+          "token": "}",
+          "percent": 0.1
+        },
+        {
+          "token": "\n",
+          "percent": 0.0
+        },
+        {
+          "token": "\"...",
+          "percent": 0.0
+        },
+        {
+          "token": " \"",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "date",
+      "wanted": [
+        {
+          "token": "inv",
+          "percent": 32.5
+        },
+        {
+          "token": "date",
+          "percent": 14.7
+        },
+        {
+          "token": "customer",
+          "percent": 4.3
+        },
+        {
+          "token": "total",
+          "percent": 3.7
+        },
+        {
+          "token": "order",
+          "percent": 3.5
+        }
+      ],
+      "allowed": [
+        {
+          "token": "date",
+          "percent": 98.8
+        },
+        {
+          "token": "d",
+          "percent": 1.1
+        },
+        {
+          "token": "dat",
+          "percent": 0.0
+        },
+        {
+          "token": "da",
+          "percent": 0.0
+        }
+      ],
+      "blocked": true
+    },
+    {
+      "picked": "\":",
+      "wanted": [
+        {
+          "token": "\":",
+          "percent": 58.2
+        },
+        {
+          "token": "_",
+          "percent": 41.6
+        },
+        {
+          "token": "1",
+          "percent": 0.1
+        },
+        {
+          "token": "\"",
+          "percent": 0.0
+        },
+        {
+          "token": "of",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": "\":",
+          "percent": 100.0
+        },
+        {
+          "token": "\"",
+          "percent": 0.0
+        },
+        {
+          "token": "\":\"",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": " \"",
+      "wanted": [
+        {
+          "token": " \"",
+          "percent": 99.5
+        },
+        {
+          "token": " ",
+          "percent": 0.2
+        },
+        {
+          "token": " \"{",
+          "percent": 0.1
+        },
+        {
+          "token": " \"$",
+          "percent": 0.0
+        },
+        {
+          "token": " {",
+          "percent": 0.0
+        }
+      ],
+      "allowed": [
+        {
+          "token": " \"",
+          "percent": 99.5
+        },
+        {
+          "token": " ",
+          "percent": 0.2
+        },
+        {
+          "token": " \"{",
+          "percent": 0.1
+        },
+        {
+          "token": " \"$",
+          "percent": 0.0
+        },
+        {
+          "token": " {",
+          "percent": 0.0
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "3",
+      "wanted": [
+        {
+          "token": "3",
+          "percent": 95.5
+        },
+        {
+          "token": "2",
+          "percent": 2.6
+        },
+        {
+          "token": "0",
+          "percent": 1.4
+        },
+        {
+          "token": "1",
+          "percent": 0.1
+        },
+        {
+          "token": "March",
+          "percent": 0.1
+        }
+      ],
+      "allowed": [
+        {
+          "token": "3",
+          "percent": 95.5
+        },
+        {
+          "token": "2",
+          "percent": 2.6
+        },
+        {
+          "token": "0",
+          "percent": 1.4
+        },
+        {
+          "token": "1",
+          "percent": 0.1
+        },
+        {
+          "token": "March",
+          "percent": 0.1
+        }
+      ],
+      "blocked": false
+    },
+    {
+      "picked": "0",
+      "wanted": [
+        {
+          "token": " March",
+          "percent": 93.4
+        },
+        {
+          "token": "/",
+          "percent": 2.7
+        },
+        {
+          "token": " Mar",
+          "percent": 1.0
+        },
+        {
+          "token": " MA",
+          "percent": 0.6
+        },
+        {
+          "token": "rd",
+          "percent": 0.5
+        }
+      ],
+      "allowed": [
+        {
+          "token": "0",
+          "percent": 86.6
+        },
+        {
+          "token": "3",
+          "percent": 8.6
+        },
+        {
+          "token": "1",
+          "percent": 4.2
+        },
+        {
+          "token": "2",
+          "percent": 0.5
+        },
+        {
+          "token": "4",
+          "percent": 0.1
+        }
+      ],
+      "blocked": true
+    }
+  ],
+  "filled": [
+    {
+      "id": "brightside",
+      "form": {
+        "supplier": "Brightside Lighting",
+        "invoice_number": "BL-2291",
+        "date": "3003-03-20",
+        "items": [
+          {
+            "description": "Desk Lamp",
+            "quantity": 12,
+            "unit_price": 18.5
+          },
+          {
+            "description": "Reading Light",
+            "quantity": 6,
+            "unit_price": 11.0
+          },
+          {
+            "description": "Total Due",
+            "quantity": 288,
+            "unit_price": 288.0
+          }
+        ],
+        "total": 288.0
+      },
+      "adds_up": false,
+      "wrong": [
+        "date",
+        "items"
+      ]
+    },
+    {
+      "id": "hartwell",
+      "form": {
+        "supplier": "Hartwell Ceramics",
+        "invoice_number": "0457",
+        "date": "1404-04-20",
+        "items": [
+          {
+            "description": "466.00",
+            "quantity": 1,
+            "unit_price": 6.4
+          },
+          {
+            "description": "14.99",
+            "quantity": 1,
+            "unit_price": 9.25
+          },
+          {
+            "description": "14.99",
+            "quantity": 1,
+            "unit_price": 9.25
+          },
+          {
+            "description": "14.99",
+            "quantity": 1,
+            "unit_price": 9.25
+          },
+          {
+            "description": "14.99",
+            "quantity": 1,
+            "unit_price": 9.25
+          },
+          {
+            "description": "14.99",
+            "quantity": 1,
+            "unit_price": 9.25
+          }
+        ],
+        "total": 466.0
+      },
+      "adds_up": false,
+      "wrong": [
+        "date",
+        "items"
+      ]
+    },
+    {
+      "id": "ticktock",
+      "form": {
+        "supplier": "Ticktock Clocks",
+        "invoice_number": "77310",
+        "date": "2026-05-02",
+        "items": [
+          {
+            "description": "Wall clock, oak",
+            "quantity": 20,
+            "unit_price": 14.75
+          },
+          {
+            "description": "Wall clock, white",
+            "quantity": 10,
+            "unit_price": 13.9
+          }
+        ],
+        "total": 434.0
+      },
+      "adds_up": true,
+      "wrong": [
+        "supplier"
+      ]
+    },
+    {
+      "id": "loomhouse",
+      "form": {
+        "supplier": "Loomhouse",
+        "invoice_number": "LH/118",
+        "date": "9600-06-09",
+        "items": [
+          {
+            "description": "25 Wool Throws",
+            "quantity": 25,
+            "unit_price": 21.0
+          },
+          {
+            "description": "30 Linen Cushion Cups",
+            "quantity": 30,
+            "unit_price": 7.5
+          },
+          {
+            "description": "750",
+            "quantity": 25,
+            "unit_price": 0.0
+          }
+        ],
+        "total": 750.0
+      },
+      "adds_up": true,
+      "wrong": [
+        "date",
+        "items"
+      ]
+    },
+    {
+      "id": "frameworks",
+      "form": {
+        "supplier": "Frameworks",
+        "invoice_number": "3306",
+        "date": "2176-07-26",
+        "items": [
+          {
+            "description": "18 oak picture frames",
+            "quantity": 1,
+            "unit_price": 12.0
+          },
+          {
+            "description": "8 pairs of bookends",
+            "quantity": 1,
+            "unit_price": 16.5
+          }
+        ],
+        "total": 358.0
+      },
+      "adds_up": false,
+      "wrong": [
+        "date",
+        "items"
+      ]
+    }
+  ]
+}

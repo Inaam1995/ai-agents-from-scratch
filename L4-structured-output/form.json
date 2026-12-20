@@ -1,0 +1,25 @@
+{
+ "type": "object",
+ "properties": {
+  "supplier": {"type": "string"},
+  "invoice_number": {"type": "string"},
+  "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+  "items": {
+   "type": "array",
+   "maxItems": 6,
+   "items": {
+    "type": "object",
+    "properties": {
+     "description": {"type": "string"},
+     "quantity": {"type": "integer"},
+     "unit_price": {"type": "number"}
+    },
+    "required": ["description", "quantity", "unit_price"],
+    "additionalProperties": false
+   }
+  },
+  "total": {"type": "number"}
+ },
+ "required": ["supplier", "invoice_number", "date", "items", "total"],
+ "additionalProperties": false
+}

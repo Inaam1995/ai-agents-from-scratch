@@ -5,7 +5,7 @@ services:
   # The Python of the episodes. The folder of this repository is mounted at /app/examples, so a
   # program saves what it finds beside itself, as the videos read it.
   examples:
-    build: .
+    build: {context: ., target: examples}
     volumes:
       - .:/app/examples
     environment:
@@ -34,6 +34,41 @@ services:
       interval: 5s
       timeout: 5s
       retries: 60
+
+  # The practice site of the web episodes: a made-up supplier's portal, five shops and more, on
+  # your own computer, so that a script may sign in, click and download as often as it likes.
+  # It starts with the browser, or by itself:  docker compose up -d practice-site
+  # then open http://localhost:3002/portal/ (sam@oakandwick.example, password practice-only).
+  practice-site:
+    build: {context: ., target: examples}
+    command: python practice-site/server.py
+    ports: ["127.0.0.1:3002:8000"]
+    volumes:
+      - .:/app/examples:ro
+    cpus: 0.5
+    mem_limit: 128m
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  # The examples image with a browser in it, for Playwright to drive (the web episodes).
+  #   docker compose run --rm browser python W1-browser-automation/download.py
+  # A recorded browser writes its video to public/ in this folder, which Git ignores.
+  browser:
+    build: {context: ., target: browser}
+    volumes:
+      - .:/app/examples
+    environment:
+      CLAUDE_CODE_OAUTH_TOKEN: ${CLAUDE_CODE_OAUTH_TOKEN:-}
+      PRACTICE_SITE_URL: http://practice-site:8000
+      RECORDINGS: /app/examples/public
+    depends_on:
+      practice-site: {condition: service_healthy}
+    shm_size: 1g # Chromium keeps pages in shared memory, and Docker's default of 64 MB is too little
+    cpus: 2
+    mem_limit: 2g
 
 volumes:
   models:

@@ -1,3 +1,6 @@
 # The packages the episodes' code needs, pinned so a run next year behaves like the video.
 # The Claude Agent SDK carries Claude Code inside it, and signs in with your Claude subscription.
 claude-agent-sdk==0.2.190
+# Playwright drives a browser from Python, for the web episodes. The browser itself is only in
+# the `browser` image (Dockerfile). The two versions must be the same.
+playwright==1.65.3

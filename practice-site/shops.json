@@ -1,0 +1,32 @@
+[
+  {"id": "lumen", "name": "Lumen & Co", "layout": "table", "products": [
+    {"name": "Harbour desk lamp", "price": 34.0, "in_stock": true},
+    {"name": "Harbour floor lamp", "price": 79.0, "in_stock": false},
+    {"name": "Oak frame, A4", "price": 18.5, "in_stock": true},
+    {"name": "Oak frame, A3", "price": 24.0, "in_stock": true}
+  ]},
+  {"id": "brasstacks", "name": "Brass Tacks", "layout": "cards", "products": [
+    {"name": "Foundry desk lamp", "price": 29.5, "in_stock": true},
+    {"name": "Foundry clamp lamp", "price": 36.0, "in_stock": true},
+    {"name": "Riveted frame, small", "price": 21.0, "in_stock": false},
+    {"name": "Riveted frame, large", "price": 27.5, "in_stock": true}
+  ]},
+  {"id": "nordlys", "name": "Nordlys", "layout": "list", "products": [
+    {"name": "Fjord floor lamp", "price": 88.0, "in_stock": true, "left": 3},
+    {"name": "Fjord reading light", "price": 41.0, "in_stock": false, "left": 0},
+    {"name": "Birch frame, small", "price": 16.0, "in_stock": true, "left": 12},
+    {"name": "Birch frame, large", "price": 22.5, "in_stock": true, "left": 1}
+  ]},
+  {"id": "hearth", "name": "Hearth & Home", "layout": "prose", "products": [
+    {"name": "Ember table lamp", "price": 52.0, "in_stock": true, "says": "The Ember table lamp is back at £52, and we have plenty."},
+    {"name": "Linen shade lamp", "price": 38.5, "in_stock": false, "says": "Our Linen shade lamp (£38.50) is sold out until June."},
+    {"name": "Walnut photo frame", "price": 19.0, "in_stock": true, "says": "New this month: the Walnut photo frame, £19, ready to post."},
+    {"name": "Double walnut frame", "price": 33.0, "in_stock": false, "says": "The Double walnut frame costs £33. We are waiting for the next delivery, so you cannot order it yet."}
+  ]},
+  {"id": "kiln", "name": "Kiln Street Studio", "layout": "grid", "products": [
+    {"name": "Glazed desk lamp", "price": 44.0, "in_stock": true, "was": 55.0},
+    {"name": "Glazed pendant", "price": 61.0, "in_stock": false},
+    {"name": "Stoneware frame", "price": 26.0, "in_stock": true},
+    {"name": "Mini stoneware frame", "price": 14.5, "in_stock": true}
+  ]}
+]

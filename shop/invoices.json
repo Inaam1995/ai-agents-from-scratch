@@ -1,0 +1,28 @@
+[
+ {
+  "id": "brightside",
+  "email": "From: accounts@brightside-lighting.example\nSubject: Invoice BL-2291\n\nHi Sam,\n\nHope you're well. Invoice BL-2291 for last week's delivery, dated 3 March 2026:\n\n12 x desk lamp (brass) at 18.50 each\n6 x reading light at 11.00 each\n\nTotal due: 288.00 pounds, payable within 30 days.\n\nThanks,\nPriya\nBrightside Lighting",
+  "truth": {"supplier": "Brightside Lighting", "invoice_number": "BL-2291", "date": "2026-03-03", "items": [{"description": "desk lamp (brass)", "quantity": 12, "unit_price": 18.5}, {"description": "reading light", "quantity": 6, "unit_price": 11.0}], "total": 288.0}
+ },
+ {
+  "id": "hartwell",
+  "email": "From: orders@hartwellceramics.example\nSubject: your order + invoice\n\nSam - the mugs went out this morning, sorry for the delay, the kiln was down for two days.\n\nInvoice no. 0457, 14/04/2026. Forty ceramic mug sets, 9.25 a set, and fifteen plant pots at 6.40. That comes to 466.00 in all.\n\nBank details as before.\n\nJo, Hartwell Ceramics",
+  "truth": {"supplier": "Hartwell Ceramics", "invoice_number": "0457", "date": "2026-04-14", "items": [{"description": "ceramic mug set", "quantity": 40, "unit_price": 9.25}, {"description": "plant pot", "quantity": 15, "unit_price": 6.4}], "total": 466.0}
+ },
+ {
+  "id": "ticktock",
+  "email": "From: billing@ticktock-clocks.example\nSubject: INV 77310\n\nTICK & TOCK CLOCKWORKS\nINVOICE 77310          DATE 2026-05-02\n\nQTY   ITEM                 UNIT     LINE\n20    Wall clock, oak      14.75    295.00\n10    Wall clock, white    13.90    139.00\n\nTOTAL                               434.00\n\nPlease quote the invoice number with your payment.",
+  "truth": {"supplier": "Tick & Tock Clockworks", "invoice_number": "77310", "date": "2026-05-02", "items": [{"description": "Wall clock, oak", "quantity": 20, "unit_price": 14.75}, {"description": "Wall clock, white", "quantity": 10, "unit_price": 13.9}], "total": 434.0}
+ },
+ {
+  "id": "loomhouse",
+  "email": "From: hello@loomhouse.example\nSubject: Re: Re: throws and cushion covers\n\nHi Sam, yes, both lines are back in stock, and thank you for the quick reorder!\n\nHere is the invoice (number LH/118, dated the 9th of June 2026). You had 25 wool throws at 21.00 and 30 linen cushion covers at 7.50, which makes 750.00. I've left the carriage off this time as a thank you.\n\nBest,\nMarta at Loomhouse",
+  "truth": {"supplier": "Loomhouse", "invoice_number": "LH/118", "date": "2026-06-09", "items": [{"description": "wool throw", "quantity": 25, "unit_price": 21.0}, {"description": "linen cushion cover", "quantity": 30, "unit_price": 7.5}], "total": 750.0}
+ },
+ {
+  "id": "frameworks",
+  "email": "From: sales@frameworks-oak.example\nSubject: Invoice 3306\n\nDear Sam,\n\nPlease find our invoice 3306 of 21 July 2026 below.\n\n18 oak picture frames @ 12.00\n8 pairs of bookends @ 16.50\n\nInvoice total: 358.00\n\nKind regards,\nDev\nFrameworks",
+  "truth": {"supplier": "Frameworks", "invoice_number": "3306", "date": "2026-07-21", "items": [{"description": "oak picture frame", "quantity": 18, "unit_price": 12.0}, {"description": "pair of bookends", "quantity": 8, "unit_price": 16.5}], "total": 358.0},
+  "note": "The supplier's own total is wrong: 18 x 12.00 + 8 x 16.50 is 348.00, not 358.00. A correct reading of this email still fails the check, which is the point."
+ }
+]

@@ -1,0 +1,126 @@
+{
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "filled": [
+    {
+      "id": "brightside",
+      "form": {
+        "supplier": "Brightside Lighting",
+        "invoice_number": "BL-2291",
+        "date": "2026-03-03",
+        "items": [
+          {
+            "description": "Desk lamp (brass)",
+            "quantity": 12,
+            "unit_price": 18.5
+          },
+          {
+            "description": "Reading light",
+            "quantity": 6,
+            "unit_price": 11
+          }
+        ],
+        "total": 288
+      },
+      "adds_up": true,
+      "wrong": []
+    },
+    {
+      "id": "hartwell",
+      "form": {
+        "supplier": "Hartwell Ceramics",
+        "invoice_number": "0457",
+        "date": "2026-04-14",
+        "items": [
+          {
+            "description": "Ceramic mug set",
+            "quantity": 40,
+            "unit_price": 9.25
+          },
+          {
+            "description": "Plant pot",
+            "quantity": 15,
+            "unit_price": 6.4
+          }
+        ],
+        "total": 466
+      },
+      "adds_up": true,
+      "wrong": []
+    },
+    {
+      "id": "ticktock",
+      "form": {
+        "supplier": "Tick & Tock Clockworks",
+        "invoice_number": "77310",
+        "date": "2026-05-02",
+        "items": [
+          {
+            "description": "Wall clock, oak",
+            "quantity": 20,
+            "unit_price": 14.75
+          },
+          {
+            "description": "Wall clock, white",
+            "quantity": 10,
+            "unit_price": 13.9
+          }
+        ],
+        "total": 434
+      },
+      "adds_up": true,
+      "wrong": []
+    },
+    {
+      "id": "loomhouse",
+      "form": {
+        "supplier": "Loomhouse",
+        "invoice_number": "LH/118",
+        "date": "2026-06-09",
+        "items": [
+          {
+            "description": "Wool throw",
+            "quantity": 25,
+            "unit_price": 21
+          },
+          {
+            "description": "Linen cushion cover",
+            "quantity": 30,
+            "unit_price": 7.5
+          }
+        ],
+        "total": 750
+      },
+      "adds_up": true,
+      "wrong": []
+    },
+    {
+      "id": "frameworks",
+      "form": {
+        "supplier": "Frameworks",
+        "invoice_number": "3306",
+        "date": "2026-07-21",
+        "items": [
+          {
+            "description": "Oak picture frame",
+            "quantity": 18,
+            "unit_price": 12
+          },
+          {
+            "description": "Bookends (pair)",
+            "quantity": 8,
+            "unit_price": 16.5
+          }
+        ],
+        "total": 358
+      },
+      "adds_up": false,
+      "wrong": []
+    }
+  ],
+  "input_tokens": 1890,
+  "output_tokens": 4167,
+  "thinking_tokens": 3328,
+  "seconds": 32.0,
+  "dollars": 0.0989
+}

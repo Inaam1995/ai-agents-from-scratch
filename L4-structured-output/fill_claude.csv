@@ -1,0 +1,11 @@
+supplier,invoice_number,date,description,quantity,unit_price,adds_up
+Brightside Lighting,BL-2291,2026-03-03,Desk lamp (brass),12,18.5,True
+Brightside Lighting,BL-2291,2026-03-03,Reading light,6,11,True
+Hartwell Ceramics,0457,2026-04-14,Ceramic mug set,40,9.25,True
+Hartwell Ceramics,0457,2026-04-14,Plant pot,15,6.4,True
+Tick & Tock Clockworks,77310,2026-05-02,"Wall clock, oak",20,14.75,True
+Tick & Tock Clockworks,77310,2026-05-02,"Wall clock, white",10,13.9,True
+Loomhouse,LH/118,2026-06-09,Wool throw,25,21,True
+Loomhouse,LH/118,2026-06-09,Linen cushion cover,30,7.5,True
+Frameworks,3306,2026-07-21,Oak picture frame,18,12,False
+Frameworks,3306,2026-07-21,Bookends (pair),8,16.5,False
