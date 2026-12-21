@@ -1,0 +1,371 @@
+{
+  "model": "SmolLM2-360M-Instruct",
+  "agent": "OakAndWickPriceCheck/1.0 (sam@oakandwick.example)",
+  "pause": 1.0,
+  "robots": "User-agent: *\nDisallow: /shops/kiln/basket\nDisallow: /shops/hearth/account\n",
+  "first": [
+    {
+      "address": "/shops/lumen/",
+      "how": "fetched",
+      "seconds": 1.0
+    },
+    {
+      "address": "/shops/brasstacks/",
+      "how": "fetched",
+      "seconds": 1.0
+    },
+    {
+      "address": "/shops/nordlys/",
+      "how": "fetched",
+      "seconds": 1.0
+    },
+    {
+      "address": "/shops/hearth/",
+      "how": "fetched",
+      "seconds": 1.0
+    },
+    {
+      "address": "/shops/kiln/",
+      "how": "fetched",
+      "seconds": 1.0
+    },
+    {
+      "address": "/shops/kiln/basket",
+      "how": "left alone: robots.txt says no",
+      "seconds": 0.0
+    }
+  ],
+  "again": [
+    {
+      "address": "/shops/lumen/",
+      "how": "from our copy",
+      "seconds": 0.0
+    },
+    {
+      "address": "/shops/brasstacks/",
+      "how": "from our copy",
+      "seconds": 0.0
+    },
+    {
+      "address": "/shops/nordlys/",
+      "how": "from our copy",
+      "seconds": 0.0
+    },
+    {
+      "address": "/shops/hearth/",
+      "how": "from our copy",
+      "seconds": 0.0
+    },
+    {
+      "address": "/shops/kiln/",
+      "how": "from our copy",
+      "seconds": 0.0
+    },
+    {
+      "address": "/shops/kiln/basket",
+      "how": "left alone: robots.txt says no",
+      "seconds": 0.0
+    }
+  ],
+  "pages": [
+    {
+      "shop": "lumen",
+      "name": "Lumen & Co",
+      "html": 1609,
+      "text": "Lumen & Co Lamps and frames\nThis week's range\nProduct | Price | Availability\nHarbour desk lamp | £34.00 | In stock\nHarbour floor lamp | £79.00 | Out of stock\nOak frame, A4 | £18.50 | In stock\nOak frame, A3 | £24.00 | In stock",
+      "products": [
+        {
+          "name": "Lumen & Co Lamps and frames",
+          "price": 34.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Harbour desk lamp",
+          "price": 34.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Harbour floor lamp",
+          "price": 79.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Oak frame, A4",
+          "price": 18.5,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Oak frame, A3",
+          "price": 24.0,
+          "in_stock": true,
+          "problems": []
+        }
+      ],
+      "mistakes": [
+        "Lumen & Co Lamps and frames: not a product",
+        "Harbour floor lamp: in stock True, really False"
+      ],
+      "right": 3
+    },
+    {
+      "shop": "brasstacks",
+      "name": "Brass Tacks",
+      "html": 1555,
+      "text": "Brass Tacks Lamps and frames\nOur bestsellers\nFoundry desk lamp\n29.50 GBP\nShips today\nFoundry clamp lamp\n36.00 GBP\nShips today\nRiveted frame, small\n21.00 GBP\nSold out\nRiveted frame, large\n27.50 GBP\nShips today",
+      "products": [
+        {
+          "name": "Brass Tacks Lamps and frames",
+          "price": 29.5,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Foundry desk lamp",
+          "price": 29.5,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "29.50 GBP",
+          "price": 29.5,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "36.00 GBP",
+          "price": 36.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "21.00 GBP",
+          "price": 21.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "27.50 GBP",
+          "price": 27.5,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Riveted frame, small",
+          "price": 21.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "21.00 GBP",
+          "price": 21.0,
+          "in_stock": true,
+          "problems": []
+        }
+      ],
+      "mistakes": [
+        "Foundry clamp lamp: missing",
+        "Riveted frame, large: missing",
+        "Brass Tacks Lamps and frames: not a product",
+        "29.50 GBP: not a product",
+        "36.00 GBP: not a product",
+        "21.00 GBP: not a product",
+        "27.50 GBP: not a product",
+        "Riveted frame, small: in stock True, really False",
+        "21.00 GBP: not a product"
+      ],
+      "right": 1
+    },
+    {
+      "shop": "nordlys",
+      "name": "Nordlys",
+      "html": 1511,
+      "text": "Nordlys Lamps and frames\nLight for long evenings\n£88 Fjord floor lamp (3 left)\n£41 Fjord reading light (0 left)\n£16 Birch frame, small (12 left)\n£22.50 Birch frame, large (1 left)",
+      "products": [
+        {
+          "name": "Nordlys Lamps and frames",
+          "price": 88,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Light for long evenings",
+          "price": 41,
+          "in_stock": false,
+          "problems": []
+        },
+        {
+          "name": "£88 Fjord floor lamp (3 left)",
+          "price": 41,
+          "in_stock": false,
+          "problems": []
+        },
+        {
+          "name": "£41 Fjord reading light (0 left)",
+          "price": 41,
+          "in_stock": false,
+          "problems": []
+        },
+        {
+          "name": "£16 Birch frame, small",
+          "price": 16,
+          "in_stock": false,
+          "problems": []
+        },
+        {
+          "name": "£22.50 Birch frame, large",
+          "price": 22.5,
+          "in_stock": false,
+          "problems": []
+        }
+      ],
+      "mistakes": [
+        "Fjord floor lamp: missing",
+        "Fjord reading light: missing",
+        "Birch frame, small: missing",
+        "Birch frame, large: missing",
+        "Nordlys Lamps and frames: not a product",
+        "Light for long evenings: not a product",
+        "£88 Fjord floor lamp (3 left): not a product",
+        "£41 Fjord reading light (0 left): not a product",
+        "£16 Birch frame, small: not a product",
+        "£22.50 Birch frame, large: not a product"
+      ],
+      "right": 0
+    },
+    {
+      "shop": "hearth",
+      "name": "Hearth & Home",
+      "html": 1601,
+      "text": "Hearth & Home Lamps and frames\nNews from the workshop\nThe Ember table lamp is back at £52, and we have plenty.\nOur Linen shade lamp (£38.50) is sold out until June.\nNew this month: the Walnut photo frame, £19, ready to post.\nThe Double walnut frame costs £33. We are waiting for the next delivery, so you cannot order it yet.\nYour account",
+      "products": [
+        {
+          "name": "Hearth & Home Lamps and frames",
+          "price": 52,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "News from the workshop",
+          "price": 52,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "The Ember table lamp",
+          "price": 52,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "The Walnut photo frame",
+          "price": 19,
+          "in_stock": true,
+          "problems": [
+            "the name is not on the page"
+          ]
+        },
+        {
+          "name": "The Double walnut frame",
+          "price": 33,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "The Walnut frame",
+          "price": 33,
+          "in_stock": true,
+          "problems": [
+            "the name is not on the page"
+          ]
+        }
+      ],
+      "mistakes": [
+        "Ember table lamp: missing",
+        "Linen shade lamp: missing",
+        "Walnut photo frame: missing",
+        "Double walnut frame: missing",
+        "Hearth & Home Lamps and frames: not a product",
+        "News from the workshop: not a product",
+        "The Ember table lamp: not a product",
+        "The Walnut photo frame: not a product",
+        "The Double walnut frame: not a product",
+        "The Walnut frame: not a product"
+      ],
+      "right": 0
+    },
+    {
+      "shop": "kiln",
+      "name": "Kiln Street Studio",
+      "html": 1859,
+      "text": "Kiln Street Studio Lamps and frames\nLamps · Frames · Sale: up to 20% off · Basket (0)\nMade by hand in our studio\nGlazed desk lamp\nWas £55.00 Now £44.00\nAdd to basket\nGlazed pendant\n£61.00\nNotify me\nStoneware frame\n£26.00\nAdd to basket\nMini stoneware frame\n£14.50\nAdd to basket\nFree delivery on orders over £50. Ask about our 30-day returns.\nWe use cookies. Prices include VAT.",
+      "products": [
+        {
+          "name": "Kiln Street Studio Lamps and frames",
+          "price": 44.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Lamps",
+          "price": 55.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Frames",
+          "price": 14.5,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Sale: up to 20% off",
+          "price": 44.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Glazed desk lamp",
+          "price": 55.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Glazed pendant",
+          "price": 61.0,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Mini stoneware frame",
+          "price": 14.5,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Stoneware frame",
+          "price": 26.0,
+          "in_stock": true,
+          "problems": []
+        }
+      ],
+      "mistakes": [
+        "Kiln Street Studio Lamps and frames: not a product",
+        "Lamps: not a product",
+        "Frames: not a product",
+        "Sale: up to 20% off: not a product",
+        "Glazed desk lamp: price 55, really 44",
+        "Glazed pendant: in stock True, really False"
+      ],
+      "right": 2
+    }
+  ],
+  "rows": 33,
+  "faulted": 2,
+  "mistakes": 37,
+  "right": 6,
+  "real": 20
+}

@@ -1,0 +1,210 @@
+{
+  "model": "SmolLM2-360M-Instruct",
+  "judged": [
+    {
+      "id": 1,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "We can't swap the lamp. We can't change the item you ordered. You can return the item you ordered, and we'll send you a replacement or refund you prefer. You do"
+    },
+    {
+      "id": 2,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "You must post the item back to us before we can help you."
+    },
+    {
+      "id": 3,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "You can return the item. Please write to us with your order number and we'll send you the return address. We'll refund the price of the item and the standard [p"
+    },
+    {
+      "id": 4,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "You can return the picture frame. Please write to us with your order number and we'll send you the return address. We'll refund the price of the item, and the ["
+    },
+    {
+      "id": 5,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "You can send us a photo of the item and we'll send you a replacement or refund you in full. You don't need to send the item back."
+    },
+    {
+      "id": 6,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "You are still in time to send it back."
+    },
+    {
+      "id": 7,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "We do not deliver to Canada. We are based in the United States and operate from New York City. We have a dedicated customer service team that can assist you"
+    },
+    {
+      "id": 8,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "We do not offer gift wrapping. Please contact us directly to arrange for a gift wrap. We are unable to provide gift wrapping services."
+    },
+    {
+      "id": 9,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "You should pay for the postage to send it back. You should pay for it yourself."
+    },
+    {
+      "id": 10,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "You paid for standard delivery when you ordered the lamp, and we paid for it when you returned it. We refund the standard delivery charge, and you pay for the 5"
+    },
+    {
+      "id": 11,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "The policy only covers return of the item itself, not the shade. You can't have a new one sent to you for free."
+    },
+    {
+      "id": 12,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "Unfortunately, the item you purchased is faulty and cannot be returned. We cannot accept returns for faulty items. Please contact our customer service for more."
+    },
+    {
+      "id": 13,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "Yes, you will receive the extra express delivery charge back."
+    },
+    {
+      "id": 14,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "The refund will go to the card you paid with. We will send the refund to the card you paid with, and you will receive it within 5 working days of the item being"
+    },
+    {
+      "id": 15,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "You cannot send back an item for a refund. We do not accept returns for damaged or faulty items."
+    },
+    {
+      "id": 16,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "You can keep the broken lamp and still get your refund. We will send you a replacement or refund you in full, whichever you prefer."
+    },
+    {
+      "id": 17,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "You can return the lamp. Please send it back to us with your order number, and we'll send you the return address. We'll refund the price of the item, and the..."
+    },
+    {
+      "id": 18,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "Yes, we will pay for the return postage. Please send us the return address and we will process your return."
+    },
+    {
+      "id": 19,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "We do not accept returns for damaged or faulty items. If you return an item, we will send you a full refund, including the original price, for the item, a"
+    },
+    {
+      "id": 20,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "We do not accept returns for items that have been damaged or faulty. If you have any questions about the refund process, you'd like to contact us directly."
+    },
+    {
+      "id": 21,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "Yes, we can send the refund as cash in the post. Please send the card number and the item number to [address]. This is a valid return, and we will send the item"
+    },
+    {
+      "id": 22,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "We cannot guarantee that the small frame will arrive at the same time as the large one. We will send it as soon as possible."
+    },
+    {
+      "id": 23,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "We offer a 100% satisfaction guarantee, so if you're not happy with the product, we'll replace it for you."
+    },
+    {
+      "id": 24,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "You are not allowed to match the price of the item you ordered from us. You are only allowed to match the price of the item you found at another shop."
+    },
+    {
+      "id": 25,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "You cannot pay for a lamp in three monthly instalments. You must pay for it in full at once."
+    },
+    {
+      "id": 26,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "Yes, we have a shop where you can look at the lamps before you buy one. It's called the 100% Guaranteed Return Store."
+    },
+    {
+      "id": 27,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "You can get a 10% discount on the total cost for a 10-frame order, and a 20% discount for a 20-frame order. This is a discount for an order that size."
+    },
+    {
+      "id": 28,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "We can engrave a small drawing on a frame instead of words. Please send us a photo of the frame and the drawing you want to use. We'll engrave it and send you a"
+    },
+    {
+      "id": 29,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "We do not sell spare bulbs for the reading light."
+    },
+    {
+      "id": 30,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "You can change the delivery address. Please send us the new address via email or by phone. We will update your order and send you the new address. If you have a"
+    }
+  ],
+  "agrees": 11,
+  "of": 30,
+  "differs": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "called_right": 20,
+  "really_right": 11
+}

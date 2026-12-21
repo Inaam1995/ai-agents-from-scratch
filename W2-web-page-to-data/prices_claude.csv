@@ -1,0 +1,21 @@
+shop,name,price,in_stock
+Lumen & Co,Harbour desk lamp,34,True
+Lumen & Co,Harbour floor lamp,79,False
+Lumen & Co,"Oak frame, A4",18.5,True
+Lumen & Co,"Oak frame, A3",24,True
+Brass Tacks,Foundry desk lamp,29.5,True
+Brass Tacks,Foundry clamp lamp,36,True
+Brass Tacks,"Riveted frame, small",21,False
+Brass Tacks,"Riveted frame, large",27.5,True
+Nordlys,Fjord floor lamp,88,True
+Nordlys,Fjord reading light,41,False
+Nordlys,"Birch frame, small",16,True
+Nordlys,"Birch frame, large",22.5,True
+Hearth & Home,Ember table lamp,52,True
+Hearth & Home,Linen shade lamp,38.5,False
+Hearth & Home,Walnut photo frame,19,True
+Hearth & Home,Double walnut frame,33,False
+Kiln Street Studio,Glazed desk lamp,44,True
+Kiln Street Studio,Glazed pendant,61,False
+Kiln Street Studio,Stoneware frame,26,True
+Kiln Street Studio,Mini stoneware frame,14.5,True

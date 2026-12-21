@@ -1,0 +1,175 @@
+{
+  "model": "claude-opus-5-5",
+  "pages": [
+    {
+      "shop": "lumen",
+      "name": "Lumen & Co",
+      "products": [
+        {
+          "name": "Harbour desk lamp",
+          "price": 34,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Harbour floor lamp",
+          "price": 79,
+          "in_stock": false,
+          "problems": []
+        },
+        {
+          "name": "Oak frame, A4",
+          "price": 18.5,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Oak frame, A3",
+          "price": 24,
+          "in_stock": true,
+          "problems": []
+        }
+      ],
+      "mistakes": [],
+      "right": 4
+    },
+    {
+      "shop": "brasstacks",
+      "name": "Brass Tacks",
+      "products": [
+        {
+          "name": "Foundry desk lamp",
+          "price": 29.5,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Foundry clamp lamp",
+          "price": 36,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Riveted frame, small",
+          "price": 21,
+          "in_stock": false,
+          "problems": []
+        },
+        {
+          "name": "Riveted frame, large",
+          "price": 27.5,
+          "in_stock": true,
+          "problems": []
+        }
+      ],
+      "mistakes": [],
+      "right": 4
+    },
+    {
+      "shop": "nordlys",
+      "name": "Nordlys",
+      "products": [
+        {
+          "name": "Fjord floor lamp",
+          "price": 88,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Fjord reading light",
+          "price": 41,
+          "in_stock": false,
+          "problems": []
+        },
+        {
+          "name": "Birch frame, small",
+          "price": 16,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Birch frame, large",
+          "price": 22.5,
+          "in_stock": true,
+          "problems": []
+        }
+      ],
+      "mistakes": [],
+      "right": 4
+    },
+    {
+      "shop": "hearth",
+      "name": "Hearth & Home",
+      "products": [
+        {
+          "name": "Ember table lamp",
+          "price": 52,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Linen shade lamp",
+          "price": 38.5,
+          "in_stock": false,
+          "problems": []
+        },
+        {
+          "name": "Walnut photo frame",
+          "price": 19,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Double walnut frame",
+          "price": 33,
+          "in_stock": false,
+          "problems": []
+        }
+      ],
+      "mistakes": [],
+      "right": 4
+    },
+    {
+      "shop": "kiln",
+      "name": "Kiln Street Studio",
+      "products": [
+        {
+          "name": "Glazed desk lamp",
+          "price": 44,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Glazed pendant",
+          "price": 61,
+          "in_stock": false,
+          "problems": []
+        },
+        {
+          "name": "Stoneware frame",
+          "price": 26,
+          "in_stock": true,
+          "problems": []
+        },
+        {
+          "name": "Mini stoneware frame",
+          "price": 14.5,
+          "in_stock": true,
+          "problems": []
+        }
+      ],
+      "mistakes": [],
+      "right": 4
+    }
+  ],
+  "rows": 20,
+  "faulted": 0,
+  "mistakes": 0,
+  "right": 20,
+  "real": 20,
+  "input_tokens": 1783,
+  "output_tokens": 1572,
+  "thinking_tokens": 827,
+  "seconds": 12.4,
+  "dollars": 0.046
+}

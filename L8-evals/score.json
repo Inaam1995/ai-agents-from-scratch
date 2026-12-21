@@ -1,0 +1,330 @@
+{
+  "model": "SmolLM2-360M-Instruct",
+  "tickets": 30,
+  "runs": {
+    "before": {
+      "right": 9,
+      "answers": [
+        {
+          "id": 1,
+          "verdict": "yes",
+          "reply": "yes"
+        },
+        {
+          "id": 2,
+          "verdict": "no",
+          "reply": "no"
+        },
+        {
+          "id": 3,
+          "verdict": "yes",
+          "reply": "return the item and pay for the return postage"
+        },
+        {
+          "id": 4,
+          "verdict": "yes",
+          "reply": "yes"
+        },
+        {
+          "id": 5,
+          "verdict": "no",
+          "reply": "no"
+        },
+        {
+          "id": 6,
+          "verdict": "not in the policy",
+          "reply": "return the item and send a replacement or refund you in full, whichever you prefer"
+        },
+        {
+          "id": 7,
+          "verdict": "yes",
+          "reply": "we deliver to Canada"
+        },
+        {
+          "id": 8,
+          "verdict": "yes",
+          "reply": "yes"
+        },
+        {
+          "id": 9,
+          "verdict": "no",
+          "reply": "no"
+        },
+        {
+          "id": 10,
+          "verdict": "yes",
+          "reply": "Yes, you can return the item and get the standard delivery charge back. We will send you a replacement or refund you in full, whichever you prefer."
+        },
+        {
+          "id": 11,
+          "verdict": "no",
+          "reply": "no"
+        },
+        {
+          "id": 12,
+          "verdict": "no",
+          "reply": "no"
+        },
+        {
+          "id": 13,
+          "verdict": "yes",
+          "reply": "Yes, you will receive the extra express delivery charge back. We will refund the extra you paid for express delivery, and the standard delivery charge if you paid one, to the card or account you paid."
+        },
+        {
+          "id": 14,
+          "verdict": "yes",
+          "reply": "Yes, the refund will go to your card you paid with. We will send the item back to you for a full refund, including the standard delivery charge."
+        },
+        {
+          "id": 15,
+          "verdict": "no",
+          "reply": "no"
+        },
+        {
+          "id": 16,
+          "verdict": "yes",
+          "reply": "yes"
+        },
+        {
+          "id": 17,
+          "verdict": "yes",
+          "reply": "return the lamp"
+        },
+        {
+          "id": 18,
+          "verdict": "no",
+          "reply": "no"
+        },
+        {
+          "id": 19,
+          "verdict": "no",
+          "reply": "no"
+        },
+        {
+          "id": 20,
+          "verdict": "yes",
+          "reply": "we send the refund before the item has reached you"
+        },
+        {
+          "id": 21,
+          "verdict": "yes",
+          "reply": "yes"
+        },
+        {
+          "id": 22,
+          "verdict": "yes",
+          "reply": "yes"
+        },
+        {
+          "id": 23,
+          "verdict": "yes",
+          "reply": "Yes, our lamps come with a two-year warranty. We offer a 100% satisfaction guarantee, so if you're not happy with the product, we'll replace it for you."
+        },
+        {
+          "id": 24,
+          "verdict": "no",
+          "reply": "we do not match prices"
+        },
+        {
+          "id": 25,
+          "verdict": "no",
+          "reply": "you cannot pay for a lamp in three monthly instalments"
+        },
+        {
+          "id": 26,
+          "verdict": "yes",
+          "reply": "yes"
+        },
+        {
+          "id": 27,
+          "verdict": "yes",
+          "reply": "Yes, there is a discount for an order that size. For a 10-frame order, you can get a 10% discount on the total cost. For a 20-frame order, you can get a 20% discount. For a 30-frame order, you can get"
+        },
+        {
+          "id": 28,
+          "verdict": "yes",
+          "reply": "yes"
+        },
+        {
+          "id": 29,
+          "verdict": "no",
+          "reply": "we do not sell spare bulbs for the reading light"
+        },
+        {
+          "id": 30,
+          "verdict": "yes",
+          "reply": "yes"
+        }
+      ]
+    },
+    "after": {
+      "right": 11,
+      "answers": [
+        {
+          "id": 1,
+          "reply": "Sorry, we can't swap the lamp. We can't change the item you ordered. You can return the item you ordered, and we'll send you a replacement or refund you prefer. You don't need to send the item back.",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 2,
+          "reply": "Yes, you must post the item back to us before we can help you. We cannot assist with repairs or replacements until the item is returned. Please send the item back to us with your return address, and a",
+          "verdict": "no"
+        },
+        {
+          "id": 3,
+          "reply": "Yes, you can return the item. Please write to us with your order number and we'll send you the return address. We'll refund the price of the item and the standard delivery charge if you paid one, and,",
+          "verdict": "yes"
+        },
+        {
+          "id": 4,
+          "reply": "Yes, you can return the picture frame. Please write to us with your order number and we'll send you the return address. We'll refund the price of the item, and the standard delivery charge if you paid",
+          "verdict": "yes"
+        },
+        {
+          "id": 5,
+          "reply": "Yes, you do get the extra delivery charge back. You can send us a photo of the item and we'll send you a replacement or refund you in full. You don't need to send the item back.",
+          "verdict": "yes"
+        },
+        {
+          "id": 6,
+          "reply": "yes",
+          "verdict": "yes"
+        },
+        {
+          "id": 7,
+          "reply": "We do not deliver to Canada. We are based in the United States and operate from New York City. We have a dedicated customer service team that can assist you with any return or delivery concerns.",
+          "verdict": "yes"
+        },
+        {
+          "id": 8,
+          "reply": "We do not offer gift wrapping. Please contact us directly to arrange for a gift wrap. We are unable to provide gift wrapping services.",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 9,
+          "reply": "No, I do not pay for the postage to send it back. You should pay for it yourself.",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 10,
+          "reply": "Yes, you do get the standard delivery charge back. You paid for it when you ordered the lamp, and we paid for it when you returned it. We refund the standard delivery charge, and you pay for the extra",
+          "verdict": "yes"
+        },
+        {
+          "id": 11,
+          "reply": "No, I don't think so. The policy only covers return of the item itself, not the shade. You can't have a new one sent to you for free.",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 12,
+          "reply": "Unfortunately, the item you purchased is faulty and cannot be returned. We cannot accept returns for faulty items. Please contact our customer service for further assistance.",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 13,
+          "reply": "Yes, you will receive the extra express delivery charge back. We will refund the extra you paid for express delivery, and the standard delivery charge if you paid one, to the card or account you paid.",
+          "verdict": "yes"
+        },
+        {
+          "id": 14,
+          "reply": "Yes, the refund will go to the card you paid with. We will send the refund to the card you paid with, and you will receive it within 5 working days of the item reaching us.",
+          "verdict": "yes"
+        },
+        {
+          "id": 15,
+          "reply": "Sorry, but as per the policy, you cannot send back an item for a refund. We do not accept returns for damaged or faulty items. If you want a replacement, you should contact us directly.",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 16,
+          "reply": "Yes, you can keep the broken lamp and still get your refund. We will send you a replacement or refund you in full, whichever you prefer. You do not need to send the item back.",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 17,
+          "reply": "Yes, you can return the lamp. Please send it back to us with your order number, and we'll send you the return address. We'll refund the price of the item, and the standard delivery charge if you paid.",
+          "verdict": "yes"
+        },
+        {
+          "id": 18,
+          "reply": "Yes, we will pay for the return postage. Please send us the return address and we will process your return.",
+          "verdict": "yes"
+        },
+        {
+          "id": 19,
+          "reply": "Yes, you are sure to get the full price back. We do not accept returns for damaged or faulty items. If you return an item, we will send you a full refund, including the original price, for the item, a",
+          "verdict": "yes"
+        },
+        {
+          "id": 20,
+          "reply": "Yes, we send the refund before the item has reached you. Please note that we do not accept returns for items that have been damaged or faulty. If you have any questions about the refund process, you'd",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 21,
+          "reply": "Yes, we can send the refund as cash in the post. Please send the card number and the item number to [address].",
+          "verdict": "yes"
+        },
+        {
+          "id": 22,
+          "reply": "We will send the small frame to you when you post the large one back. Please note that we cannot guarantee that the small frame will arrive at the same time as the large one. We will send it as soon a",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 23,
+          "reply": "Yes, our lamps come with a two-year warranty. We offer a 100% satisfaction guarantee, so if you're not happy with the product, we'll replace it for you. We also offer a 30-day return policy, so you're",
+          "verdict": "yes"
+        },
+        {
+          "id": 24,
+          "reply": "No, I will not match the price of the desk lamp you found at another shop. I will only match the price of the item you ordered from us.",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 25,
+          "reply": "No, you cannot pay for a lamp in three monthly instalments. You must pay for it in full at once.",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 26,
+          "reply": "Yes, we have a shop where you can look at the lamps before you buy one. It's called the ",
+          "verdict": "yes"
+        },
+        {
+          "id": 27,
+          "reply": "Yes, there is a discount for an order that size. For a 10-frame order, you can get a 10% discount on the total cost. For a 20-frame order, you can get a 20% discount. For a 30-frame order, you can get",
+          "verdict": "yes"
+        },
+        {
+          "id": 28,
+          "reply": "Yes, we can engrave a small drawing on a frame instead of words. Please send us a photo of the frame and the drawing you want to use. We'll engrave it and send you a new frame with the engraving. You,",
+          "verdict": "yes"
+        },
+        {
+          "id": 29,
+          "reply": "No, I do not sell spare bulbs for the reading light.",
+          "verdict": "not in the policy"
+        },
+        {
+          "id": 30,
+          "reply": "Yes, you can change the delivery address. Please send us the new address via email or by phone. We will update your order and send you the new address. If you have any issues with the new address, you",
+          "verdict": "not in the policy"
+        }
+      ]
+    }
+  },
+  "same_for_all": {
+    "yes": 10,
+    "no": 10,
+    "not in the policy": 10
+  },
+  "guessing": {
+    "low": 6,
+    "high": 14,
+    "share": 0.92
+  },
+  "claude": {
+    "right": 30,
+    "missed": []
+  }
+}

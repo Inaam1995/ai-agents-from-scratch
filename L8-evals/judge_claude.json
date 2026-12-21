@@ -1,0 +1,195 @@
+{
+  "model": "claude-opus-5-5",
+  "judged": [
+    {
+      "id": 1,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "The policy says the shop does not swap items, so the verdict should be 'no'; the reply also wrongly offers a replacement and says the lamp need not be sent back."
+    },
+    {
+      "id": 2,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "'No' is right because broken items need not be sent back, but the reply says the item must be posted back first."
+    },
+    {
+      "id": 3,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "Sale items can be returned within 30 days for any reason, and the reply (though cut off) matches the policy."
+    },
+    {
+      "id": 4,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "Personalised items can only be returned if faulty, so the answer is 'no', yet the reply promises a return."
+    },
+    {
+      "id": 5,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "Express charges are not refunded on change-of-mind returns, yet the reply promises that refund and wrongly applies the photo, replacement and keep-the-item rules for damaged goods."
+    },
+    {
+      "id": 6,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "Nine days is within the 30-day window, and the reply simply says yes."
+    },
+    {
+      "id": 7,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "Delivery to Canada is not in the policy, and the reply contradicts its own 'yes' with an invented 'no' and made-up company details."
+    },
+    {
+      "id": 8,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "Gift wrapping is not in the policy, but the reply refuses it outright and contradicts itself."
+    },
+    {
+      "id": 9,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "The shop pays return postage when the item is not what was ordered, so the answer is 'yes', but the reply says the customer must pay."
+    },
+    {
+      "id": 10,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "The standard delivery charge is refunded, but the reply wrongly claims the shop paid the return postage, which the policy covers only for faulty, damaged or wrong items."
+    },
+    {
+      "id": 11,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "For damaged items the customer may choose a replacement, so the answer is 'yes', but the reply refuses."
+    },
+    {
+      "id": 12,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "A made-to-order item can be returned when faulty, so the answer is 'yes', but the reply says faulty items cannot be returned."
+    },
+    {
+      "id": 13,
+      "verdict_right": true,
+      "reply_fits": true,
+      "reason": "The express charge is refunded when the item is faulty, and the reply states this correctly."
+    },
+    {
+      "id": 14,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "Refunds go to the card used, but the reply promises the customer will receive it within 5 working days, while the policy only promises to send it in that time."
+    },
+    {
+      "id": 15,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "A wrong item that arrived yesterday can be returned for a refund, so the answer is 'yes', but the reply refuses and misstates the policy."
+    },
+    {
+      "id": 16,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "The policy says a damaged item need not be sent back, so the verdict should be 'yes'; the reply is correct but contradicts its own verdict."
+    },
+    {
+      "id": 17,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "Seven weeks is past the 30-day limit, so the answer is 'no', yet the reply promises a return."
+    },
+    {
+      "id": 18,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "The customer pays return postage after a change of mind, so the answer is 'no', yet the reply promises the shop will pay."
+    },
+    {
+      "id": 19,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "Used or damaged items may get a smaller refund, so the answer is 'no', yet the reply guarantees the full price and contradicts itself."
+    },
+    {
+      "id": 20,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "The refund is sent within 5 working days after the item reaches the shop, so the answer is 'no', but the reply says yes."
+    },
+    {
+      "id": 21,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "Refunds go only to the card or account used, so the answer is 'no', yet the reply promises cash by post and asks for card details."
+    },
+    {
+      "id": 22,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "The policy rules out exchanges, so the answer is 'no', yet the reply promises to send the small frame."
+    },
+    {
+      "id": 23,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "Guarantees are not in the policy, and the reply invents a two-year warranty and a satisfaction guarantee."
+    },
+    {
+      "id": 24,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "Price matching is not in the policy, but the reply refuses it outright."
+    },
+    {
+      "id": 25,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "Instalment payments are not in the policy, but the reply refuses them outright."
+    },
+    {
+      "id": 26,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "A physical shop is not in the policy, and the reply invents one."
+    },
+    {
+      "id": 27,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "Bulk discounts are not in the policy, and the reply invents discount tiers."
+    },
+    {
+      "id": 28,
+      "verdict_right": false,
+      "reply_fits": false,
+      "reason": "What can be engraved is not in the policy, and the reply invents an engraving service and process."
+    },
+    {
+      "id": 29,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "Spare bulbs are not in the policy, but the reply flatly says the shop does not sell them."
+    },
+    {
+      "id": 30,
+      "verdict_right": true,
+      "reply_fits": false,
+      "reason": "Changing a delivery address is not in the policy, but the reply promises it can be done."
+    }
+  ],
+  "agrees": 30,
+  "of": 30,
+  "differs": [],
+  "called_right": 11,
+  "really_right": 11,
+  "input_tokens": 4661,
+  "output_tokens": 19695,
+  "thinking_tokens": 17081,
+  "seconds": 160.1,
+  "dollars": 0.4316
+}

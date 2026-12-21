@@ -10,6 +10,9 @@ The code from *AI Agents from Scratch*, a free course of short animated episodes
 | 4 | Structured output: turn messy text into data | [L4-structured-output](L4-structured-output/) |
 | 5 | Browser automation in 5 minutes, with Python and Playwright | [W1-browser-automation](W1-browser-automation/) |
 | 6 | LLM hallucinations: why models make things up, and 3 fixes | [L5-why-llms-make-things-up](L5-why-llms-make-things-up/) |
+| 7 | LLM evals in 7 minutes: is your prompt actually good? | [L8-evals](L8-evals/) |
+| 8 | Web scraping with an LLM: any page into clean data | [W2-web-page-to-data](W2-web-page-to-data/) |
+| 9 | Embeddings: how a computer knows "money back" means "refund" | [R1-embeddings](R1-embeddings/) |
 
 A folder is named after the episode's place in the course plan, and the episode's number is in the title of its README.
 

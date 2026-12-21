@@ -13,8 +13,12 @@ services:
       # Claude Code would use a key in preference to the sign-in, and bill it.
       CLAUDE_CODE_OAUTH_TOKEN: ${CLAUDE_CODE_OAUTH_TOKEN:-}
       LOCAL_MODEL_URL: http://local-model:8080
+      EMBEDDER_URL: http://embedder:8080
+      PRACTICE_SITE_URL: http://practice-site:8000 # for the web examples that need no browser
     depends_on:
       local-model: {condition: service_healthy}
+      embedder: {condition: service_healthy}
+      practice-site: {condition: service_healthy}
     cpus: 2
     mem_limit: 2g
 
@@ -29,6 +33,23 @@ services:
       - models:/root/.cache/huggingface
     cpus: 4
     mem_limit: 2g
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8080/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+
+  # A small embedding model, for the episodes that turn text into lists of numbers. --embedding
+  # makes this server do nothing else, and the model file itself says how its tokens become one
+  # vector. bge-small-en-v1.5 (MIT licence), about 37 MB, downloads on the first start into the
+  # same volume as the other model.
+  embedder:
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:fd349ea1bebb5b2eb1e31987260d955261d6c9f2d72bf7768d7922e76f0dcb1a
+    command: -hf CompendiumLabs/bge-small-en-v1.5-gguf:Q8_0 --embedding --host 0.0.0.0 --port 8080 --threads 2
+    volumes:
+      - models:/root/.cache/huggingface
+    cpus: 2
+    mem_limit: 512m
     healthcheck:
       test: ["CMD", "curl", "-fs", "http://localhost:8080/health"]
       interval: 5s

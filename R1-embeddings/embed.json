@@ -1,0 +1,1750 @@
+{
+ "model": "bge-small-en-v1.5",
+ "numbers": 384,
+ "first": [
+  -0.034,
+  -0.042,
+  0.017,
+  -0.006,
+  0.009,
+  -0.064,
+  0.029,
+  -0.01
+ ],
+ "pairs": [
+  {
+   "a": "I want my money back.",
+   "b": "Please refund me.",
+   "alike": 0.872
+  },
+  {
+   "a": "I want my money back.",
+   "b": "Where is my parcel?",
+   "alike": 0.554
+  },
+  {
+   "a": "Please refund me.",
+   "b": "Where is my parcel?",
+   "alike": 0.598
+  }
+ ],
+ "seconds": 16.2,
+ "same_topic": 194,
+ "same_topic_on_map": 120,
+ "emails": [
+  {
+   "id": 1,
+   "topic": "late delivery",
+   "at": [
+    0.1845,
+    0.0128
+   ]
+  },
+  {
+   "id": 2,
+   "topic": "thanks",
+   "at": [
+    -0.1729,
+    -0.1661
+   ]
+  },
+  {
+   "id": 3,
+   "topic": "late delivery",
+   "at": [
+    0.2161,
+    0.0976
+   ]
+  },
+  {
+   "id": 4,
+   "topic": "late delivery",
+   "at": [
+    0.1937,
+    0.0489
+   ]
+  },
+  {
+   "id": 5,
+   "topic": "question before buying",
+   "at": [
+    0.0212,
+    -0.2292
+   ]
+  },
+  {
+   "id": 6,
+   "topic": "late delivery",
+   "at": [
+    0.2867,
+    0.1323
+   ]
+  },
+  {
+   "id": 7,
+   "topic": "late delivery",
+   "at": [
+    0.1798,
+    0.0133
+   ]
+  },
+  {
+   "id": 8,
+   "topic": "wrong item",
+   "at": [
+    -0.0064,
+    -0.0152
+   ]
+  },
+  {
+   "id": 9,
+   "topic": "late delivery",
+   "at": [
+    -0.0205,
+    -0.0339
+   ]
+  },
+  {
+   "id": 10,
+   "topic": "return or refund",
+   "at": [
+    0.014,
+    -0.0061
+   ]
+  },
+  {
+   "id": 11,
+   "topic": "return or refund",
+   "at": [
+    -0.1076,
+    0.1004
+   ]
+  },
+  {
+   "id": 12,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.1848,
+    0.1892
+   ]
+  },
+  {
+   "id": 13,
+   "topic": "late delivery",
+   "at": [
+    0.2135,
+    0.0533
+   ]
+  },
+  {
+   "id": 14,
+   "topic": "late delivery",
+   "at": [
+    0.2901,
+    0.1209
+   ]
+  },
+  {
+   "id": 15,
+   "topic": "late delivery",
+   "at": [
+    0.1559,
+    -0.0499
+   ]
+  },
+  {
+   "id": 16,
+   "topic": "question before buying",
+   "at": [
+    -0.1225,
+    -0.2331
+   ]
+  },
+  {
+   "id": 17,
+   "topic": "return or refund",
+   "at": [
+    -0.1369,
+    -0.1243
+   ]
+  },
+  {
+   "id": 18,
+   "topic": "change or cancel",
+   "at": [
+    0.0447,
+    0.0256
+   ]
+  },
+  {
+   "id": 19,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2418,
+    0.1082
+   ]
+  },
+  {
+   "id": 20,
+   "topic": "change or cancel",
+   "at": [
+    -0.034,
+    -0.1555
+   ]
+  },
+  {
+   "id": 21,
+   "topic": "change or cancel",
+   "at": [
+    0.0676,
+    -0.0997
+   ]
+  },
+  {
+   "id": 22,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2532,
+    0.2542
+   ]
+  },
+  {
+   "id": 23,
+   "topic": "late delivery",
+   "at": [
+    0.2833,
+    0.2019
+   ]
+  },
+  {
+   "id": 24,
+   "topic": "late delivery",
+   "at": [
+    0.0722,
+    0.1168
+   ]
+  },
+  {
+   "id": 25,
+   "topic": "late delivery",
+   "at": [
+    0.0872,
+    -0.0652
+   ]
+  },
+  {
+   "id": 26,
+   "topic": "late delivery",
+   "at": [
+    0.1951,
+    0.0346
+   ]
+  },
+  {
+   "id": 27,
+   "topic": "late delivery",
+   "at": [
+    -0.0211,
+    -0.1017
+   ]
+  },
+  {
+   "id": 28,
+   "topic": "late delivery",
+   "at": [
+    0.2092,
+    0.1807
+   ]
+  },
+  {
+   "id": 29,
+   "topic": "late delivery",
+   "at": [
+    0.3018,
+    0.1103
+   ]
+  },
+  {
+   "id": 30,
+   "topic": "late delivery",
+   "at": [
+    0.2687,
+    0.1191
+   ]
+  },
+  {
+   "id": 31,
+   "topic": "change or cancel",
+   "at": [
+    0.1778,
+    0.0251
+   ]
+  },
+  {
+   "id": 32,
+   "topic": "return or refund",
+   "at": [
+    -0.0668,
+    0.0884
+   ]
+  },
+  {
+   "id": 33,
+   "topic": "late delivery",
+   "at": [
+    0.2576,
+    0.1462
+   ]
+  },
+  {
+   "id": 34,
+   "topic": "thanks",
+   "at": [
+    -0.2657,
+    -0.1961
+   ]
+  },
+  {
+   "id": 35,
+   "topic": "late delivery",
+   "at": [
+    0.2723,
+    0.1487
+   ]
+  },
+  {
+   "id": 36,
+   "topic": "return or refund",
+   "at": [
+    -0.011,
+    -0.0458
+   ]
+  },
+  {
+   "id": 37,
+   "topic": "late delivery",
+   "at": [
+    0.2872,
+    0.1258
+   ]
+  },
+  {
+   "id": 38,
+   "topic": "change or cancel",
+   "at": [
+    0.1329,
+    -0.1116
+   ]
+  },
+  {
+   "id": 39,
+   "topic": "change or cancel",
+   "at": [
+    -0.0248,
+    -0.179
+   ]
+  },
+  {
+   "id": 40,
+   "topic": "return or refund",
+   "at": [
+    -0.1526,
+    -0.0165
+   ]
+  },
+  {
+   "id": 41,
+   "topic": "question before buying",
+   "at": [
+    -0.0128,
+    -0.1827
+   ]
+  },
+  {
+   "id": 42,
+   "topic": "return or refund",
+   "at": [
+    -0.0821,
+    -0.1627
+   ]
+  },
+  {
+   "id": 43,
+   "topic": "late delivery",
+   "at": [
+    0.0091,
+    -0.0242
+   ]
+  },
+  {
+   "id": 44,
+   "topic": "late delivery",
+   "at": [
+    0.1519,
+    -0.0596
+   ]
+  },
+  {
+   "id": 45,
+   "topic": "change or cancel",
+   "at": [
+    0.1906,
+    -0.0482
+   ]
+  },
+  {
+   "id": 46,
+   "topic": "late delivery",
+   "at": [
+    0.1029,
+    -0.05
+   ]
+  },
+  {
+   "id": 47,
+   "topic": "late delivery",
+   "at": [
+    0.2207,
+    0.1185
+   ]
+  },
+  {
+   "id": 48,
+   "topic": "return or refund",
+   "at": [
+    -0.1041,
+    -0.1169
+   ]
+  },
+  {
+   "id": 49,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.3152,
+    0.0807
+   ]
+  },
+  {
+   "id": 50,
+   "topic": "wrong item",
+   "at": [
+    0.0179,
+    -0.0404
+   ]
+  },
+  {
+   "id": 51,
+   "topic": "return or refund",
+   "at": [
+    0.004,
+    0.0318
+   ]
+  },
+  {
+   "id": 52,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.3195,
+    0.1016
+   ]
+  },
+  {
+   "id": 53,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2843,
+    0.3377
+   ]
+  },
+  {
+   "id": 54,
+   "topic": "change or cancel",
+   "at": [
+    0.1984,
+    -0.0271
+   ]
+  },
+  {
+   "id": 55,
+   "topic": "question before buying",
+   "at": [
+    -0.0207,
+    -0.1614
+   ]
+  },
+  {
+   "id": 56,
+   "topic": "late delivery",
+   "at": [
+    0.1365,
+    -0.0312
+   ]
+  },
+  {
+   "id": 57,
+   "topic": "change or cancel",
+   "at": [
+    0.1349,
+    -0.0576
+   ]
+  },
+  {
+   "id": 58,
+   "topic": "change or cancel",
+   "at": [
+    0.0757,
+    -0.1581
+   ]
+  },
+  {
+   "id": 59,
+   "topic": "late delivery",
+   "at": [
+    0.1583,
+    0.0973
+   ]
+  },
+  {
+   "id": 60,
+   "topic": "thanks",
+   "at": [
+    -0.0029,
+    -0.1642
+   ]
+  },
+  {
+   "id": 61,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.1748,
+    0.0322
+   ]
+  },
+  {
+   "id": 62,
+   "topic": "return or refund",
+   "at": [
+    -0.0439,
+    0.0706
+   ]
+  },
+  {
+   "id": 63,
+   "topic": "question before buying",
+   "at": [
+    -0.083,
+    -0.0682
+   ]
+  },
+  {
+   "id": 64,
+   "topic": "wrong item",
+   "at": [
+    -0.0595,
+    -0.0741
+   ]
+  },
+  {
+   "id": 65,
+   "topic": "late delivery",
+   "at": [
+    0.1949,
+    0.02
+   ]
+  },
+  {
+   "id": 66,
+   "topic": "thanks",
+   "at": [
+    -0.1347,
+    -0.1952
+   ]
+  },
+  {
+   "id": 67,
+   "topic": "question before buying",
+   "at": [
+    -0.0446,
+    -0.1851
+   ]
+  },
+  {
+   "id": 68,
+   "topic": "late delivery",
+   "at": [
+    0.2212,
+    0.0529
+   ]
+  },
+  {
+   "id": 69,
+   "topic": "wrong item",
+   "at": [
+    -0.0061,
+    -0.0015
+   ]
+  },
+  {
+   "id": 70,
+   "topic": "late delivery",
+   "at": [
+    0.2082,
+    0.0127
+   ]
+  },
+  {
+   "id": 71,
+   "topic": "question before buying",
+   "at": [
+    -0.0131,
+    -0.2009
+   ]
+  },
+  {
+   "id": 72,
+   "topic": "wrong item",
+   "at": [
+    -0.0318,
+    -0.1147
+   ]
+  },
+  {
+   "id": 73,
+   "topic": "return or refund",
+   "at": [
+    -0.0415,
+    -0.0099
+   ]
+  },
+  {
+   "id": 74,
+   "topic": "return or refund",
+   "at": [
+    -0.0663,
+    0.0072
+   ]
+  },
+  {
+   "id": 75,
+   "topic": "late delivery",
+   "at": [
+    0.2765,
+    0.1567
+   ]
+  },
+  {
+   "id": 76,
+   "topic": "wrong item",
+   "at": [
+    0.0152,
+    0.0324
+   ]
+  },
+  {
+   "id": 77,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2033,
+    0.2036
+   ]
+  },
+  {
+   "id": 78,
+   "topic": "late delivery",
+   "at": [
+    0.1086,
+    0.1068
+   ]
+  },
+  {
+   "id": 79,
+   "topic": "return or refund",
+   "at": [
+    0.0608,
+    0.0953
+   ]
+  },
+  {
+   "id": 80,
+   "topic": "question before buying",
+   "at": [
+    0.1346,
+    -0.1163
+   ]
+  },
+  {
+   "id": 81,
+   "topic": "return or refund",
+   "at": [
+    0.0569,
+    -0.0031
+   ]
+  },
+  {
+   "id": 82,
+   "topic": "return or refund",
+   "at": [
+    -0.187,
+    -0.0731
+   ]
+  },
+  {
+   "id": 83,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2042,
+    0.179
+   ]
+  },
+  {
+   "id": 84,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2154,
+    0.2907
+   ]
+  },
+  {
+   "id": 85,
+   "topic": "late delivery",
+   "at": [
+    0.0924,
+    -0.1662
+   ]
+  },
+  {
+   "id": 86,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.1724,
+    0.2704
+   ]
+  },
+  {
+   "id": 87,
+   "topic": "wrong item",
+   "at": [
+    0.0477,
+    -0.0103
+   ]
+  },
+  {
+   "id": 88,
+   "topic": "return or refund",
+   "at": [
+    -0.0174,
+    0.0645
+   ]
+  },
+  {
+   "id": 89,
+   "topic": "late delivery",
+   "at": [
+    0.1322,
+    -0.0312
+   ]
+  },
+  {
+   "id": 90,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2217,
+    0.2593
+   ]
+  },
+  {
+   "id": 91,
+   "topic": "thanks",
+   "at": [
+    -0.1742,
+    0.013
+   ]
+  },
+  {
+   "id": 92,
+   "topic": "return or refund",
+   "at": [
+    0.0638,
+    0.0887
+   ]
+  },
+  {
+   "id": 93,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.1018,
+    0.1696
+   ]
+  },
+  {
+   "id": 94,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2219,
+    0.1985
+   ]
+  },
+  {
+   "id": 95,
+   "topic": "question before buying",
+   "at": [
+    -0.1524,
+    -0.2928
+   ]
+  },
+  {
+   "id": 96,
+   "topic": "late delivery",
+   "at": [
+    0.1292,
+    0.0787
+   ]
+  },
+  {
+   "id": 97,
+   "topic": "late delivery",
+   "at": [
+    0.2757,
+    0.0966
+   ]
+  },
+  {
+   "id": 98,
+   "topic": "late delivery",
+   "at": [
+    0.1955,
+    0.1534
+   ]
+  },
+  {
+   "id": 99,
+   "topic": "late delivery",
+   "at": [
+    0.2419,
+    0.1041
+   ]
+  },
+  {
+   "id": 100,
+   "topic": "change or cancel",
+   "at": [
+    -0.0011,
+    -0.103
+   ]
+  },
+  {
+   "id": 101,
+   "topic": "late delivery",
+   "at": [
+    0.2491,
+    0.1235
+   ]
+  },
+  {
+   "id": 102,
+   "topic": "wrong item",
+   "at": [
+    -0.0509,
+    -0.188
+   ]
+  },
+  {
+   "id": 103,
+   "topic": "return or refund",
+   "at": [
+    0.0593,
+    0.1264
+   ]
+  },
+  {
+   "id": 104,
+   "topic": "question before buying",
+   "at": [
+    -0.0656,
+    -0.2349
+   ]
+  },
+  {
+   "id": 105,
+   "topic": "question before buying",
+   "at": [
+    -0.1069,
+    -0.236
+   ]
+  },
+  {
+   "id": 106,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2825,
+    0.2826
+   ]
+  },
+  {
+   "id": 107,
+   "topic": "thanks",
+   "at": [
+    -0.3095,
+    -0.2062
+   ]
+  },
+  {
+   "id": 108,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2531,
+    0.2118
+   ]
+  },
+  {
+   "id": 109,
+   "topic": "late delivery",
+   "at": [
+    0.1877,
+    0.0284
+   ]
+  },
+  {
+   "id": 110,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.1818,
+    0.1498
+   ]
+  },
+  {
+   "id": 111,
+   "topic": "late delivery",
+   "at": [
+    0.0457,
+    0.0087
+   ]
+  },
+  {
+   "id": 112,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.1801,
+    0.1734
+   ]
+  },
+  {
+   "id": 113,
+   "topic": "late delivery",
+   "at": [
+    0.0767,
+    0.1464
+   ]
+  },
+  {
+   "id": 114,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2626,
+    0.1289
+   ]
+  },
+  {
+   "id": 115,
+   "topic": "question before buying",
+   "at": [
+    0.1107,
+    -0.1886
+   ]
+  },
+  {
+   "id": 116,
+   "topic": "return or refund",
+   "at": [
+    -0.0476,
+    0.0098
+   ]
+  },
+  {
+   "id": 117,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2921,
+    0.294
+   ]
+  },
+  {
+   "id": 118,
+   "topic": "late delivery",
+   "at": [
+    0.1953,
+    -0.019
+   ]
+  },
+  {
+   "id": 119,
+   "topic": "question before buying",
+   "at": [
+    0.0891,
+    -0.1195
+   ]
+  },
+  {
+   "id": 120,
+   "topic": "change or cancel",
+   "at": [
+    0.1352,
+    -0.0427
+   ]
+  },
+  {
+   "id": 121,
+   "topic": "late delivery",
+   "at": [
+    0.1311,
+    -0.021
+   ]
+  },
+  {
+   "id": 122,
+   "topic": "return or refund",
+   "at": [
+    -0.2256,
+    -0.1631
+   ]
+  },
+  {
+   "id": 123,
+   "topic": "question before buying",
+   "at": [
+    -0.0415,
+    -0.0304
+   ]
+  },
+  {
+   "id": 124,
+   "topic": "wrong item",
+   "at": [
+    -0.0115,
+    -0.146
+   ]
+  },
+  {
+   "id": 125,
+   "topic": "return or refund",
+   "at": [
+    -0.1629,
+    -0.0952
+   ]
+  },
+  {
+   "id": 126,
+   "topic": "change or cancel",
+   "at": [
+    0.1264,
+    -0.0455
+   ]
+  },
+  {
+   "id": 127,
+   "topic": "late delivery",
+   "at": [
+    0.1827,
+    0.0566
+   ]
+  },
+  {
+   "id": 128,
+   "topic": "late delivery",
+   "at": [
+    0.174,
+    0.0515
+   ]
+  },
+  {
+   "id": 129,
+   "topic": "return or refund",
+   "at": [
+    -0.0161,
+    -0.0315
+   ]
+  },
+  {
+   "id": 130,
+   "topic": "thanks",
+   "at": [
+    -0.0706,
+    -0.1883
+   ]
+  },
+  {
+   "id": 131,
+   "topic": "late delivery",
+   "at": [
+    0.2641,
+    0.1879
+   ]
+  },
+  {
+   "id": 132,
+   "topic": "late delivery",
+   "at": [
+    0.2179,
+    0.0866
+   ]
+  },
+  {
+   "id": 133,
+   "topic": "thanks",
+   "at": [
+    -0.1453,
+    -0.0721
+   ]
+  },
+  {
+   "id": 134,
+   "topic": "question before buying",
+   "at": [
+    -0.0565,
+    -0.2578
+   ]
+  },
+  {
+   "id": 135,
+   "topic": "wrong item",
+   "at": [
+    -0.0556,
+    -0.173
+   ]
+  },
+  {
+   "id": 136,
+   "topic": "thanks",
+   "at": [
+    -0.0173,
+    -0.1975
+   ]
+  },
+  {
+   "id": 137,
+   "topic": "return or refund",
+   "at": [
+    -0.0638,
+    -0.0799
+   ]
+  },
+  {
+   "id": 138,
+   "topic": "thanks",
+   "at": [
+    -0.0725,
+    -0.1605
+   ]
+  },
+  {
+   "id": 139,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.1774,
+    0.2599
+   ]
+  },
+  {
+   "id": 140,
+   "topic": "wrong item",
+   "at": [
+    -0.0329,
+    -0.1015
+   ]
+  },
+  {
+   "id": 141,
+   "topic": "question before buying",
+   "at": [
+    -0.1851,
+    -0.3188
+   ]
+  },
+  {
+   "id": 142,
+   "topic": "change or cancel",
+   "at": [
+    0.1786,
+    -0.0259
+   ]
+  },
+  {
+   "id": 143,
+   "topic": "return or refund",
+   "at": [
+    -0.1306,
+    -0.1869
+   ]
+  },
+  {
+   "id": 144,
+   "topic": "question before buying",
+   "at": [
+    0.0626,
+    -0.0699
+   ]
+  },
+  {
+   "id": 145,
+   "topic": "late delivery",
+   "at": [
+    0.2425,
+    0.0993
+   ]
+  },
+  {
+   "id": 146,
+   "topic": "return or refund",
+   "at": [
+    -0.1907,
+    -0.1402
+   ]
+  },
+  {
+   "id": 147,
+   "topic": "wrong item",
+   "at": [
+    -0.0431,
+    -0.1866
+   ]
+  },
+  {
+   "id": 148,
+   "topic": "return or refund",
+   "at": [
+    -0.0704,
+    -0.0736
+   ]
+  },
+  {
+   "id": 149,
+   "topic": "late delivery",
+   "at": [
+    0.157,
+    -0.1198
+   ]
+  },
+  {
+   "id": 150,
+   "topic": "return or refund",
+   "at": [
+    -0.0594,
+    0.0776
+   ]
+  },
+  {
+   "id": 151,
+   "topic": "return or refund",
+   "at": [
+    -0.1651,
+    -0.1455
+   ]
+  },
+  {
+   "id": 152,
+   "topic": "return or refund",
+   "at": [
+    0.0388,
+    0.151
+   ]
+  },
+  {
+   "id": 153,
+   "topic": "return or refund",
+   "at": [
+    -0.0627,
+    -0.0217
+   ]
+  },
+  {
+   "id": 154,
+   "topic": "late delivery",
+   "at": [
+    0.2035,
+    0.0715
+   ]
+  },
+  {
+   "id": 155,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.3535,
+    0.1413
+   ]
+  },
+  {
+   "id": 156,
+   "topic": "question before buying",
+   "at": [
+    0.0469,
+    -0.2144
+   ]
+  },
+  {
+   "id": 157,
+   "topic": "late delivery",
+   "at": [
+    0.2209,
+    0.1027
+   ]
+  },
+  {
+   "id": 158,
+   "topic": "return or refund",
+   "at": [
+    -0.091,
+    0.1443
+   ]
+  },
+  {
+   "id": 159,
+   "topic": "change or cancel",
+   "at": [
+    0.0103,
+    -0.1499
+   ]
+  },
+  {
+   "id": 160,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2848,
+    0.1977
+   ]
+  },
+  {
+   "id": 161,
+   "topic": "wrong item",
+   "at": [
+    -0.0514,
+    -0.0117
+   ]
+  },
+  {
+   "id": 162,
+   "topic": "thanks",
+   "at": [
+    -0.0924,
+    -0.0306
+   ]
+  },
+  {
+   "id": 163,
+   "topic": "late delivery",
+   "at": [
+    0.0861,
+    0.0084
+   ]
+  },
+  {
+   "id": 164,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.1776,
+    0.2965
+   ]
+  },
+  {
+   "id": 165,
+   "topic": "late delivery",
+   "at": [
+    0.1431,
+    -0.0547
+   ]
+  },
+  {
+   "id": 166,
+   "topic": "question before buying",
+   "at": [
+    0.0185,
+    -0.1329
+   ]
+  },
+  {
+   "id": 167,
+   "topic": "thanks",
+   "at": [
+    -0.0982,
+    -0.2327
+   ]
+  },
+  {
+   "id": 168,
+   "topic": "return or refund",
+   "at": [
+    -0.1931,
+    -0.0672
+   ]
+  },
+  {
+   "id": 169,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2547,
+    0.1121
+   ]
+  },
+  {
+   "id": 170,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2839,
+    0.2325
+   ]
+  },
+  {
+   "id": 171,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2464,
+    0.1461
+   ]
+  },
+  {
+   "id": 172,
+   "topic": "return or refund",
+   "at": [
+    -0.1131,
+    0.0411
+   ]
+  },
+  {
+   "id": 173,
+   "topic": "late delivery",
+   "at": [
+    0.2556,
+    0.0738
+   ]
+  },
+  {
+   "id": 174,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2674,
+    0.1556
+   ]
+  },
+  {
+   "id": 175,
+   "topic": "change or cancel",
+   "at": [
+    0.0592,
+    -0.1447
+   ]
+  },
+  {
+   "id": 176,
+   "topic": "late delivery",
+   "at": [
+    0.1177,
+    0.0757
+   ]
+  },
+  {
+   "id": 177,
+   "topic": "return or refund",
+   "at": [
+    -0.0956,
+    0.0481
+   ]
+  },
+  {
+   "id": 178,
+   "topic": "late delivery",
+   "at": [
+    0.0505,
+    -0.0682
+   ]
+  },
+  {
+   "id": 179,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2961,
+    0.1991
+   ]
+  },
+  {
+   "id": 180,
+   "topic": "late delivery",
+   "at": [
+    0.2576,
+    0.0858
+   ]
+  },
+  {
+   "id": 181,
+   "topic": "late delivery",
+   "at": [
+    0.101,
+    -0.0227
+   ]
+  },
+  {
+   "id": 182,
+   "topic": "question before buying",
+   "at": [
+    0.0358,
+    -0.2317
+   ]
+  },
+  {
+   "id": 183,
+   "topic": "late delivery",
+   "at": [
+    0.079,
+    -0.0155
+   ]
+  },
+  {
+   "id": 184,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2786,
+    0.2036
+   ]
+  },
+  {
+   "id": 185,
+   "topic": "return or refund",
+   "at": [
+    -0.1021,
+    -0.0884
+   ]
+  },
+  {
+   "id": 186,
+   "topic": "question before buying",
+   "at": [
+    0.0291,
+    -0.1093
+   ]
+  },
+  {
+   "id": 187,
+   "topic": "return or refund",
+   "at": [
+    -0.0077,
+    -0.0189
+   ]
+  },
+  {
+   "id": 188,
+   "topic": "wrong item",
+   "at": [
+    -0.0637,
+    -0.1051
+   ]
+  },
+  {
+   "id": 189,
+   "topic": "wrong item",
+   "at": [
+    -0.0832,
+    -0.1135
+   ]
+  },
+  {
+   "id": 190,
+   "topic": "return or refund",
+   "at": [
+    0.0356,
+    0.116
+   ]
+  },
+  {
+   "id": 191,
+   "topic": "wrong item",
+   "at": [
+    -0.1322,
+    -0.1575
+   ]
+  },
+  {
+   "id": 192,
+   "topic": "question before buying",
+   "at": [
+    -0.0546,
+    -0.1668
+   ]
+  },
+  {
+   "id": 193,
+   "topic": "question before buying",
+   "at": [
+    -0.0256,
+    -0.2303
+   ]
+  },
+  {
+   "id": 194,
+   "topic": "late delivery",
+   "at": [
+    0.1378,
+    0.1123
+   ]
+  },
+  {
+   "id": 195,
+   "topic": "late delivery",
+   "at": [
+    0.1606,
+    0.1333
+   ]
+  },
+  {
+   "id": 196,
+   "topic": "question before buying",
+   "at": [
+    0.0112,
+    -0.1615
+   ]
+  },
+  {
+   "id": 197,
+   "topic": "wrong item",
+   "at": [
+    0.0472,
+    -0.0205
+   ]
+  },
+  {
+   "id": 198,
+   "topic": "return or refund",
+   "at": [
+    -0.0536,
+    -0.0742
+   ]
+  },
+  {
+   "id": 199,
+   "topic": "damaged on arrival",
+   "at": [
+    -0.2076,
+    0.1978
+   ]
+  },
+  {
+   "id": 200,
+   "topic": "late delivery",
+   "at": [
+    0.233,
+    0.1402
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "text": "The frame turned up with cracked glass.",
+   "at": [
+    -0.3621,
+    0.263
+   ],
+   "nearest": [
+    {
+     "id": 22,
+     "topic": "damaged on arrival",
+     "subject": "Arrived broken",
+     "body": "Hello, My oak picture frame arrived today with a crack down one side. It was meant to be a gift this weekend. I would like a refund.",
+     "alike": 0.681
+    },
+    {
+     "id": 117,
+     "topic": "damaged on arrival",
+     "subject": "Cracked on arrival",
+     "body": "Sorry to bother you. The box for order #2174 was crushed and the oak picture frame inside is chipped. It was packed with almost no padding. I would like a refund. I can send a photo.",
+     "alike": 0.668
+    },
+    {
+     "id": 106,
+     "topic": "damaged on arrival",
+     "subject": "Arrived broken",
+     "body": "This is the second time I am writing. The oak picture frame from order #2064 came out of the box in two pieces. There were loose pieces at the bottom of the box. The outer box looked fine, so it must have happened before it was packed. I would like a refund.",
+     "alike": 0.667
+    }
+   ]
+  },
+  {
+   "text": "Can I still change where my order is sent?",
+   "at": [
+    0.1394,
+    -0.0393
+   ],
+   "nearest": [
+    {
+     "id": 142,
+     "topic": "change or cancel",
+     "subject": "Change of address",
+     "body": "I need order #2436 to go to my work address instead. I placed it about an hour ago. Has it been sent yet?",
+     "alike": 0.788
+    },
+    {
+     "id": 45,
+     "topic": "change or cancel",
+     "subject": "Change to my order",
+     "body": "I just placed order #1481 and typed the wrong postcode. It still shows as processing in my account. I placed it about an hour ago. Sorry for the trouble.",
+     "alike": 0.775
+    },
+    {
+     "id": 120,
+     "topic": "change or cancel",
+     "subject": "Change of address",
+     "body": "I just placed order #2217 and typed the wrong postcode. I did not check the basket properly before paying. Has it been sent yet?",
+     "alike": 0.774
+    }
+   ]
+  },
+  {
+   "text": "How do I get my money back?",
+   "at": [
+    -0.0461,
+    0.1216
+   ],
+   "nearest": [
+    {
+     "id": 92,
+     "topic": "return or refund",
+     "subject": "Refund not received",
+     "body": "I sent my plant pot back 15 days ago and have not seen the refund. I paid by card, if that matters. Your site says returns are easy, but I cannot find the form. Can I swap it for a different colour instead? How long does the refund take?",
+     "alike": 0.765
+    },
+    {
+     "id": 129,
+     "topic": "return or refund",
+     "subject": "Refund not received",
+     "body": "This is the second time I am writing. I sent my desk lamp back 13 days ago and have not seen the refund. Your site says returns are easy, but I cannot find the form. I still have the receipt and the original packaging. Can I swap it for a different colour instead?",
+     "alike": 0.744
+    },
+    {
+     "id": 190,
+     "topic": "return or refund",
+     "subject": "Refund not received",
+     "body": "Hi there, The ceramic mug set is smaller than I expected, so I want to send it back. I still have the receipt and the original packaging. I paid by card, if that matters. How long does the refund take?",
+     "alike": 0.738
+    }
+   ]
+  }
+ ],
+ "exact": {
+  "question": "order #1042",
+  "holders": 1,
+  "rank": 25,
+  "nearest": [
+   {
+    "id": 136,
+    "topic": "thanks",
+    "body": "Good morning, Thank you for sorting out order #2371 so quickly. It looks great where I put it. It is rare to get a reply from a real person these days. My sister wants one now."
+   },
+   {
+    "id": 60,
+    "topic": "thanks",
+    "body": "Hello, Thank you for sorting out order #1626 so quickly. It is rare to get a reply from a real person these days. I had almost given up on it. My sister wants one now."
+   },
+   {
+    "id": 159,
+    "topic": "change or cancel",
+    "body": "Hi there, Can I change the wool throw in order #2581 to the candle set? The confirmation email arrived a few minutes ago. Please confirm. Has it been sent yet?"
+   }
+  ]
+ }
+}
