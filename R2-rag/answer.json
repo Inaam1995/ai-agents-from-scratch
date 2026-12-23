@@ -1,0 +1,369 @@
+{
+  "model": "claude-opus-5-5",
+  "embedder": "bge-small-en-v1.5",
+  "passages": 18,
+  "documents": 3,
+  "asked": [
+    {
+      "question": "Do you deliver to Canada?",
+      "found": [
+        {
+          "document": "delivery_policy.md",
+          "text": "Where we deliver. We deliver to addresses in the United Kingdom. We do not deliver abroad yet.",
+          "alike": 0.787
+        },
+        {
+          "document": "delivery_policy.md",
+          "text": "Tracking. We email you a tracking link when your order leaves us.",
+          "alike": 0.691
+        },
+        {
+          "document": "delivery_policy.md",
+          "text": "Changing an order. You can change the delivery address, or cancel an order, until it leaves us. After that, our returns policy applies.",
+          "alike": 0.661
+        }
+      ],
+      "ranking": [
+        {
+          "document": "delivery_policy.md",
+          "heading": "Where we deliver",
+          "alike": 0.787
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Tracking",
+          "alike": 0.691
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Changing an order",
+          "alike": 0.661
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Standard delivery",
+          "alike": 0.637
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Express delivery",
+          "alike": 0.634
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Refunds",
+          "alike": 0.611
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Returns",
+          "alike": 0.608
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Made to order",
+          "alike": 0.608
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Postage",
+          "alike": 0.589
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "How to claim",
+          "alike": 0.587
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Late or lost",
+          "alike": 0.587
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Exchanges",
+          "alike": 0.577
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Personalised items",
+          "alike": 0.563
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "After the guarantee",
+          "alike": 0.561
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Damaged or faulty",
+          "alike": 0.561
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "Two years on lamps",
+          "alike": 0.485
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "What is not covered",
+          "alike": 0.479
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "One year on frames",
+          "alike": 0.431
+        }
+      ],
+      "answer": "I'm sorry, we can't deliver to Canada because we don't deliver abroad yet [1]. For now, we only deliver to addresses in the United Kingdom [1].",
+      "cites": [
+        1
+      ],
+      "input_tokens": 571,
+      "output_tokens": 405,
+      "thinking_tokens": 347,
+      "seconds": 4.5,
+      "dollars": 0.0084
+    },
+    {
+      "question": "My desk lamp stopped working after 14 months. What can I do?",
+      "found": [
+        {
+          "document": "guarantee.md",
+          "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full.",
+          "alike": 0.696
+        },
+        {
+          "document": "returns_policy.md",
+          "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back.",
+          "alike": 0.613
+        },
+        {
+          "document": "guarantee.md",
+          "text": "After the guarantee. When the guarantee has run out, you may still have rights under the law if an item was faulty when you bought it. Write to us and we will look at it.",
+          "alike": 0.597
+        }
+      ],
+      "ranking": [
+        {
+          "document": "guarantee.md",
+          "heading": "Two years on lamps",
+          "alike": 0.696
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Damaged or faulty",
+          "alike": 0.613
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "After the guarantee",
+          "alike": 0.597
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "What is not covered",
+          "alike": 0.565
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "One year on frames",
+          "alike": 0.541
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Late or lost",
+          "alike": 0.522
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Personalised items",
+          "alike": 0.518
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Exchanges",
+          "alike": 0.507
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Returns",
+          "alike": 0.502
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Tracking",
+          "alike": 0.501
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "How to claim",
+          "alike": 0.498
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Changing an order",
+          "alike": 0.487
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Made to order",
+          "alike": 0.464
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Postage",
+          "alike": 0.453
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Refunds",
+          "alike": 0.443
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Standard delivery",
+          "alike": 0.422
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Where we deliver",
+          "alike": 0.383
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Express delivery",
+          "alike": 0.356
+        }
+      ],
+      "answer": "Your lamp is still covered: every lamp we sell has a two-year guarantee counted from the day it was delivered, and 14 months is well within that [1]. We will repair or replace it free of charge [1]. If we can do neither, we will refund you in full [1].",
+      "cites": [
+        1
+      ],
+      "input_tokens": 656,
+      "output_tokens": 1873,
+      "thinking_tokens": 1788,
+      "seconds": 18.5,
+      "dollars": 0.0377
+    },
+    {
+      "question": "Do you offer gift wrapping?",
+      "found": [
+        {
+          "document": "returns_policy.md",
+          "text": "Exchanges. We do not swap one item for another. Return the one you have for a refund, and order the one you want.",
+          "alike": 0.661
+        },
+        {
+          "document": "returns_policy.md",
+          "text": "Personalised items. An item made to order, such as an engraved picture frame, cannot be returned unless it is faulty.",
+          "alike": 0.655
+        },
+        {
+          "document": "delivery_policy.md",
+          "text": "Made to order. An item made to order, such as an engraved picture frame, takes up to 10 working days to make before we send it.",
+          "alike": 0.604
+        }
+      ],
+      "ranking": [
+        {
+          "document": "returns_policy.md",
+          "heading": "Exchanges",
+          "alike": 0.661
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Personalised items",
+          "alike": 0.655
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Made to order",
+          "alike": 0.604
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Postage",
+          "alike": 0.598
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Damaged or faulty",
+          "alike": 0.598
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Changing an order",
+          "alike": 0.597
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Tracking",
+          "alike": 0.597
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Returns",
+          "alike": 0.579
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Where we deliver",
+          "alike": 0.561
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "After the guarantee",
+          "alike": 0.556
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "How to claim",
+          "alike": 0.55
+        },
+        {
+          "document": "returns_policy.md",
+          "heading": "Refunds",
+          "alike": 0.549
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "What is not covered",
+          "alike": 0.543
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Late or lost",
+          "alike": 0.536
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "Two years on lamps",
+          "alike": 0.535
+        },
+        {
+          "document": "guarantee.md",
+          "heading": "One year on frames",
+          "alike": 0.508
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Standard delivery",
+          "alike": 0.502
+        },
+        {
+          "document": "delivery_policy.md",
+          "heading": "Express delivery",
+          "alike": 0.464
+        }
+      ],
+      "answer": "Not enough evidence.",
+      "cites": [],
+      "input_tokens": 584,
+      "output_tokens": 123,
+      "thinking_tokens": 113,
+      "seconds": 2.0,
+      "dollars": 0.0027
+    }
+  ]
+}

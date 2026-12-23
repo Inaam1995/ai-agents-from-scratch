@@ -1,0 +1,791 @@
+{
+ "embedder": "bge-small-en-v1.5",
+ "model": "SmolLM2-360M-Instruct",
+ "characters": 2886,
+ "questions": [
+  {
+   "id": 1,
+   "question": "How long is the guarantee on a floor lamp?",
+   "needs": [
+    "Floor lamps | 2 years"
+   ]
+  },
+  {
+   "id": 2,
+   "question": "I registered my desk lamp when it arrived. How long is it covered now?",
+   "needs": [
+    "one year longer than the table above says",
+    "Desk lamps and reading lights | 2 years"
+   ]
+  },
+  {
+   "id": 3,
+   "question": "Does registering give a longer guarantee on a lamp I bought in the sale?",
+   "needs": [
+    "it does not apply to a lamp bought in a sale"
+   ]
+  },
+  {
+   "id": 4,
+   "question": "Which bulb fits the reading light?",
+   "needs": [
+    "Reading lights take the smaller E14 base"
+   ]
+  },
+  {
+   "id": 5,
+   "question": "Can I use my lamp in the garden?",
+   "needs": [
+    "Do not use them in a bathroom, in a garden"
+   ]
+  },
+  {
+   "id": 6,
+   "question": "How many fixings does a wide frame need?",
+   "needs": [
+    "A wider frame needs two fixings"
+   ]
+  },
+  {
+   "id": 7,
+   "question": "What does a new cable cost once the guarantee has run out?",
+   "needs": [
+    "a fixed fee of £18"
+   ]
+  },
+  {
+   "id": 8,
+   "question": "Is the bulb covered by the guarantee?",
+   "needs": [
+    "Bulbs | none"
+   ]
+  },
+  {
+   "id": 9,
+   "question": "Can I polish a brass lamp?",
+   "needs": [
+    "Do not use polish on brass"
+   ]
+  },
+  {
+   "id": 10,
+   "question": "How do I claim under the guarantee?",
+   "needs": [
+    "Write to us with your order number and a photo"
+   ]
+  }
+ ],
+ "top": 3,
+ "ways": {
+  "every 300 characters": {
+   "pieces": 10,
+   "hits": 6,
+   "hits_with_one": 4,
+   "characters_handed_over": 900,
+   "questions": [
+    {
+     "id": 1,
+     "hit": false,
+     "hit_with_one": false,
+     "first": [
+      5,
+      7,
+      6
+     ]
+    },
+    {
+     "id": 2,
+     "hit": false,
+     "hit_with_one": false,
+     "first": [
+      5,
+      7,
+      6
+     ]
+    },
+    {
+     "id": 3,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "id": 4,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      0,
+      7,
+      5
+     ]
+    },
+    {
+     "id": 5,
+     "hit": false,
+     "hit_with_one": false,
+     "first": [
+      1,
+      0,
+      5
+     ]
+    },
+    {
+     "id": 6,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      2,
+      8,
+      3
+     ]
+    },
+    {
+     "id": 7,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      8,
+      5,
+      6
+     ]
+    },
+    {
+     "id": 8,
+     "hit": false,
+     "hit_with_one": false,
+     "first": [
+      5,
+      7,
+      6
+     ]
+    },
+    {
+     "id": 9,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "id": 10,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "all": [
+    {
+     "text": "# Oak & Wick customer handbook\n\nIn force from 1 January 2026.\n\n## 1. Looking after your lamp\n\n### Bulbs\n\nEvery lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can "
+    },
+    {
+     "text": "scorch the shade.\n\n### Cleaning\n\nUnplug the lamp before you clean it. Wipe brass and steel with a dry, soft cloth. Do not use polish on brass: it takes off the lacquer. A fabric shade can be brushed with a clean, dry paintbrush.\n\n### Where to use it\n\nOur lamps are made for indoor use. Do not use the"
+    },
+    {
+     "text": "m in a bathroom, in a garden, or anywhere they can get wet.\n\n## 2. Looking after your frame\n\n### Hanging\n\nA frame up to 50 cm wide hangs from one fixing. A wider frame needs two fixings, one near each end. The fixings in the box are for brick and plaster walls. For a hollow wall, buy fixings made fo"
+    },
+    {
+     "text": "r hollow walls.\n\n### Glass\n\nClean the glass with a damp cloth, then dry it at once. Do not spray cleaner on the frame, because it runs under the glass and marks the mount.\n\n## 3. The guarantee\n\n### What is covered, and for how long\n\n| Product | Guarantee | What it covers |\n|---|---|---|\n| Desk lamps"
+    },
+    {
+     "text": " and reading lights | 2 years | The switch, the cable and the fittings |\n| Floor lamps | 2 years | The switch, the cable, the fittings and the weighted base |\n| Shades | 1 year | The fabric and the wire frame of the shade |\n| Picture frames | 1 year | The wood, the glass and the fixings |\n| Bulbs | "
+    },
+    {
+     "text": "none | Bulbs wear out with use |\n\nThe guarantee starts on the day your order is delivered.\n\n### A longer guarantee if you register\n\nRegister a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your or"
+    },
+    {
+     "text": "der confirmation with the word \"register\".\n\nThis longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale.\n\n### When the guarantee does not apply\n\nThe guarantee does not cover damage from an accident, from water, or from a re"
+    },
+    {
+     "text": "pair that we did not carry out. It does not cover a lamp that was used with a bulb stronger than 9 watts.\n\n### How to claim\n\nWrite to us with your order number and a photo or a short video of the fault. We answer within 2 working days. We pay the postage both ways.\n\n## 4. Repairs after the guarantee"
+    },
+    {
+     "text": "\n\nWhen the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022.\n\n## 5. Spare parts\n\nWe keep spare shades, switches and fixings "
+    },
+    {
+     "text": "for at least five years after a product is last sold. Write to us with the name of the product, and we tell you the price and how long it takes.\n\nNone of this affects your legal rights.\n"
+    }
+   ]
+  },
+  "by paragraph": {
+   "pieces": 15,
+   "hits": 10,
+   "hits_with_one": 5,
+   "characters_handed_over": 597,
+   "questions": [
+    {
+     "id": 1,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      8,
+      6,
+      10
+     ]
+    },
+    {
+     "id": 2,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      8,
+      6,
+      13
+     ]
+    },
+    {
+     "id": 3,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "id": 4,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      1,
+      6,
+      3
+     ]
+    },
+    {
+     "id": 5,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      3,
+      1,
+      10
+     ]
+    },
+    {
+     "id": 6,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      4,
+      12,
+      5
+     ]
+    },
+    {
+     "id": 7,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      12,
+      11,
+      7
+     ]
+    },
+    {
+     "id": 8,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      10,
+      9,
+      6
+     ]
+    },
+    {
+     "id": 9,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "id": 10,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      7,
+      11,
+      10
+     ]
+    }
+   ],
+   "all": [
+    {
+     "text": "In force from 1 January 2026.",
+     "from": "Oak & Wick customer handbook"
+    },
+    {
+     "text": "Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade.",
+     "from": "Oak & Wick customer handbook > 1. Looking after your lamp > Bulbs"
+    },
+    {
+     "text": "Unplug the lamp before you clean it. Wipe brass and steel with a dry, soft cloth. Do not use polish on brass: it takes off the lacquer. A fabric shade can be brushed with a clean, dry paintbrush.",
+     "from": "Oak & Wick customer handbook > 1. Looking after your lamp > Cleaning"
+    },
+    {
+     "text": "Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet.",
+     "from": "Oak & Wick customer handbook > 1. Looking after your lamp > Where to use it"
+    },
+    {
+     "text": "A frame up to 50 cm wide hangs from one fixing. A wider frame needs two fixings, one near each end. The fixings in the box are for brick and plaster walls. For a hollow wall, buy fixings made for hollow walls.",
+     "from": "Oak & Wick customer handbook > 2. Looking after your frame > Hanging"
+    },
+    {
+     "text": "Clean the glass with a damp cloth, then dry it at once. Do not spray cleaner on the frame, because it runs under the glass and marks the mount.",
+     "from": "Oak & Wick customer handbook > 2. Looking after your frame > Glass"
+    },
+    {
+     "text": "| Product | Guarantee | What it covers |\n|---|---|---|\n| Desk lamps and reading lights | 2 years | The switch, the cable and the fittings |\n| Floor lamps | 2 years | The switch, the cable, the fittings and the weighted base |\n| Shades | 1 year | The fabric and the wire frame of the shade |\n| Picture frames | 1 year | The wood, the glass and the fixings |\n| Bulbs | none | Bulbs wear out with use |",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > What is covered, and for how long"
+    },
+    {
+     "text": "The guarantee starts on the day your order is delivered.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > What is covered, and for how long"
+    },
+    {
+     "text": "Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\".",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > A longer guarantee if you register"
+    },
+    {
+     "text": "This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > A longer guarantee if you register"
+    },
+    {
+     "text": "The guarantee does not cover damage from an accident, from water, or from a repair that we did not carry out. It does not cover a lamp that was used with a bulb stronger than 9 watts.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > When the guarantee does not apply"
+    },
+    {
+     "text": "Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days. We pay the postage both ways.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > How to claim"
+    },
+    {
+     "text": "When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022.",
+     "from": "Oak & Wick customer handbook > 4. Repairs after the guarantee"
+    },
+    {
+     "text": "We keep spare shades, switches and fixings for at least five years after a product is last sold. Write to us with the name of the product, and we tell you the price and how long it takes.",
+     "from": "Oak & Wick customer handbook > 5. Spare parts"
+    },
+    {
+     "text": "None of this affects your legal rights.\n",
+     "from": "Oak & Wick customer handbook > 5. Spare parts"
+    }
+   ]
+  },
+  "by paragraph, with where it came from": {
+   "pieces": 15,
+   "hits": 10,
+   "hits_with_one": 7,
+   "characters_handed_over": 647,
+   "questions": [
+    {
+     "id": 1,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      8,
+      6,
+      12
+     ]
+    },
+    {
+     "id": 2,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      8,
+      6,
+      9
+     ]
+    },
+    {
+     "id": 3,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      9,
+      8,
+      10
+     ]
+    },
+    {
+     "id": 4,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      1,
+      6,
+      3
+     ]
+    },
+    {
+     "id": 5,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "id": 6,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      4,
+      12,
+      13
+     ]
+    },
+    {
+     "id": 7,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      12,
+      6,
+      8
+     ]
+    },
+    {
+     "id": 8,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      10,
+      9,
+      6
+     ]
+    },
+    {
+     "id": 9,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "id": 10,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      11,
+      7,
+      8
+     ]
+    }
+   ],
+   "all": [
+    {
+     "text": "In force from 1 January 2026.",
+     "from": "Oak & Wick customer handbook",
+     "note": "Oak & Wick customer handbook"
+    },
+    {
+     "text": "Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade.",
+     "from": "Oak & Wick customer handbook > 1. Looking after your lamp > Bulbs",
+     "note": "Oak & Wick customer handbook > 1. Looking after your lamp > Bulbs"
+    },
+    {
+     "text": "Unplug the lamp before you clean it. Wipe brass and steel with a dry, soft cloth. Do not use polish on brass: it takes off the lacquer. A fabric shade can be brushed with a clean, dry paintbrush.",
+     "from": "Oak & Wick customer handbook > 1. Looking after your lamp > Cleaning",
+     "note": "Oak & Wick customer handbook > 1. Looking after your lamp > Cleaning"
+    },
+    {
+     "text": "Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet.",
+     "from": "Oak & Wick customer handbook > 1. Looking after your lamp > Where to use it",
+     "note": "Oak & Wick customer handbook > 1. Looking after your lamp > Where to use it"
+    },
+    {
+     "text": "A frame up to 50 cm wide hangs from one fixing. A wider frame needs two fixings, one near each end. The fixings in the box are for brick and plaster walls. For a hollow wall, buy fixings made for hollow walls.",
+     "from": "Oak & Wick customer handbook > 2. Looking after your frame > Hanging",
+     "note": "Oak & Wick customer handbook > 2. Looking after your frame > Hanging"
+    },
+    {
+     "text": "Clean the glass with a damp cloth, then dry it at once. Do not spray cleaner on the frame, because it runs under the glass and marks the mount.",
+     "from": "Oak & Wick customer handbook > 2. Looking after your frame > Glass",
+     "note": "Oak & Wick customer handbook > 2. Looking after your frame > Glass"
+    },
+    {
+     "text": "| Product | Guarantee | What it covers |\n|---|---|---|\n| Desk lamps and reading lights | 2 years | The switch, the cable and the fittings |\n| Floor lamps | 2 years | The switch, the cable, the fittings and the weighted base |\n| Shades | 1 year | The fabric and the wire frame of the shade |\n| Picture frames | 1 year | The wood, the glass and the fixings |\n| Bulbs | none | Bulbs wear out with use |",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > What is covered, and for how long",
+     "note": "Oak & Wick customer handbook > 3. The guarantee > What is covered, and for how long"
+    },
+    {
+     "text": "The guarantee starts on the day your order is delivered.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > What is covered, and for how long",
+     "note": "Oak & Wick customer handbook > 3. The guarantee > What is covered, and for how long"
+    },
+    {
+     "text": "Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\".",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > A longer guarantee if you register",
+     "note": "Oak & Wick customer handbook > 3. The guarantee > A longer guarantee if you register"
+    },
+    {
+     "text": "This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > A longer guarantee if you register",
+     "note": "Oak & Wick customer handbook > 3. The guarantee > A longer guarantee if you register"
+    },
+    {
+     "text": "The guarantee does not cover damage from an accident, from water, or from a repair that we did not carry out. It does not cover a lamp that was used with a bulb stronger than 9 watts.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > When the guarantee does not apply",
+     "note": "Oak & Wick customer handbook > 3. The guarantee > When the guarantee does not apply"
+    },
+    {
+     "text": "Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days. We pay the postage both ways.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > How to claim",
+     "note": "Oak & Wick customer handbook > 3. The guarantee > How to claim"
+    },
+    {
+     "text": "When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022.",
+     "from": "Oak & Wick customer handbook > 4. Repairs after the guarantee",
+     "note": "Oak & Wick customer handbook > 4. Repairs after the guarantee"
+    },
+    {
+     "text": "We keep spare shades, switches and fixings for at least five years after a product is last sold. Write to us with the name of the product, and we tell you the price and how long it takes.",
+     "from": "Oak & Wick customer handbook > 5. Spare parts",
+     "note": "Oak & Wick customer handbook > 5. Spare parts"
+    },
+    {
+     "text": "None of this affects your legal rights.\n",
+     "from": "Oak & Wick customer handbook > 5. Spare parts",
+     "note": "Oak & Wick customer handbook > 5. Spare parts"
+    }
+   ]
+  },
+  "by paragraph, with a note the small model wrote": {
+   "pieces": 15,
+   "hits": 8,
+   "hits_with_one": 5,
+   "characters_handed_over": 579,
+   "questions": [
+    {
+     "id": 1,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      8,
+      6,
+      11
+     ]
+    },
+    {
+     "id": 2,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      8,
+      11,
+      6
+     ]
+    },
+    {
+     "id": 3,
+     "hit": true,
+     "hit_with_one": false,
+     "first": [
+      8,
+      9,
+      14
+     ]
+    },
+    {
+     "id": 4,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      1,
+      6,
+      10
+     ]
+    },
+    {
+     "id": 5,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "id": 6,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      4,
+      12,
+      5
+     ]
+    },
+    {
+     "id": 7,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      12,
+      11,
+      6
+     ]
+    },
+    {
+     "id": 8,
+     "hit": false,
+     "hit_with_one": false,
+     "first": [
+      10,
+      9,
+      14
+     ]
+    },
+    {
+     "id": 9,
+     "hit": true,
+     "hit_with_one": true,
+     "first": [
+      2,
+      1,
+      12
+     ]
+    },
+    {
+     "id": 10,
+     "hit": false,
+     "hit_with_one": false,
+     "first": [
+      7,
+      14,
+      9
+     ]
+    }
+   ],
+   "all": [
+    {
+     "text": "In force from 1 January 2026.",
+     "from": "Oak & Wick customer handbook",
+     "note": "In force from 1 January 2026."
+    },
+    {
+     "text": "Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade.",
+     "from": "Oak & Wick customer handbook > 1. Looking after your lamp > Bulbs",
+     "note": "Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+    },
+    {
+     "text": "Unplug the lamp before you clean it. Wipe brass and steel with a dry, soft cloth. Do not use polish on brass: it takes off the lacquer. A fabric shade can be brushed with a clean, dry paintbrush.",
+     "from": "Oak & Wick customer handbook > 1. Looking after your lamp > Cleaning",
+     "note": "This chunk is about how to clean a lamp without damaging it."
+    },
+    {
+     "text": "Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet.",
+     "from": "Oak & Wick customer handbook > 1. Looking after your lamp > Where to use it",
+     "note": "Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet."
+    },
+    {
+     "text": "A frame up to 50 cm wide hangs from one fixing. A wider frame needs two fixings, one near each end. The fixings in the box are for brick and plaster walls. For a hollow wall, buy fixings made for hollow walls.",
+     "from": "Oak & Wick customer handbook > 2. Looking after your frame > Hanging",
+     "note": "A frame up to 50 cm wide hangs from one fixing. A wider frame needs two fixings, one near each end. The fixings in the box are for brick and plaster walls. For a hollow wall, buy fixings made for hollow walls."
+    },
+    {
+     "text": "Clean the glass with a damp cloth, then dry it at once. Do not spray cleaner on the frame, because it runs under the glass and marks the mount.",
+     "from": "Oak & Wick customer handbook > 2. Looking after your frame > Glass",
+     "note": "This chunk is about cleaning the glass with a damp cloth, then drying it at once. It does not mention any other information about the product or its warranty."
+    },
+    {
+     "text": "| Product | Guarantee | What it covers |\n|---|---|---|\n| Desk lamps and reading lights | 2 years | The switch, the cable and the fittings |\n| Floor lamps | 2 years | The switch, the cable, the fittings and the weighted base |\n| Shades | 1 year | The fabric and the wire frame of the shade |\n| Picture frames | 1 year | The wood, the glass and the fixings |\n| Bulbs | none | Bulbs wear out with use |",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > What is covered, and for how long",
+     "note": "This chunk is about the guarantee for lamps, including the 2-year guarantee for desk lamps and floor lamps, and the 1-year guarantee for shades and picture frames."
+    },
+    {
+     "text": "The guarantee starts on the day your order is delivered.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > What is covered, and for how long",
+     "note": "The guarantee starts on the day your order is delivered."
+    },
+    {
+     "text": "Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\".",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > A longer guarantee if you register",
+     "note": "Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says."
+    },
+    {
+     "text": "This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > A longer guarantee if you register",
+     "note": "This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale."
+    },
+    {
+     "text": "The guarantee does not cover damage from an accident, from water, or from a repair that we did not carry out. It does not cover a lamp that was used with a bulb stronger than 9 watts.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > When the guarantee does not apply",
+     "note": "The guarantee does not cover damage from an accident, from water, or from a repair that we did not carry out. It does not cover a lamp that was used with a bulb stronger than 9 watts."
+    },
+    {
+     "text": "Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days. We pay the postage both ways.",
+     "from": "Oak & Wick customer handbook > 3. The guarantee > How to claim",
+     "note": "This chunk is about the warranty and repair options for lamps. It provides information on the guarantee, repair options, and the warranty period for lamps."
+    },
+    {
+     "text": "When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022.",
+     "from": "Oak & Wick customer handbook > 4. Repairs after the guarantee",
+     "note": "When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+    },
+    {
+     "text": "We keep spare shades, switches and fixings for at least five years after a product is last sold. Write to us with the name of the product, and we tell you the price and how long it takes.",
+     "from": "Oak & Wick customer handbook > 5. Spare parts",
+     "note": "This chunk is about spare parts for lamps, specifically spare shades, switches, and fixings, which are kept for at least five years after a product is last sold."
+    },
+    {
+     "text": "None of this affects your legal rights.\n",
+     "from": "Oak & Wick customer handbook > 5. Spare parts",
+     "note": "This chunk is about the warranty and guarantee for lamps, including the guarantee for lamps only, the guarantee for lamps with a longer guarantee, and the warranty for lamps with a longer guarantee. It also mentions the guarantee for lamps with a longer guarantee if you register."
+    }
+   ]
+  }
+ },
+ "sizes": [
+  {
+   "size": 150,
+   "pieces": 20,
+   "hits": 4,
+   "hits_with_one": 4,
+   "characters_handed_over": 450
+  },
+  {
+   "size": 300,
+   "pieces": 10,
+   "hits": 6,
+   "hits_with_one": 4,
+   "characters_handed_over": 900
+  },
+  {
+   "size": 600,
+   "pieces": 5,
+   "hits": 8,
+   "hits_with_one": 7,
+   "characters_handed_over": 1709
+  },
+  {
+   "size": 1200,
+   "pieces": 3,
+   "hits": 9,
+   "hits_with_one": 8,
+   "characters_handed_over": 2886
+  }
+ ]
+}

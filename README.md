@@ -7,12 +7,14 @@ The code from *AI Agents from Scratch*, a free course of short animated episodes
 | 1 | [What an LLM actually does](https://youtu.be/wSMehSTSUXI) | [L1-what-an-llm-does](L1-what-an-llm-does/) |
 | 2 | [Tokens and context windows: why AI forgets, and what it costs](https://youtu.be/Iz0amp8rMBU) | [L2-tokens-and-context-windows](L2-tokens-and-context-windows/) |
 | 3 | [Prompts that work: brief the model like a new hire](https://youtu.be/WCM2Mdn0Vrw) | [L3-prompts-that-work](L3-prompts-that-work/) |
-| 4 | Structured output: turn messy text into data | [L4-structured-output](L4-structured-output/) |
-| 5 | Browser automation in 5 minutes, with Python and Playwright | [W1-browser-automation](W1-browser-automation/) |
-| 6 | LLM hallucinations: why models make things up, and 3 fixes | [L5-why-llms-make-things-up](L5-why-llms-make-things-up/) |
-| 7 | LLM evals in 7 minutes: is your prompt actually good? | [L8-evals](L8-evals/) |
-| 8 | Web scraping with an LLM: any page into clean data | [W2-web-page-to-data](W2-web-page-to-data/) |
-| 9 | Embeddings: how a computer knows "money back" means "refund" | [R1-embeddings](R1-embeddings/) |
+| 4 | [Structured output: turn messy text into data](https://youtu.be/crO6Fyw1ytY) | [L4-structured-output](L4-structured-output/) |
+| 5 | [Browser automation in 5 minutes, with Python and Playwright](https://youtu.be/XPvX4Aeexpg) | [W1-browser-automation](W1-browser-automation/) |
+| 6 | [LLM hallucinations: why models make things up, and 3 fixes](https://youtu.be/AUQ-HQQQp8w) | [L5-why-llms-make-things-up](L5-why-llms-make-things-up/) |
+| 7 | [LLM evals in 7 minutes: is your prompt actually good?](https://youtu.be/e6Smb6QP3u0) | [L8-evals](L8-evals/) |
+| 8 | [Web scraping with an LLM: any page into clean data](https://youtu.be/HQML7phZU2M) | [W2-web-page-to-data](W2-web-page-to-data/) |
+| 9 | [Embeddings: how a computer knows "money back" means "refund"](https://youtu.be/E0ScIjjwTpA) | [R1-embeddings](R1-embeddings/) |
+| 10 | RAG explained in one picture: answers from your own documents | [R2-rag](R2-rag/) |
+| 11 | Chunking: the step that makes or breaks RAG | [R4-chunking](R4-chunking/) |
 
 A folder is named after the episode's place in the course plan, and the episode's number is in the title of its README.
 

@@ -1,0 +1,12 @@
+[
+  {"id": 1, "question": "How long is the guarantee on a floor lamp?", "needs": ["Floor lamps | 2 years"]},
+  {"id": 2, "question": "I registered my desk lamp when it arrived. How long is it covered now?", "needs": ["one year longer than the table above says", "Desk lamps and reading lights | 2 years"]},
+  {"id": 3, "question": "Does registering give a longer guarantee on a lamp I bought in the sale?", "needs": ["it does not apply to a lamp bought in a sale"]},
+  {"id": 4, "question": "Which bulb fits the reading light?", "needs": ["Reading lights take the smaller E14 base"]},
+  {"id": 5, "question": "Can I use my lamp in the garden?", "needs": ["Do not use them in a bathroom, in a garden"]},
+  {"id": 6, "question": "How many fixings does a wide frame need?", "needs": ["A wider frame needs two fixings"]},
+  {"id": 7, "question": "What does a new cable cost once the guarantee has run out?", "needs": ["a fixed fee of £18"]},
+  {"id": 8, "question": "Is the bulb covered by the guarantee?", "needs": ["Bulbs | none"]},
+  {"id": 9, "question": "Can I polish a brass lamp?", "needs": ["Do not use polish on brass"]},
+  {"id": 10, "question": "How do I claim under the guarantee?", "needs": ["Write to us with your order number and a photo"]}
+]
