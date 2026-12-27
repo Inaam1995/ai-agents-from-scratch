@@ -1,0 +1,7130 @@
+{
+ "embedder": "bge-small-en-v1.5",
+ "reranker": "bge-reranker-v2-m3",
+ "emails": 200,
+ "top": 3,
+ "window": 10,
+ "ways": [
+  "by meaning",
+  "by word",
+  "both",
+  "both, reranked"
+ ],
+ "hits": {
+  "by meaning": {
+   "number": 2,
+   "other words": 9
+  },
+  "by word": {
+   "number": 10,
+   "other words": 0
+  },
+  "both": {
+   "number": 6,
+   "other words": 7
+  },
+  "both, reranked": {
+   "number": 8,
+   "other words": 8
+  }
+ },
+ "first_place": {
+  "by meaning": {
+   "number": 1,
+   "other words": 8
+  },
+  "by word": {
+   "number": 10,
+   "other words": 0
+  },
+  "both": {
+   "number": 4,
+   "other words": 2
+  },
+  "both, reranked": {
+   "number": 6,
+   "other words": 6
+  }
+ },
+ "seconds_a_search": {
+  "by meaning": 0.0204,
+  "by word": 0.00118,
+  "both": 2e-05,
+  "both, reranked": 10.01661
+ },
+ "emails_read_a_search": 18.2,
+ "seconds_an_email": 0.55,
+ "fused": [
+  {
+   "first_of_each": 5,
+   "hits": 18,
+   "in_the_list": 19
+  },
+  {
+   "first_of_each": 10,
+   "hits": 13,
+   "in_the_list": 20
+  },
+  {
+   "first_of_each": 20,
+   "hits": 9,
+   "in_the_list": 20
+  },
+  {
+   "first_of_each": 200,
+   "hits": 9,
+   "in_the_list": 20
+  }
+ ],
+ "hits_with_ties_to_the_older": {
+  "number": 7,
+  "other words": 8
+ },
+ "searches": [
+  {
+   "id": 1,
+   "kind": "number",
+   "search": "order #1042",
+   "needs": "#1042",
+   "right": 1,
+   "words": [
+    {
+     "word": "order",
+     "emails": 147,
+     "counts_for": 0.31
+    },
+    {
+     "word": "1042",
+     "emails": 1,
+     "counts_for": 4.9
+    }
+   ],
+   "by meaning": {
+    "place": 25,
+    "id": 1,
+    "score": 0.7015,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.7676,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.7542,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.7536,
+      "by_meaning": 3,
+      "by_word": 7
+     },
+     {
+      "id": 20,
+      "right": false,
+      "score": 0.7333,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.7317,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.7296,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.7295,
+      "by_meaning": 7,
+      "by_word": 2
+     },
+     {
+      "id": 111,
+      "right": false,
+      "score": 0.7273,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 81,
+      "right": false,
+      "score": 0.7215,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": 0.7199,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 1,
+    "id": 1,
+    "score": 2.5244,
+    "hit": true,
+    "found": 147,
+    "first": [
+     {
+      "id": 1,
+      "right": true,
+      "score": 2.5244,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.2171,
+      "by_meaning": 7,
+      "by_word": 2
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.2127,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.2113,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.2099,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 3,
+      "by_word": 7
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.2044,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 4,
+    "id": 1,
+    "score": 0.0164,
+    "hit": false,
+    "found": 18,
+    "first": [
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.0311,
+      "by_meaning": 7,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.0308,
+      "by_meaning": 3,
+      "by_word": 7
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 1,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 20,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 1,
+    "score": 1.1658,
+    "hit": true,
+    "found": 18,
+    "first": [
+     {
+      "id": 1,
+      "right": true,
+      "score": 1.1658,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 20,
+      "right": false,
+      "score": -4.5563,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": -4.5629,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 111,
+      "right": false,
+      "score": -4.7678,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": -4.9334,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": -5.0607,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -5.2253,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": -5.4496,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": -5.4732,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": -5.4773,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "both, ties to the older": 3
+  },
+  {
+   "id": 2,
+   "kind": "number",
+   "search": "order #1254",
+   "needs": "#1254",
+   "right": 1,
+   "words": [
+    {
+     "word": "order",
+     "emails": 147,
+     "counts_for": 0.31
+    },
+    {
+     "word": "1254",
+     "emails": 1,
+     "counts_for": 4.9
+    }
+   ],
+   "by meaning": {
+    "place": 4,
+    "id": 21,
+    "score": 0.7374,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.7536,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.7504,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.7425,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 21,
+      "right": true,
+      "score": 0.7374,
+      "by_meaning": 4,
+      "by_word": 1
+     },
+     {
+      "id": 47,
+      "right": false,
+      "score": 0.7207,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.7194,
+      "by_meaning": 6,
+      "by_word": 7
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.7191,
+      "by_meaning": 7,
+      "by_word": 2
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.7172,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": 0.7157,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.7133,
+      "by_meaning": 10,
+      "by_word": 8
+     }
+    ]
+   },
+   "by word": {
+    "place": 1,
+    "id": 21,
+    "score": 2.4492,
+    "hit": true,
+    "found": 147,
+    "first": [
+     {
+      "id": 21,
+      "right": true,
+      "score": 2.4492,
+      "by_meaning": 4,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.2171,
+      "by_meaning": 7,
+      "by_word": 2
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.2127,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.2113,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.2099,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 6,
+      "by_word": 7
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.2044,
+      "by_meaning": 10,
+      "by_word": 8
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 1,
+    "id": 21,
+    "score": 0.032,
+    "hit": true,
+    "found": 16,
+    "first": [
+     {
+      "id": 21,
+      "right": true,
+      "score": 0.032,
+      "by_meaning": 4,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.0311,
+      "by_meaning": 7,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.0301,
+      "by_meaning": 6,
+      "by_word": 7
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.029,
+      "by_meaning": 10,
+      "by_word": 8
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 47,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 2,
+    "id": 21,
+    "score": -3.3888,
+    "hit": true,
+    "found": 16,
+    "first": [
+     {
+      "id": 18,
+      "right": false,
+      "score": -3.1223,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 21,
+      "right": true,
+      "score": -3.3888,
+      "by_meaning": 4,
+      "by_word": 1
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": -3.966,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 47,
+      "right": false,
+      "score": -4.2962,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": -5.1304,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -5.1636,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": -5.2112,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": -5.7333,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": -5.8157,
+      "by_meaning": 10,
+      "by_word": 8
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": -5.8423,
+      "by_meaning": null,
+      "by_word": 6
+     }
+    ]
+   },
+   "both, ties to the older": 1
+  },
+  {
+   "id": 3,
+   "kind": "number",
+   "search": "order #1421",
+   "needs": "#1421",
+   "right": 1,
+   "words": [
+    {
+     "word": "order",
+     "emails": 147,
+     "counts_for": 0.31
+    },
+    {
+     "word": "1421",
+     "emails": 1,
+     "counts_for": 4.9
+    }
+   ],
+   "by meaning": {
+    "place": 1,
+    "id": 38,
+    "score": 0.7901,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 38,
+      "right": true,
+      "score": 0.7901,
+      "by_meaning": 1,
+      "by_word": 1
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.7619,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.7334,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.7269,
+      "by_meaning": 4,
+      "by_word": 6
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.7126,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 44,
+      "right": false,
+      "score": 0.7091,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.7057,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.7053,
+      "by_meaning": 8,
+      "by_word": 7
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.7023,
+      "by_meaning": 9,
+      "by_word": 3
+     },
+     {
+      "id": 81,
+      "right": false,
+      "score": 0.7012,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 1,
+    "id": 38,
+    "score": 3.6533,
+    "hit": true,
+    "found": 147,
+    "first": [
+     {
+      "id": 38,
+      "right": true,
+      "score": 3.6533,
+      "by_meaning": 1,
+      "by_word": 1
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.2127,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.2113,
+      "by_meaning": 9,
+      "by_word": 3
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.2099,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 4,
+      "by_word": 6
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.2044,
+      "by_meaning": 8,
+      "by_word": 7
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": 0.2018,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 1,
+    "id": 38,
+    "score": 0.0328,
+    "hit": true,
+    "found": 16,
+    "first": [
+     {
+      "id": 38,
+      "right": true,
+      "score": 0.0328,
+      "by_meaning": 1,
+      "by_word": 1
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.0308,
+      "by_meaning": 4,
+      "by_word": 6
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.0304,
+      "by_meaning": 9,
+      "by_word": 3
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.0296,
+      "by_meaning": 8,
+      "by_word": 7
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 38,
+    "score": -2.3276,
+    "hit": true,
+    "found": 16,
+    "first": [
+     {
+      "id": 38,
+      "right": true,
+      "score": -2.3276,
+      "by_meaning": 1,
+      "by_word": 1
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": -2.5838,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -3.9239,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": -4.6733,
+      "by_meaning": 9,
+      "by_word": 3
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": -4.7996,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": -4.8319,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": -4.8819,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": -4.9943,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": -5.0955,
+      "by_meaning": 8,
+      "by_word": 7
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": -5.2346,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, ties to the older": 1
+  },
+  {
+   "id": 4,
+   "kind": "number",
+   "search": "order #1577",
+   "needs": "#1577",
+   "right": 1,
+   "words": [
+    {
+     "word": "order",
+     "emails": 147,
+     "counts_for": 0.31
+    },
+    {
+     "word": "1577",
+     "emails": 1,
+     "counts_for": 4.9
+    }
+   ],
+   "by meaning": {
+    "place": 62,
+    "id": 56,
+    "score": 0.6615,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.7356,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.7346,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.7231,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.7226,
+      "by_meaning": 4,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.7113,
+      "by_meaning": 5,
+      "by_word": 7
+     },
+     {
+      "id": 81,
+      "right": false,
+      "score": 0.711,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": 0.71,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 42,
+      "right": false,
+      "score": 0.7095,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 54,
+      "right": false,
+      "score": 0.7057,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 44,
+      "right": false,
+      "score": 0.7051,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 1,
+    "id": 56,
+    "score": 2.568,
+    "hit": true,
+    "found": 147,
+    "first": [
+     {
+      "id": 56,
+      "right": true,
+      "score": 2.568,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.2171,
+      "by_meaning": 4,
+      "by_word": 2
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.2127,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.2113,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.2099,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 5,
+      "by_word": 7
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.2044,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 4,
+    "id": 56,
+    "score": 0.0164,
+    "hit": false,
+    "found": 18,
+    "first": [
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.0318,
+      "by_meaning": 4,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.0303,
+      "by_meaning": 5,
+      "by_word": 7
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 56,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.0152,
+      "by_meaning": null,
+      "by_word": 6
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 56,
+    "score": 1.4301,
+    "hit": true,
+    "found": 18,
+    "first": [
+     {
+      "id": 56,
+      "right": true,
+      "score": 1.4301,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": -2.3069,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": -3.2536,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": -3.8336,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 54,
+      "right": false,
+      "score": -4.4921,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -4.6803,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": -4.9105,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": -5.1842,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 44,
+      "right": false,
+      "score": -5.4869,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": -5.5058,
+      "by_meaning": 2,
+      "by_word": null
+     }
+    ]
+   },
+   "both, ties to the older": 3
+  },
+  {
+   "id": 5,
+   "kind": "number",
+   "search": "order #1789",
+   "needs": "#1789",
+   "right": 1,
+   "words": [
+    {
+     "word": "order",
+     "emails": 147,
+     "counts_for": 0.31
+    },
+    {
+     "word": "1789",
+     "emails": 1,
+     "counts_for": 4.9
+    }
+   ],
+   "by meaning": {
+    "place": 77,
+    "id": 77,
+    "score": 0.609,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.6867,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": 0.6845,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.6732,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 81,
+      "right": false,
+      "score": 0.67,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.6662,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.6634,
+      "by_meaning": 6,
+      "by_word": 7
+     },
+     {
+      "id": 175,
+      "right": false,
+      "score": 0.6615,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 162,
+      "right": false,
+      "score": 0.6582,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.6571,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 142,
+      "right": false,
+      "score": 0.6567,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 1,
+    "id": 77,
+    "score": 2.3204,
+    "hit": true,
+    "found": 147,
+    "first": [
+     {
+      "id": 77,
+      "right": true,
+      "score": 2.3204,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.2171,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.2127,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.2113,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.2099,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 6,
+      "by_word": 7
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.2044,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 3,
+    "id": 77,
+    "score": 0.0164,
+    "hit": true,
+    "found": 19,
+    "first": [
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.0301,
+      "by_meaning": 6,
+      "by_word": 7
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 77,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 81,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 77,
+    "score": 0.3568,
+    "hit": true,
+    "found": 19,
+    "first": [
+     {
+      "id": 77,
+      "right": true,
+      "score": 0.3568,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": -3.5083,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 142,
+      "right": false,
+      "score": -4.1319,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": -4.5858,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": -4.6956,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": -4.8968,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": -4.9822,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -5.1899,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": -5.34,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": -5.4869,
+      "by_meaning": 3,
+      "by_word": null
+     }
+    ]
+   },
+   "both, ties to the older": 2
+  },
+  {
+   "id": 6,
+   "kind": "number",
+   "search": "order #2016",
+   "needs": "#2016",
+   "right": 1,
+   "words": [
+    {
+     "word": "order",
+     "emails": 147,
+     "counts_for": 0.31
+    },
+    {
+     "word": "2016",
+     "emails": 1,
+     "counts_for": 4.9
+    }
+   ],
+   "by meaning": {
+    "place": 4,
+    "id": 100,
+    "score": 0.7139,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.7413,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.729,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.7163,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 100,
+      "right": true,
+      "score": 0.7139,
+      "by_meaning": 4,
+      "by_word": 1
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.7137,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.7134,
+      "by_meaning": 6,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.7128,
+      "by_meaning": 7,
+      "by_word": 6
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.7118,
+      "by_meaning": 8,
+      "by_word": 5
+     },
+     {
+      "id": 99,
+      "right": false,
+      "score": 0.7035,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 47,
+      "right": false,
+      "score": 0.703,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 1,
+    "id": 100,
+    "score": 3.5792,
+    "hit": true,
+    "found": 147,
+    "first": [
+     {
+      "id": 100,
+      "right": true,
+      "score": 3.5792,
+      "by_meaning": 4,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.2171,
+      "by_meaning": 6,
+      "by_word": 2
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.2113,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.2099,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 8,
+      "by_word": 5
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 7,
+      "by_word": 6
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.2044,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": 0.2018,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 1,
+    "id": 100,
+    "score": 0.032,
+    "hit": true,
+    "found": 16,
+    "first": [
+     {
+      "id": 100,
+      "right": true,
+      "score": 0.032,
+      "by_meaning": 4,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.0313,
+      "by_meaning": 6,
+      "by_word": 2
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.0301,
+      "by_meaning": 8,
+      "by_word": 5
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.0301,
+      "by_meaning": 7,
+      "by_word": 6
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 15,
+    "id": 100,
+    "score": -6.7531,
+    "hit": false,
+    "found": 16,
+    "first": [
+     {
+      "id": 113,
+      "right": false,
+      "score": -2.1867,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": -2.7423,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 47,
+      "right": false,
+      "score": -3.5016,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": -3.7511,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": -3.8349,
+      "by_meaning": 8,
+      "by_word": 5
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": -3.9824,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": -4.2001,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -4.2908,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": -4.4662,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": -4.9188,
+      "by_meaning": null,
+      "by_word": 8
+     }
+    ]
+   },
+   "both, ties to the older": 1
+  },
+  {
+   "id": 7,
+   "kind": "number",
+   "search": "order #2217",
+   "needs": "#2217",
+   "right": 1,
+   "words": [
+    {
+     "word": "order",
+     "emails": 147,
+     "counts_for": 0.31
+    },
+    {
+     "word": "2217",
+     "emails": 1,
+     "counts_for": 4.9
+    }
+   ],
+   "by meaning": {
+    "place": 2,
+    "id": 120,
+    "score": 0.7556,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.766,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 120,
+      "right": true,
+      "score": 0.7556,
+      "by_meaning": 2,
+      "by_word": 1
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.7521,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.7477,
+      "by_meaning": 4,
+      "by_word": 7
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.7432,
+      "by_meaning": 5,
+      "by_word": 2
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.7423,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.7243,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": 0.7175,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 42,
+      "right": false,
+      "score": 0.7166,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 44,
+      "right": false,
+      "score": 0.7163,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 1,
+    "id": 120,
+    "score": 2.8438,
+    "hit": true,
+    "found": 147,
+    "first": [
+     {
+      "id": 120,
+      "right": true,
+      "score": 2.8438,
+      "by_meaning": 2,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.2171,
+      "by_meaning": 5,
+      "by_word": 2
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.2127,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.2113,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.2099,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 4,
+      "by_word": 7
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.2044,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 1,
+    "id": 120,
+    "score": 0.0325,
+    "hit": true,
+    "found": 17,
+    "first": [
+     {
+      "id": 120,
+      "right": true,
+      "score": 0.0325,
+      "by_meaning": 2,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.0315,
+      "by_meaning": 5,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.0306,
+      "by_meaning": 4,
+      "by_word": 7
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.0152,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.0152,
+      "by_meaning": 6,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 3,
+    "id": 120,
+    "score": -3.4475,
+    "hit": true,
+    "found": 17,
+    "first": [
+     {
+      "id": 113,
+      "right": false,
+      "score": -2.9814,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": -3.165,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 120,
+      "right": true,
+      "score": -3.4475,
+      "by_meaning": 2,
+      "by_word": 1
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -4.2113,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": -4.2735,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": -4.8079,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": -5.1663,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": -5.4701,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": -5.4792,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": -5.5615,
+      "by_meaning": 3,
+      "by_word": null
+     }
+    ]
+   },
+   "both, ties to the older": 1
+  },
+  {
+   "id": 8,
+   "kind": "number",
+   "search": "order #2414",
+   "needs": "#2414",
+   "right": 1,
+   "words": [
+    {
+     "word": "order",
+     "emails": 147,
+     "counts_for": 0.31
+    },
+    {
+     "word": "2414",
+     "emails": 1,
+     "counts_for": 4.9
+    }
+   ],
+   "by meaning": {
+    "place": 67,
+    "id": 140,
+    "score": 0.664,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.7726,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.7639,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.7602,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.7428,
+      "by_meaning": 4,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.7366,
+      "by_meaning": 5,
+      "by_word": 7
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.7285,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 21,
+      "right": false,
+      "score": 0.7186,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": 0.7175,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 81,
+      "right": false,
+      "score": 0.7087,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.7069,
+      "by_meaning": 10,
+      "by_word": 6
+     }
+    ]
+   },
+   "by word": {
+    "place": 1,
+    "id": 140,
+    "score": 2.1862,
+    "hit": true,
+    "found": 147,
+    "first": [
+     {
+      "id": 140,
+      "right": true,
+      "score": 2.1862,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.2171,
+      "by_meaning": 4,
+      "by_word": 2
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.2127,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.2113,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.2099,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 10,
+      "by_word": 6
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 5,
+      "by_word": 7
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.2044,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 4,
+    "id": 140,
+    "score": 0.0164,
+    "hit": false,
+    "found": 17,
+    "first": [
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.0318,
+      "by_meaning": 4,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.0303,
+      "by_meaning": 5,
+      "by_word": 7
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.0294,
+      "by_meaning": 10,
+      "by_word": 6
+     },
+     {
+      "id": 140,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 140,
+    "score": 1.0127,
+    "hit": true,
+    "found": 17,
+    "first": [
+     {
+      "id": 140,
+      "right": true,
+      "score": 1.0127,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": -0.0886,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": -2.6697,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -3.5916,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": -3.7606,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": -3.9554,
+      "by_meaning": 10,
+      "by_word": 6
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": -4.5211,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": -4.7985,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": -4.898,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": -4.9409,
+      "by_meaning": 4,
+      "by_word": 2
+     }
+    ]
+   },
+   "both, ties to the older": 5
+  },
+  {
+   "id": 9,
+   "kind": "number",
+   "search": "order #2656",
+   "needs": "#2656",
+   "right": 1,
+   "words": [
+    {
+     "word": "order",
+     "emails": 147,
+     "counts_for": 0.31
+    },
+    {
+     "word": "2656",
+     "emails": 1,
+     "counts_for": 4.9
+    }
+   ],
+   "by meaning": {
+    "place": 23,
+    "id": 168,
+    "score": 0.6993,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.7568,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.7541,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.7413,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 47,
+      "right": false,
+      "score": 0.737,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 65,
+      "right": false,
+      "score": 0.7326,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.7296,
+      "by_meaning": 6,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.727,
+      "by_meaning": 7,
+      "by_word": 7
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.7249,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 111,
+      "right": false,
+      "score": 0.7235,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": 0.7176,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 1,
+    "id": 168,
+    "score": 2.2418,
+    "hit": true,
+    "found": 147,
+    "first": [
+     {
+      "id": 168,
+      "right": true,
+      "score": 2.2418,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.2171,
+      "by_meaning": 6,
+      "by_word": 2
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.2127,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.2113,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.2099,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 7,
+      "by_word": 7
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.2044,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 3,
+    "id": 168,
+    "score": 0.0164,
+    "hit": true,
+    "found": 18,
+    "first": [
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.0313,
+      "by_meaning": 6,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.0299,
+      "by_meaning": 7,
+      "by_word": 7
+     },
+     {
+      "id": 168,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 47,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 65,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 168,
+    "score": 2.2731,
+    "hit": true,
+    "found": 18,
+    "first": [
+     {
+      "id": 168,
+      "right": true,
+      "score": 2.2731,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": -4.286,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 78,
+      "right": false,
+      "score": -4.4968,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 47,
+      "right": false,
+      "score": -4.6338,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -4.6622,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 111,
+      "right": false,
+      "score": -4.7206,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": -4.7726,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": -4.7772,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": -4.8254,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": -4.837,
+      "by_meaning": null,
+      "by_word": 8
+     }
+    ]
+   },
+   "both, ties to the older": 4
+  },
+  {
+   "id": 10,
+   "kind": "number",
+   "search": "order #2857",
+   "needs": "#2857",
+   "right": 1,
+   "words": [
+    {
+     "word": "order",
+     "emails": 147,
+     "counts_for": 0.31
+    },
+    {
+     "word": "2857",
+     "emails": 1,
+     "counts_for": 4.9
+    }
+   ],
+   "by meaning": {
+    "place": 97,
+    "id": 188,
+    "score": 0.6701,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.7702,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.7627,
+      "by_meaning": 2,
+      "by_word": 2
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.7596,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.7523,
+      "by_meaning": 4,
+      "by_word": 7
+     },
+     {
+      "id": 20,
+      "right": false,
+      "score": 0.7475,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.7469,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.7404,
+      "by_meaning": 7,
+      "by_word": 8
+     },
+     {
+      "id": 44,
+      "right": false,
+      "score": 0.7403,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 43,
+      "right": false,
+      "score": 0.7376,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": 0.7364,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 1,
+    "id": 188,
+    "score": 2.3002,
+    "hit": true,
+    "found": 147,
+    "first": [
+     {
+      "id": 188,
+      "right": true,
+      "score": 2.3002,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.2171,
+      "by_meaning": 2,
+      "by_word": 2
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.2127,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.2113,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.2099,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.2085,
+      "by_meaning": 4,
+      "by_word": 7
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.2044,
+      "by_meaning": 7,
+      "by_word": 8
+     },
+     {
+      "id": 18,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 31,
+      "right": false,
+      "score": 0.2031,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 4,
+    "id": 188,
+    "score": 0.0164,
+    "hit": false,
+    "found": 17,
+    "first": [
+     {
+      "id": 38,
+      "right": false,
+      "score": 0.0323,
+      "by_meaning": 2,
+      "by_word": 2
+     },
+     {
+      "id": 159,
+      "right": false,
+      "score": 0.0306,
+      "by_meaning": 4,
+      "by_word": 7
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": 0.0296,
+      "by_meaning": 7,
+      "by_word": 8
+     },
+     {
+      "id": 188,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 39,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 20,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 7,
+    "id": 188,
+    "score": -5.0127,
+    "hit": false,
+    "found": 17,
+    "first": [
+     {
+      "id": 31,
+      "right": false,
+      "score": -3.5902,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -3.603,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": -4.0261,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 43,
+      "right": false,
+      "score": -4.1789,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 126,
+      "right": false,
+      "score": -4.7076,
+      "by_meaning": 7,
+      "by_word": 8
+     },
+     {
+      "id": 145,
+      "right": false,
+      "score": -4.8185,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 188,
+      "right": true,
+      "score": -5.0127,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": -5.0833,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 20,
+      "right": false,
+      "score": -5.1163,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": -5.5625,
+      "by_meaning": null,
+      "by_word": 5
+     }
+    ]
+   },
+   "both, ties to the older": 5
+  },
+  {
+   "id": 11,
+   "kind": "other words",
+   "search": "returned it weeks ago and still no money",
+   "needs": "have not seen the refund",
+   "right": 5,
+   "words": [
+    {
+     "word": "returned",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "it",
+     "emails": 167,
+     "counts_for": 0.18
+    },
+    {
+     "word": "weeks",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "ago",
+     "emails": 35,
+     "counts_for": 1.73
+    },
+    {
+     "word": "and",
+     "emails": 97,
+     "counts_for": 0.72
+    },
+    {
+     "word": "still",
+     "emails": 59,
+     "counts_for": 1.22
+    },
+    {
+     "word": "no",
+     "emails": 13,
+     "counts_for": 2.7
+    },
+    {
+     "word": "money",
+     "emails": 30,
+     "counts_for": 1.89
+    }
+   ],
+   "by meaning": {
+    "place": 1,
+    "id": 92,
+    "score": 0.7327,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 92,
+      "right": true,
+      "score": 0.7327,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 176,
+      "right": false,
+      "score": 0.7304,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 129,
+      "right": true,
+      "score": 0.7257,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 32,
+      "right": true,
+      "score": 0.7178,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 103,
+      "right": true,
+      "score": 0.7065,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 172,
+      "right": false,
+      "score": 0.7063,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 0.7061,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 190,
+      "right": false,
+      "score": 0.6997,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 3,
+      "right": false,
+      "score": 0.699,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 36,
+      "right": true,
+      "score": 0.6962,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 18,
+    "id": 103,
+    "score": 1.79,
+    "hit": false,
+    "found": 188,
+    "first": [
+     {
+      "id": 1,
+      "right": false,
+      "score": 2.8484,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 101,
+      "right": false,
+      "score": 2.659,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 46,
+      "right": false,
+      "score": 2.2198,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 23,
+      "right": false,
+      "score": 2.1882,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 168,
+      "right": false,
+      "score": 2.0909,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 96,
+      "right": false,
+      "score": 2.0569,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 98,
+      "right": false,
+      "score": 2.0204,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 45,
+      "right": false,
+      "score": 2.0089,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 200,
+      "right": false,
+      "score": 2.0066,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 62,
+      "right": false,
+      "score": 1.9841,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 1,
+    "id": 92,
+    "score": 0.0164,
+    "hit": true,
+    "found": 20,
+    "first": [
+     {
+      "id": 92,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 1,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 176,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 101,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 129,
+      "right": true,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 46,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 32,
+      "right": true,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 23,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 168,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 103,
+      "right": true,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 103,
+    "score": -2.6337,
+    "hit": true,
+    "found": 20,
+    "first": [
+     {
+      "id": 103,
+      "right": true,
+      "score": -2.6337,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 176,
+      "right": false,
+      "score": -3.65,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": -4.0385,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 1,
+      "right": false,
+      "score": -4.413,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 200,
+      "right": false,
+      "score": -5.1573,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 36,
+      "right": true,
+      "score": -5.2044,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 129,
+      "right": true,
+      "score": -5.3533,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 23,
+      "right": false,
+      "score": -5.5147,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 46,
+      "right": false,
+      "score": -5.6974,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 168,
+      "right": false,
+      "score": -5.7376,
+      "by_meaning": null,
+      "by_word": 5
+     }
+    ]
+   },
+   "both, ties to the older": 2
+  },
+  {
+   "id": 12,
+   "kind": "other words",
+   "search": "looks a different shade from the picture online",
+   "needs": "does not match the photo",
+   "right": 7,
+   "words": [
+    {
+     "word": "looks",
+     "emails": 4,
+     "counts_for": 3.8
+    },
+    {
+     "word": "a",
+     "emails": 124,
+     "counts_for": 0.48
+    },
+    {
+     "word": "different",
+     "emails": 8,
+     "counts_for": 3.16
+    },
+    {
+     "word": "shade",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "from",
+     "emails": 38,
+     "counts_for": 1.65
+    },
+    {
+     "word": "the",
+     "emails": 176,
+     "counts_for": 0.13
+    },
+    {
+     "word": "picture",
+     "emails": 24,
+     "counts_for": 2.1
+    },
+    {
+     "word": "online",
+     "emails": 0,
+     "counts_for": 6.0
+    }
+   ],
+   "by meaning": {
+    "place": 1,
+    "id": 146,
+    "score": 0.7092,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 146,
+      "right": true,
+      "score": 0.7092,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 122,
+      "right": true,
+      "score": 0.6905,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 151,
+      "right": true,
+      "score": 0.6885,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 153,
+      "right": true,
+      "score": 0.6855,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 74,
+      "right": true,
+      "score": 0.6662,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 82,
+      "right": true,
+      "score": 0.6649,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 148,
+      "right": false,
+      "score": 0.6609,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 172,
+      "right": false,
+      "score": 0.6541,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 11,
+      "right": true,
+      "score": 0.6531,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 133,
+      "right": false,
+      "score": 0.6461,
+      "by_meaning": 10,
+      "by_word": 9
+     }
+    ]
+   },
+   "by word": {
+    "place": 13,
+    "id": 153,
+    "score": 1.7719,
+    "hit": false,
+    "found": 197,
+    "first": [
+     {
+      "id": 138,
+      "right": false,
+      "score": 3.1382,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 2.9771,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 137,
+      "right": false,
+      "score": 2.6243,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 187,
+      "right": false,
+      "score": 2.5996,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 91,
+      "right": false,
+      "score": 2.5471,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 170,
+      "right": false,
+      "score": 2.4618,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 116,
+      "right": false,
+      "score": 2.2047,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 2,
+      "right": false,
+      "score": 2.123,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 133,
+      "right": false,
+      "score": 2.0001,
+      "by_meaning": 10,
+      "by_word": 9
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": 1.9976,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 2,
+    "id": 146,
+    "score": 0.0164,
+    "hit": true,
+    "found": 19,
+    "first": [
+     {
+      "id": 133,
+      "right": false,
+      "score": 0.0288,
+      "by_meaning": 10,
+      "by_word": 9
+     },
+     {
+      "id": 146,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 138,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 122,
+      "right": true,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 151,
+      "right": true,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 137,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 187,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 153,
+      "right": true,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 91,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 151,
+    "score": -3.9974,
+    "hit": true,
+    "found": 19,
+    "first": [
+     {
+      "id": 151,
+      "right": true,
+      "score": -3.9974,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 153,
+      "right": true,
+      "score": -4.1252,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 122,
+      "right": true,
+      "score": -4.1795,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 74,
+      "right": true,
+      "score": -4.422,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 146,
+      "right": true,
+      "score": -4.6798,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 11,
+      "right": true,
+      "score": -4.725,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 133,
+      "right": false,
+      "score": -5.9849,
+      "by_meaning": 10,
+      "by_word": 9
+     },
+     {
+      "id": 130,
+      "right": false,
+      "score": -6.9553,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 82,
+      "right": true,
+      "score": -7.6729,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 187,
+      "right": false,
+      "score": -8.5233,
+      "by_meaning": null,
+      "by_word": 4
+     }
+    ]
+   },
+   "both, ties to the older": 3
+  },
+  {
+   "id": 13,
+   "kind": "other words",
+   "search": "it was snapped in half when I unpacked it",
+   "needs": "in two pieces",
+   "right": 9,
+   "words": [
+    {
+     "word": "it",
+     "emails": 167,
+     "counts_for": 0.18
+    },
+    {
+     "word": "was",
+     "emails": 92,
+     "counts_for": 0.78
+    },
+    {
+     "word": "snapped",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "in",
+     "emails": 102,
+     "counts_for": 0.67
+    },
+    {
+     "word": "half",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "when",
+     "emails": 20,
+     "counts_for": 2.28
+    },
+    {
+     "word": "i",
+     "emails": 193,
+     "counts_for": 0.04
+    },
+    {
+     "word": "unpacked",
+     "emails": 0,
+     "counts_for": 6.0
+    }
+   ],
+   "by meaning": {
+    "place": 8,
+    "id": 106,
+    "score": 0.6644,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 160,
+      "right": false,
+      "score": 0.6928,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 84,
+      "right": false,
+      "score": 0.6804,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 171,
+      "right": false,
+      "score": 0.68,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 77,
+      "right": false,
+      "score": 0.6786,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 110,
+      "right": false,
+      "score": 0.6715,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 108,
+      "right": false,
+      "score": 0.6693,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 90,
+      "right": false,
+      "score": 0.6655,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 106,
+      "right": true,
+      "score": 0.6644,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 86,
+      "right": false,
+      "score": 0.6627,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 155,
+      "right": false,
+      "score": 0.6617,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 23,
+    "id": 61,
+    "score": 0.9734,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 121,
+      "right": false,
+      "score": 2.0885,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 99,
+      "right": false,
+      "score": 2.0786,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 4,
+      "right": false,
+      "score": 2.0071,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 30,
+      "right": false,
+      "score": 2.0052,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 68,
+      "right": false,
+      "score": 2.0047,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 25,
+      "right": false,
+      "score": 1.9884,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 111,
+      "right": false,
+      "score": 1.93,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 178,
+      "right": false,
+      "score": 1.9287,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 3,
+      "right": false,
+      "score": 1.875,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 43,
+      "right": false,
+      "score": 1.8666,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 16,
+    "id": 106,
+    "score": 0.0147,
+    "hit": false,
+    "found": 20,
+    "first": [
+     {
+      "id": 160,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 121,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 99,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 84,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 171,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 4,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 77,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 30,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 110,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 68,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 5,
+    "id": 106,
+    "score": -5.1995,
+    "hit": false,
+    "found": 20,
+    "first": [
+     {
+      "id": 160,
+      "right": false,
+      "score": -3.6111,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 171,
+      "right": false,
+      "score": -3.7499,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 108,
+      "right": false,
+      "score": -4.4303,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 90,
+      "right": false,
+      "score": -4.8933,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 106,
+      "right": true,
+      "score": -5.1995,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 84,
+      "right": false,
+      "score": -5.2741,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 77,
+      "right": false,
+      "score": -5.5808,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 86,
+      "right": false,
+      "score": -5.7873,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 110,
+      "right": false,
+      "score": -6.0133,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 155,
+      "right": false,
+      "score": -6.5953,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "both, ties to the older": 15
+  },
+  {
+   "id": 14,
+   "kind": "other words",
+   "search": "I made a typo in my zip code",
+   "needs": "wrong postcode",
+   "right": 4,
+   "words": [
+    {
+     "word": "i",
+     "emails": 193,
+     "counts_for": 0.04
+    },
+    {
+     "word": "made",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "a",
+     "emails": 124,
+     "counts_for": 0.48
+    },
+    {
+     "word": "typo",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "in",
+     "emails": 102,
+     "counts_for": 0.67
+    },
+    {
+     "word": "my",
+     "emails": 94,
+     "counts_for": 0.75
+    },
+    {
+     "word": "zip",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "code",
+     "emails": 0,
+     "counts_for": 6.0
+    }
+   ],
+   "by meaning": {
+    "place": 1,
+    "id": 57,
+    "score": 0.7317,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 57,
+      "right": true,
+      "score": 0.7317,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 45,
+      "right": true,
+      "score": 0.7285,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 120,
+      "right": true,
+      "score": 0.7143,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 38,
+      "right": true,
+      "score": 0.7134,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 175,
+      "right": false,
+      "score": 0.6886,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 42,
+      "right": false,
+      "score": 0.6834,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 142,
+      "right": false,
+      "score": 0.6794,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 151,
+      "right": false,
+      "score": 0.679,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 143,
+      "right": false,
+      "score": 0.6712,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 8,
+      "right": false,
+      "score": 0.6705,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 25,
+    "id": 45,
+    "score": 0.8831,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 121,
+      "right": false,
+      "score": 1.0777,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": 1.0744,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 20,
+      "right": false,
+      "score": 1.0411,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 183,
+      "right": false,
+      "score": 1.0384,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 3,
+      "right": false,
+      "score": 1.0208,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 1.0187,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 178,
+      "right": false,
+      "score": 1.0171,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 132,
+      "right": false,
+      "score": 1.006,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 96,
+      "right": false,
+      "score": 0.9983,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 176,
+      "right": false,
+      "score": 0.9957,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 2,
+    "id": 57,
+    "score": 0.0164,
+    "hit": true,
+    "found": 20,
+    "first": [
+     {
+      "id": 121,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 57,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 45,
+      "right": true,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 120,
+      "right": true,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 20,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 183,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 38,
+      "right": true,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 175,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 3,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 38,
+    "score": -0.6388,
+    "hit": true,
+    "found": 20,
+    "first": [
+     {
+      "id": 38,
+      "right": true,
+      "score": -0.6388,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 45,
+      "right": true,
+      "score": -1.6929,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 57,
+      "right": true,
+      "score": -1.941,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 120,
+      "right": true,
+      "score": -4.6449,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 8,
+      "right": false,
+      "score": -5.6933,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 20,
+      "right": false,
+      "score": -5.9064,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": -6.5439,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 175,
+      "right": false,
+      "score": -7.1386,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 143,
+      "right": false,
+      "score": -8.1686,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": -8.4872,
+      "by_meaning": null,
+      "by_word": 6
+     }
+    ]
+   },
+   "both, ties to the older": 1
+  },
+  {
+   "id": 15,
+   "kind": "other words",
+   "search": "can it come packaged as a present with a card",
+   "needs": "gift wrap",
+   "right": 8,
+   "words": [
+    {
+     "word": "can",
+     "emails": 78,
+     "counts_for": 0.94
+    },
+    {
+     "word": "it",
+     "emails": 167,
+     "counts_for": 0.18
+    },
+    {
+     "word": "come",
+     "emails": 16,
+     "counts_for": 2.5
+    },
+    {
+     "word": "packaged",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "as",
+     "emails": 21,
+     "counts_for": 2.24
+    },
+    {
+     "word": "a",
+     "emails": 124,
+     "counts_for": 0.48
+    },
+    {
+     "word": "present",
+     "emails": 24,
+     "counts_for": 2.1
+    },
+    {
+     "word": "with",
+     "emails": 46,
+     "counts_for": 1.46
+    },
+    {
+     "word": "card",
+     "emails": 16,
+     "counts_for": 2.5
+    }
+   ],
+   "by meaning": {
+    "place": 1,
+    "id": 192,
+    "score": 0.6639,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 192,
+      "right": true,
+      "score": 0.6639,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 193,
+      "right": true,
+      "score": 0.6629,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 104,
+      "right": true,
+      "score": 0.6509,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 166,
+      "right": true,
+      "score": 0.6505,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 40,
+      "right": false,
+      "score": 0.6414,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 41,
+      "right": true,
+      "score": 0.6393,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 16,
+      "right": true,
+      "score": 0.6254,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 148,
+      "right": false,
+      "score": 0.6237,
+      "by_meaning": 8,
+      "by_word": 2
+     },
+     {
+      "id": 112,
+      "right": false,
+      "score": 0.6231,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 42,
+      "right": false,
+      "score": 0.6165,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 23,
+    "id": 41,
+    "score": 1.7947,
+    "hit": false,
+    "found": 196,
+    "first": [
+     {
+      "id": 15,
+      "right": false,
+      "score": 3.0378,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 148,
+      "right": false,
+      "score": 2.9815,
+      "by_meaning": 8,
+      "by_word": 2
+     },
+     {
+      "id": 173,
+      "right": false,
+      "score": 2.6975,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 29,
+      "right": false,
+      "score": 2.6755,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 165,
+      "right": false,
+      "score": 2.6213,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 149,
+      "right": false,
+      "score": 2.5422,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 14,
+      "right": false,
+      "score": 2.5385,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 121,
+      "right": false,
+      "score": 2.5066,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 7,
+      "right": false,
+      "score": 2.4627,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 200,
+      "right": false,
+      "score": 2.4076,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 2,
+    "id": 192,
+    "score": 0.0164,
+    "hit": true,
+    "found": 19,
+    "first": [
+     {
+      "id": 148,
+      "right": false,
+      "score": 0.0308,
+      "by_meaning": 8,
+      "by_word": 2
+     },
+     {
+      "id": 192,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 15,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 193,
+      "right": true,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 173,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 104,
+      "right": true,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 166,
+      "right": true,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 29,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 165,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 40,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 7,
+    "id": 16,
+    "score": -6.3558,
+    "hit": false,
+    "found": 19,
+    "first": [
+     {
+      "id": 40,
+      "right": false,
+      "score": -5.2758,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 173,
+      "right": false,
+      "score": -5.7523,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 148,
+      "right": false,
+      "score": -5.7595,
+      "by_meaning": 8,
+      "by_word": 2
+     },
+     {
+      "id": 29,
+      "right": false,
+      "score": -6.2209,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 14,
+      "right": false,
+      "score": -6.3328,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 42,
+      "right": false,
+      "score": -6.342,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 16,
+      "right": true,
+      "score": -6.3558,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 200,
+      "right": false,
+      "score": -6.5431,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 41,
+      "right": true,
+      "score": -6.7133,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 7,
+      "right": false,
+      "score": -6.7688,
+      "by_meaning": null,
+      "by_word": 9
+     }
+    ]
+   },
+   "both, ties to the older": 3
+  },
+  {
+   "id": 16,
+   "kind": "other words",
+   "search": "I got a duplicate that I never paid for",
+   "needs": "You sent two of the",
+   "right": 8,
+   "words": [
+    {
+     "word": "i",
+     "emails": 193,
+     "counts_for": 0.04
+    },
+    {
+     "word": "got",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "a",
+     "emails": 124,
+     "counts_for": 0.48
+    },
+    {
+     "word": "duplicate",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "that",
+     "emails": 27,
+     "counts_for": 1.99
+    },
+    {
+     "word": "never",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "paid",
+     "emails": 30,
+     "counts_for": 1.89
+    },
+    {
+     "word": "for",
+     "emails": 89,
+     "counts_for": 0.81
+    }
+   ],
+   "by meaning": {
+    "place": 2,
+    "id": 72,
+    "score": 0.7228,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 152,
+      "right": false,
+      "score": 0.7303,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 72,
+      "right": true,
+      "score": 0.7228,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 11,
+      "right": false,
+      "score": 0.7222,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 185,
+      "right": false,
+      "score": 0.7186,
+      "by_meaning": 4,
+      "by_word": 8
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": 0.7146,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 100,
+      "right": false,
+      "score": 0.7108,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 175,
+      "right": false,
+      "score": 0.709,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 8,
+      "right": true,
+      "score": 0.7069,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 148,
+      "right": false,
+      "score": 0.7041,
+      "by_meaning": 9,
+      "by_word": 1
+     },
+     {
+      "id": 135,
+      "right": false,
+      "score": 0.7027,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 83,
+    "id": 72,
+    "score": 0.5216,
+    "hit": false,
+    "found": 198,
+    "first": [
+     {
+      "id": 148,
+      "right": false,
+      "score": 2.4736,
+      "by_meaning": 9,
+      "by_word": 1
+     },
+     {
+      "id": 153,
+      "right": false,
+      "score": 2.392,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 82,
+      "right": false,
+      "score": 2.2906,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 92,
+      "right": false,
+      "score": 2.2512,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 81,
+      "right": false,
+      "score": 2.1186,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 42,
+      "right": false,
+      "score": 2.1175,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 116,
+      "right": false,
+      "score": 2.0956,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 185,
+      "right": false,
+      "score": 2.0279,
+      "by_meaning": 4,
+      "by_word": 8
+     },
+     {
+      "id": 40,
+      "right": false,
+      "score": 2.0197,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 151,
+      "right": false,
+      "score": 1.9025,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 5,
+    "id": 72,
+    "score": 0.0161,
+    "hit": false,
+    "found": 18,
+    "first": [
+     {
+      "id": 148,
+      "right": false,
+      "score": 0.0309,
+      "by_meaning": 9,
+      "by_word": 1
+     },
+     {
+      "id": 185,
+      "right": false,
+      "score": 0.0303,
+      "by_meaning": 4,
+      "by_word": 8
+     },
+     {
+      "id": 152,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 153,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 72,
+      "right": true,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 82,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 11,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 92,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 81,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 2,
+    "id": 8,
+    "score": -7.2402,
+    "hit": true,
+    "found": 18,
+    "first": [
+     {
+      "id": 135,
+      "right": false,
+      "score": -5.4625,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 8,
+      "right": true,
+      "score": -7.2402,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 40,
+      "right": false,
+      "score": -7.4797,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 58,
+      "right": false,
+      "score": -8.2828,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 72,
+      "right": true,
+      "score": -8.3921,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 175,
+      "right": false,
+      "score": -8.6004,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 116,
+      "right": false,
+      "score": -9.0707,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 152,
+      "right": false,
+      "score": -9.4406,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 42,
+      "right": false,
+      "score": -9.7071,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 148,
+      "right": false,
+      "score": -9.7192,
+      "by_meaning": 9,
+      "by_word": 1
+     }
+    ]
+   },
+   "both, ties to the older": 4
+  },
+  {
+   "id": 17,
+   "kind": "other words",
+   "search": "the shipment status hasn't changed in over a week",
+   "needs": "label created",
+   "right": 13,
+   "words": [
+    {
+     "word": "the",
+     "emails": 176,
+     "counts_for": 0.13
+    },
+    {
+     "word": "shipment",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "status",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "hasn",
+     "emails": 1,
+     "counts_for": 4.9
+    },
+    {
+     "word": "t",
+     "emails": 1,
+     "counts_for": 4.9
+    },
+    {
+     "word": "changed",
+     "emails": 10,
+     "counts_for": 2.95
+    },
+    {
+     "word": "in",
+     "emails": 102,
+     "counts_for": 0.67
+    },
+    {
+     "word": "over",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "a",
+     "emails": 124,
+     "counts_for": 0.48
+    },
+    {
+     "word": "week",
+     "emails": 33,
+     "counts_for": 1.79
+    }
+   ],
+   "by meaning": {
+    "place": 1,
+    "id": 37,
+    "score": 0.7563,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 37,
+      "right": true,
+      "score": 0.7563,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 44,
+      "right": false,
+      "score": 0.7513,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 154,
+      "right": false,
+      "score": 0.747,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 28,
+      "right": false,
+      "score": 0.7429,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 13,
+      "right": false,
+      "score": 0.7365,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 29,
+      "right": true,
+      "score": 0.7335,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 7,
+      "right": false,
+      "score": 0.7326,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 14,
+      "right": false,
+      "score": 0.7308,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 101,
+      "right": false,
+      "score": 0.7269,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 33,
+      "right": true,
+      "score": 0.7257,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 91,
+    "id": 173,
+    "score": 0.5475,
+    "hit": false,
+    "found": 199,
+    "first": [
+     {
+      "id": 1,
+      "right": false,
+      "score": 4.8777,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 137,
+      "right": false,
+      "score": 2.9152,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 51,
+      "right": false,
+      "score": 2.5837,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 185,
+      "right": false,
+      "score": 2.4023,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 42,
+      "right": false,
+      "score": 2.1939,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 148,
+      "right": false,
+      "score": 1.7333,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 73,
+      "right": false,
+      "score": 1.678,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 40,
+      "right": false,
+      "score": 1.6517,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 186,
+      "right": false,
+      "score": 1.6108,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 198,
+      "right": false,
+      "score": 1.5935,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 1,
+    "id": 37,
+    "score": 0.0164,
+    "hit": true,
+    "found": 20,
+    "first": [
+     {
+      "id": 37,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 1,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 137,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 44,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 154,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 51,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 185,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 28,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 42,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 13,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 33,
+    "score": 0.0473,
+    "hit": true,
+    "found": 20,
+    "first": [
+     {
+      "id": 33,
+      "right": true,
+      "score": 0.0473,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 37,
+      "right": true,
+      "score": -0.6674,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 7,
+      "right": false,
+      "score": -0.7306,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 14,
+      "right": false,
+      "score": -0.7613,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 29,
+      "right": true,
+      "score": -0.876,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 28,
+      "right": false,
+      "score": -0.9714,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 13,
+      "right": false,
+      "score": -4.2784,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 1,
+      "right": false,
+      "score": -4.7568,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 101,
+      "right": false,
+      "score": -5.4468,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 154,
+      "right": false,
+      "score": -6.0234,
+      "by_meaning": 3,
+      "by_word": null
+     }
+    ]
+   },
+   "both, ties to the older": 2
+  },
+  {
+   "id": 18,
+   "kind": "other words",
+   "search": "the person I gave it to owns the same thing",
+   "needs": "already have one",
+   "right": 7,
+   "words": [
+    {
+     "word": "the",
+     "emails": 176,
+     "counts_for": 0.13
+    },
+    {
+     "word": "person",
+     "emails": 7,
+     "counts_for": 3.29
+    },
+    {
+     "word": "i",
+     "emails": 193,
+     "counts_for": 0.04
+    },
+    {
+     "word": "gave",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "it",
+     "emails": 167,
+     "counts_for": 0.18
+    },
+    {
+     "word": "to",
+     "emails": 136,
+     "counts_for": 0.39
+    },
+    {
+     "word": "owns",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "same",
+     "emails": 20,
+     "counts_for": 2.28
+    },
+    {
+     "word": "thing",
+     "emails": 0,
+     "counts_for": 6.0
+    }
+   ],
+   "by meaning": {
+    "place": 1,
+    "id": 148,
+    "score": 0.6887,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 148,
+      "right": true,
+      "score": 0.6887,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 40,
+      "right": true,
+      "score": 0.6839,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 152,
+      "right": true,
+      "score": 0.6723,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.6645,
+      "by_meaning": 4,
+      "by_word": 5
+     },
+     {
+      "id": 198,
+      "right": true,
+      "score": 0.6629,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 11,
+      "right": false,
+      "score": 0.6599,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.6548,
+      "by_meaning": 7,
+      "by_word": 6
+     },
+     {
+      "id": 42,
+      "right": false,
+      "score": 0.6523,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 88,
+      "right": false,
+      "score": 0.6476,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 17,
+      "right": false,
+      "score": 0.6472,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 114,
+    "id": 198,
+    "score": 0.3691,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 167,
+      "right": false,
+      "score": 2.0693,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 91,
+      "right": false,
+      "score": 2.0589,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 138,
+      "right": false,
+      "score": 2.0567,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 66,
+      "right": false,
+      "score": 2.0459,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 1.9517,
+      "by_meaning": 4,
+      "by_word": 5
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 1.9488,
+      "by_meaning": 7,
+      "by_word": 6
+     },
+     {
+      "id": 133,
+      "right": false,
+      "score": 1.8679,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 7,
+      "right": false,
+      "score": 1.5251,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 113,
+      "right": false,
+      "score": 1.5012,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 55,
+      "right": false,
+      "score": 1.4276,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 4,
+    "id": 148,
+    "score": 0.0164,
+    "hit": false,
+    "found": 18,
+    "first": [
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.031,
+      "by_meaning": 4,
+      "by_word": 5
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0301,
+      "by_meaning": 7,
+      "by_word": 6
+     },
+     {
+      "id": 167,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 148,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 91,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 40,
+      "right": true,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 152,
+      "right": true,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 138,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 66,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 198,
+      "right": true,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 2,
+    "id": 40,
+    "score": -6.4998,
+    "hit": true,
+    "found": 18,
+    "first": [
+     {
+      "id": 55,
+      "right": false,
+      "score": -6.0403,
+      "by_meaning": null,
+      "by_word": 10
+     },
+     {
+      "id": 40,
+      "right": true,
+      "score": -6.4998,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 167,
+      "right": false,
+      "score": -6.8913,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": -7.0012,
+      "by_meaning": 4,
+      "by_word": 5
+     },
+     {
+      "id": 133,
+      "right": false,
+      "score": -7.0552,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": -7.3165,
+      "by_meaning": 7,
+      "by_word": 6
+     },
+     {
+      "id": 91,
+      "right": false,
+      "score": -7.5117,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 198,
+      "right": true,
+      "score": -7.9076,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 138,
+      "right": false,
+      "score": -8.2423,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 148,
+      "right": true,
+      "score": -8.7426,
+      "by_meaning": 1,
+      "by_word": null
+     }
+    ]
+   },
+   "both, ties to the older": 3
+  },
+  {
+   "id": 19,
+   "kind": "other words",
+   "search": "I accidentally purchased the same item two times",
+   "needs": "twice by mistake",
+   "right": 7,
+   "words": [
+    {
+     "word": "i",
+     "emails": 193,
+     "counts_for": 0.04
+    },
+    {
+     "word": "accidentally",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "purchased",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "the",
+     "emails": 176,
+     "counts_for": 0.13
+    },
+    {
+     "word": "same",
+     "emails": 20,
+     "counts_for": 2.28
+    },
+    {
+     "word": "item",
+     "emails": 10,
+     "counts_for": 2.95
+    },
+    {
+     "word": "two",
+     "emails": 18,
+     "counts_for": 2.39
+    },
+    {
+     "word": "times",
+     "emails": 0,
+     "counts_for": 6.0
+    }
+   ],
+   "by meaning": {
+    "place": 1,
+    "id": 58,
+    "score": 0.7549,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 58,
+      "right": true,
+      "score": 0.7549,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 8,
+      "right": false,
+      "score": 0.7454,
+      "by_meaning": 2,
+      "by_word": 6
+     },
+     {
+      "id": 20,
+      "right": true,
+      "score": 0.7425,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 175,
+      "right": true,
+      "score": 0.7403,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 72,
+      "right": false,
+      "score": 0.7337,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 126,
+      "right": true,
+      "score": 0.7328,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 18,
+      "right": true,
+      "score": 0.729,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 140,
+      "right": false,
+      "score": 0.7221,
+      "by_meaning": 8,
+      "by_word": 1
+     },
+     {
+      "id": 148,
+      "right": false,
+      "score": 0.7191,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 31,
+      "right": true,
+      "score": 0.7136,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 57,
+    "id": 126,
+    "score": 0.1285,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 140,
+      "right": false,
+      "score": 2.8716,
+      "by_meaning": 8,
+      "by_word": 1
+     },
+     {
+      "id": 124,
+      "right": false,
+      "score": 2.714,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 64,
+      "right": false,
+      "score": 2.4783,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 197,
+      "right": false,
+      "score": 2.427,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 102,
+      "right": false,
+      "score": 2.3901,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 8,
+      "right": false,
+      "score": 2.2033,
+      "by_meaning": 2,
+      "by_word": 6
+     },
+     {
+      "id": 161,
+      "right": false,
+      "score": 2.0601,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 76,
+      "right": false,
+      "score": 1.5241,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 87,
+      "right": false,
+      "score": 1.5142,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 61,
+      "right": false,
+      "score": 1.3356,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 3,
+    "id": 58,
+    "score": 0.0164,
+    "hit": true,
+    "found": 18,
+    "first": [
+     {
+      "id": 8,
+      "right": false,
+      "score": 0.0313,
+      "by_meaning": 2,
+      "by_word": 6
+     },
+     {
+      "id": 140,
+      "right": false,
+      "score": 0.0311,
+      "by_meaning": 8,
+      "by_word": 1
+     },
+     {
+      "id": 58,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 124,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 64,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 20,
+      "right": true,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 197,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 175,
+      "right": true,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 102,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 72,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 31,
+    "score": 1.7183,
+    "hit": true,
+    "found": 18,
+    "first": [
+     {
+      "id": 31,
+      "right": true,
+      "score": 1.7183,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 126,
+      "right": true,
+      "score": 1.6172,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 20,
+      "right": true,
+      "score": 1.5106,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 58,
+      "right": true,
+      "score": 1.3654,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 18,
+      "right": true,
+      "score": 1.3215,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 175,
+      "right": true,
+      "score": 1.135,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 8,
+      "right": false,
+      "score": -2.3032,
+      "by_meaning": 2,
+      "by_word": 6
+     },
+     {
+      "id": 197,
+      "right": false,
+      "score": -2.6794,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 140,
+      "right": false,
+      "score": -2.7663,
+      "by_meaning": 8,
+      "by_word": 1
+     },
+     {
+      "id": 72,
+      "right": false,
+      "score": -4.6445,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, ties to the older": 3
+  },
+  {
+   "id": 20,
+   "kind": "other words",
+   "search": "it turned out too tiny for what I needed",
+   "needs": "smaller than I expected",
+   "right": 8,
+   "words": [
+    {
+     "word": "it",
+     "emails": 167,
+     "counts_for": 0.18
+    },
+    {
+     "word": "turned",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "out",
+     "emails": 13,
+     "counts_for": 2.7
+    },
+    {
+     "word": "too",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "tiny",
+     "emails": 0,
+     "counts_for": 6.0
+    },
+    {
+     "word": "for",
+     "emails": 89,
+     "counts_for": 0.81
+    },
+    {
+     "word": "what",
+     "emails": 29,
+     "counts_for": 1.92
+    },
+    {
+     "word": "i",
+     "emails": 193,
+     "counts_for": 0.04
+    },
+    {
+     "word": "needed",
+     "emails": 0,
+     "counts_for": 6.0
+    }
+   ],
+   "by meaning": {
+    "place": 1,
+    "id": 17,
+    "score": 0.6704,
+    "hit": true,
+    "found": 200,
+    "first": [
+     {
+      "id": 17,
+      "right": true,
+      "score": 0.6704,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 143,
+      "right": true,
+      "score": 0.6563,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 172,
+      "right": true,
+      "score": 0.6534,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 88,
+      "right": true,
+      "score": 0.6338,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 81,
+      "right": true,
+      "score": 0.6293,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 199,
+      "right": false,
+      "score": 0.6285,
+      "by_meaning": 6,
+      "by_word": null
+     },
+     {
+      "id": 42,
+      "right": true,
+      "score": 0.6243,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 151,
+      "right": false,
+      "score": 0.6242,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 83,
+      "right": false,
+      "score": 0.6235,
+      "by_meaning": 9,
+      "by_word": null
+     },
+     {
+      "id": 117,
+      "right": false,
+      "score": 0.6225,
+      "by_meaning": 10,
+      "by_word": null
+     }
+    ]
+   },
+   "by word": {
+    "place": 12,
+    "id": 81,
+    "score": 1.376,
+    "hit": false,
+    "found": 200,
+    "first": [
+     {
+      "id": 130,
+      "right": false,
+      "score": 1.9213,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 1.87,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 1.8679,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 133,
+      "right": false,
+      "score": 1.651,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 182,
+      "right": false,
+      "score": 1.5011,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 61,
+      "right": false,
+      "score": 1.4942,
+      "by_meaning": null,
+      "by_word": 6
+     },
+     {
+      "id": 52,
+      "right": false,
+      "score": 1.4369,
+      "by_meaning": null,
+      "by_word": 7
+     },
+     {
+      "id": 5,
+      "right": false,
+      "score": 1.4225,
+      "by_meaning": null,
+      "by_word": 8
+     },
+     {
+      "id": 139,
+      "right": false,
+      "score": 1.3863,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 80,
+      "right": false,
+      "score": 1.3846,
+      "by_meaning": null,
+      "by_word": 10
+     }
+    ]
+   },
+   "both": {
+    "place": 2,
+    "id": 17,
+    "score": 0.0164,
+    "hit": true,
+    "found": 20,
+    "first": [
+     {
+      "id": 130,
+      "right": false,
+      "score": 0.0164,
+      "by_meaning": null,
+      "by_word": 1
+     },
+     {
+      "id": 17,
+      "right": true,
+      "score": 0.0164,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 143,
+      "right": true,
+      "score": 0.0161,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 60,
+      "right": false,
+      "score": 0.0161,
+      "by_meaning": null,
+      "by_word": 2
+     },
+     {
+      "id": 172,
+      "right": true,
+      "score": 0.0159,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 136,
+      "right": false,
+      "score": 0.0159,
+      "by_meaning": null,
+      "by_word": 3
+     },
+     {
+      "id": 133,
+      "right": false,
+      "score": 0.0156,
+      "by_meaning": null,
+      "by_word": 4
+     },
+     {
+      "id": 88,
+      "right": true,
+      "score": 0.0156,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 182,
+      "right": false,
+      "score": 0.0154,
+      "by_meaning": null,
+      "by_word": 5
+     },
+     {
+      "id": 81,
+      "right": true,
+      "score": 0.0154,
+      "by_meaning": 5,
+      "by_word": null
+     }
+    ]
+   },
+   "both, reranked": {
+    "place": 1,
+    "id": 17,
+    "score": -1.6348,
+    "hit": true,
+    "found": 20,
+    "first": [
+     {
+      "id": 17,
+      "right": true,
+      "score": -1.6348,
+      "by_meaning": 1,
+      "by_word": null
+     },
+     {
+      "id": 143,
+      "right": true,
+      "score": -2.0253,
+      "by_meaning": 2,
+      "by_word": null
+     },
+     {
+      "id": 42,
+      "right": true,
+      "score": -2.6733,
+      "by_meaning": 7,
+      "by_word": null
+     },
+     {
+      "id": 81,
+      "right": true,
+      "score": -3.052,
+      "by_meaning": 5,
+      "by_word": null
+     },
+     {
+      "id": 172,
+      "right": true,
+      "score": -3.0529,
+      "by_meaning": 3,
+      "by_word": null
+     },
+     {
+      "id": 88,
+      "right": true,
+      "score": -4.6927,
+      "by_meaning": 4,
+      "by_word": null
+     },
+     {
+      "id": 139,
+      "right": false,
+      "score": -5.3856,
+      "by_meaning": null,
+      "by_word": 9
+     },
+     {
+      "id": 151,
+      "right": false,
+      "score": -5.4208,
+      "by_meaning": 8,
+      "by_word": null
+     },
+     {
+      "id": 117,
+      "right": false,
+      "score": -6.3818,
+      "by_meaning": 10,
+      "by_word": null
+     },
+     {
+      "id": 61,
+      "right": false,
+      "score": -6.8474,
+      "by_meaning": null,
+      "by_word": 6
+     }
+    ]
+   },
+   "both, ties to the older": 1
+  }
+ ]
+}

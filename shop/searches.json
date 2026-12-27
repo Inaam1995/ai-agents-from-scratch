@@ -1,0 +1,22 @@
+[
+  {"id": 1, "kind": "number", "search": "order #1042", "needs": "#1042"},
+  {"id": 2, "kind": "number", "search": "order #1254", "needs": "#1254"},
+  {"id": 3, "kind": "number", "search": "order #1421", "needs": "#1421"},
+  {"id": 4, "kind": "number", "search": "order #1577", "needs": "#1577"},
+  {"id": 5, "kind": "number", "search": "order #1789", "needs": "#1789"},
+  {"id": 6, "kind": "number", "search": "order #2016", "needs": "#2016"},
+  {"id": 7, "kind": "number", "search": "order #2217", "needs": "#2217"},
+  {"id": 8, "kind": "number", "search": "order #2414", "needs": "#2414"},
+  {"id": 9, "kind": "number", "search": "order #2656", "needs": "#2656"},
+  {"id": 10, "kind": "number", "search": "order #2857", "needs": "#2857"},
+  {"id": 11, "kind": "other words", "search": "returned it weeks ago and still no money", "needs": "have not seen the refund"},
+  {"id": 12, "kind": "other words", "search": "looks a different shade from the picture online", "needs": "does not match the photo"},
+  {"id": 13, "kind": "other words", "search": "it was snapped in half when I unpacked it", "needs": "in two pieces"},
+  {"id": 14, "kind": "other words", "search": "I made a typo in my zip code", "needs": "wrong postcode"},
+  {"id": 15, "kind": "other words", "search": "can it come packaged as a present with a card", "needs": "gift wrap"},
+  {"id": 16, "kind": "other words", "search": "I got a duplicate that I never paid for", "needs": "You sent two of the"},
+  {"id": 17, "kind": "other words", "search": "the shipment status hasn't changed in over a week", "needs": "label created"},
+  {"id": 18, "kind": "other words", "search": "the person I gave it to owns the same thing", "needs": "already have one"},
+  {"id": 19, "kind": "other words", "search": "I accidentally purchased the same item two times", "needs": "twice by mistake"},
+  {"id": 20, "kind": "other words", "search": "it turned out too tiny for what I needed", "needs": "smaller than I expected"}
+]

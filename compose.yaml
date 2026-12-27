@@ -14,10 +14,14 @@ services:
       CLAUDE_CODE_OAUTH_TOKEN: ${CLAUDE_CODE_OAUTH_TOKEN:-}
       LOCAL_MODEL_URL: http://local-model:8080
       EMBEDDER_URL: http://embedder:8080
+      RERANKER_URL: http://reranker:8080
+      CHAT_MODEL_URL: http://chat-model:8080
       PRACTICE_SITE_URL: http://practice-site:8000 # for the web examples that need no browser
     depends_on:
       local-model: {condition: service_healthy}
       embedder: {condition: service_healthy}
+      reranker: {condition: service_healthy, required: false} # only with --profile reranker
+      chat-model: {condition: service_healthy, required: false} # only with --profile chat
       practice-site: {condition: service_healthy}
     cpus: 2
     mem_limit: 2g
@@ -50,6 +54,44 @@ services:
       - models:/root/.cache/huggingface
     cpus: 2
     mem_limit: 512m
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8080/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+
+  # A reranking model, for the episode that searches in two stages: it reads a search and a text
+  # together and says how well the text answers. bge-reranker-v2-m3 (Apache-2.0), about 438 MB, is
+  # large, so it has a profile of its own and starts only when a command asks for it:
+  #   docker compose --profile reranker run --rm examples python R5-hybrid-search/search.py
+  reranker:
+    profiles: [reranker]
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:fd349ea1bebb5b2eb1e31987260d955261d6c9f2d72bf7768d7922e76f0dcb1a
+    command: -hf gpustack/bge-reranker-v2-m3-GGUF:Q4_K_M --reranking --host 0.0.0.0 --port 8080 --threads 4
+    volumes:
+      - models:/root/.cache/huggingface
+    cpus: 4
+    mem_limit: 1g
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8080/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+
+  # A larger open model that can hold a conversation: it writes the answers that episode 13
+  # measures. Qwen3-4B-Instruct-2507 (Apache-2.0) is a download of 2.5 GB and needs about 4 GB of
+  # memory, so it has a profile of its own too:
+  #   docker compose --profile chat run --rm examples python R8-measuring-rag/measure.py
+  # --parallel 1 gives the whole window of 8,192 tokens to one conversation at a time. Docker
+  # refuses more CPUs than the computer has, so with fewer than 6, lower --threads and cpus.
+  chat-model:
+    profiles: [chat]
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:fd349ea1bebb5b2eb1e31987260d955261d6c9f2d72bf7768d7922e76f0dcb1a
+    command: -hf unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M --host 0.0.0.0 --port 8080 --threads 6 --ctx-size 8192 --parallel 1 --cache-ram 0
+    volumes:
+      - models:/root/.cache/huggingface
+    cpus: 6
+    mem_limit: 6g
     healthcheck:
       test: ["CMD", "curl", "-fs", "http://localhost:8080/health"]
       interval: 5s

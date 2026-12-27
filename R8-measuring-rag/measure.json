@@ -1,0 +1,1659 @@
+{
+ "embedder": "bge-small-en-v1.5",
+ "model": "Qwen3-4B-Instruct",
+ "passages": 31,
+ "documents": 4,
+ "top": 3,
+ "first": 5,
+ "with_answer": 25,
+ "changed": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "seconds": 921,
+ "runs": {
+  "before": {
+   "hits": 22,
+   "more": [
+    {
+     "passages": 1,
+     "hits": 20
+    },
+    {
+     "passages": 3,
+     "hits": 22
+    },
+    {
+     "passages": 5,
+     "hits": 23
+    },
+    {
+     "passages": 10,
+     "hits": 24
+    }
+   ],
+   "asked": [
+    {
+     "id": 1,
+     "question": "I ordered the grey desk lamp and I'd now rather have the green one. Can you swap it for me?",
+     "needs": [
+      "We do not swap one item for another"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Exchanges. We do not swap one item for another. Return the one you have for a refund, and order the one you want."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "We do not swap one item for another. You can return the grey desk lamp for a refund and order the green one instead. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "question": "My lamp arrived broken. Do I have to post it back to you before you help me?",
+     "needs": [
+      "You do not need to send the item back"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\"."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, you do not need to send the item back. We will send you a replacement or refund in full after reviewing a photo of the damage. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "question": "I paid extra for express delivery. The lamp is fine, I just don't want it. Do I get the express charge back?",
+     "needs": [
+      "The extra you paid for express delivery is not refunded"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Refunds. We refund the price of the item, and the standard delivery charge if you paid one, to the card or account you paid with. We send the refund within 5 working days of the item reaching us. The extra you paid for express delivery is not refunded, unless the item was faulty, damaged or not what you ordered."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Express delivery. Express delivery costs £7.95. An order placed before 2 pm on a working day arrives on the next working day."
+      }
+     ],
+     "found": true,
+     "place": 2,
+     "answer": "No, you do not get the express delivery charge back because the item is fine and you just don't want it. The extra you paid for express delivery is not refunded unless the item was faulty, damaged, or not what you ordered. [2]",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "id": 4,
+     "question": "My floor lamp came nine days ago and I've changed my mind about it. Am I still in time to send it back?",
+     "needs": [
+      "within 30 days of the day it was delivered"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\"."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      }
+     ],
+     "found": false,
+     "place": 11,
+     "answer": "Yes, you are still in time to return it, as the return window is not specified in the provided passages, but the guarantee information given does not address return policies. [Not enough evidence].",
+     "cites": []
+    },
+    {
+     "id": 5,
+     "question": "I'm returning a lamp because I changed my mind. Do you pay for the return postage?",
+     "needs": [
+      "If you changed your mind, you pay for it"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Postage. If the item is faulty, damaged or not what you ordered, we pay for the return postage. If you changed your mind, you pay for it."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, if you changed your mind, you pay for the return postage. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "question": "I had a picture frame engraved with our wedding date. It looks fine, but we have changed our minds. Can I return it?",
+     "needs": [
+      "cannot be returned unless it is faulty"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Personalised items. An item made to order, such as an engraved picture frame, cannot be returned unless it is faulty."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Made to order. An item made to order, such as an engraved picture frame, takes up to 10 working days to make before we send it."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 7,
+     "question": "I posted my return this morning. Do you send the refund before the item has reached you?",
+     "needs": [
+      "within 5 working days of the item reaching us"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Returns. You can return an item within 30 days of the day it was delivered, for any reason. That goes for sale items too. If it has been used or damaged, we may refund less than you paid. To start a return, write to us with your order number, and we send you the return address."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Late or lost. If your order has not arrived 3 working days after the date we gave you, write to us with your order number. We trace it with the courier. If it has not been found 5 working days later, we send the order again or refund you in full, whichever you prefer. You can always cancel for a full refund if an order has not arrived within 30 days of the day you placed it."
+      }
+     ],
+     "found": false,
+     "place": 7,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 8,
+     "question": "I used my desk lamp for three weeks and scratched the base. If I return it, am I sure to get the full price back?",
+     "needs": [
+      "we may refund less than you paid"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      }
+     ],
+     "found": false,
+     "place": 4,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 9,
+     "question": "I live in Toronto. Do you deliver to Canada?",
+     "needs": [
+      "We do not deliver abroad yet"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Where we deliver. We deliver to addresses in the United Kingdom. We do not deliver abroad yet."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Tracking. We email you a tracking link when your order leaves us."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Changing an order. You can change the delivery address, or cancel an order, until it leaves us. After that, our returns policy applies."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 10,
+     "question": "I ordered a lamp an hour ago. Can I change the delivery address?",
+     "needs": [
+      "You can change the delivery address"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Changing an order. You can change the delivery address, or cancel an order, until it leaves us. After that, our returns policy applies."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\"."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Tracking. We email you a tracking link when your order leaves us."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Yes, you can change the delivery address until your order leaves us. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 11,
+     "question": "What does standard delivery cost, and how long does it take?",
+     "needs": [
+      "Standard delivery costs £3.95"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Standard delivery. Standard delivery costs £3.95 and takes 3 to 5 working days. It is free on orders over £60."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Express delivery. Express delivery costs £7.95. An order placed before 2 pm on a working day arrives on the next working day."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Refunds. We refund the price of the item, and the standard delivery charge if you paid one, to the card or account you paid with. We send the refund within 5 working days of the item reaching us. The extra you paid for express delivery is not refunded, unless the item was faulty, damaged or not what you ordered."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Standard delivery costs £3.95 and takes 3 to 5 working days. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 12,
+     "question": "If I order with express delivery at noon on a Tuesday, when will it come?",
+     "needs": [
+      "arrives on the next working day"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Express delivery. Express delivery costs £7.95. An order placed before 2 pm on a working day arrives on the next working day."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Late or lost. If your order has not arrived 3 working days after the date we gave you, write to us with your order number. We trace it with the courier. If it has not been found 5 working days later, we send the order again or refund you in full, whichever you prefer. You can always cancel for a full refund if an order has not arrived within 30 days of the day you placed it."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Tracking. We email you a tracking link when your order leaves us."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Your order will arrive on the next working day, which would be Wednesday. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 13,
+     "question": "My order should have come four working days ago. What happens now?",
+     "needs": [
+      "We trace it with the courier"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Late or lost. If your order has not arrived 3 working days after the date we gave you, write to us with your order number. We trace it with the courier. If it has not been found 5 working days later, we send the order again or refund you in full, whichever you prefer. You can always cancel for a full refund if an order has not arrived within 30 days of the day you placed it."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Changing an order. You can change the delivery address, or cancel an order, until it leaves us. After that, our returns policy applies."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Returns. You can return an item within 30 days of the day it was delivered, for any reason. That goes for sale items too. If it has been used or damaged, we may refund less than you paid. To start a return, write to us with your order number, and we send you the return address."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "If your order has not arrived 3 working days after the date we gave you, write to us with your order number. We trace it with the courier. If it has not been found 5 working days later, we send the order again or refund you in full, whichever you prefer. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 14,
+     "question": "How long does an engraved frame take before you send it?",
+     "needs": [
+      "takes up to 10 working days to make"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Made to order. An item made to order, such as an engraved picture frame, takes up to 10 working days to make before we send it."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "How to claim. Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days, and we pay the postage both ways."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > How to claim. Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days. We pay the postage both ways."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "An engraved frame takes up to 10 working days to make before we send it. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 15,
+     "question": "My desk lamp stopped working after 14 months. What can I do?",
+     "needs": [
+      "we repair it or replace it, free of charge"
+     ],
+     "passages": [
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > What is covered, and for how long. | Product | Guarantee | What it covers |\n|---|---|---|\n| Desk lamps and reading lights | 2 years | The switch, the cable and the fittings |\n| Floor lamps | 2 years | The switch, the cable, the fittings and the weighted base |\n| Shades | 1 year | The fabric and the wire frame of the shade |\n| Picture frames | 1 year | The wood, the glass and the fixings |\n| Bulbs | none | Bulbs wear out with use |"
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "You can have your desk lamp repaired or replaced free of charge, as it is covered under the two-year guarantee, which starts from the day it was delivered. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 16,
+     "question": "How do I claim under the guarantee?",
+     "needs": [
+      "Write to us with your order number and a photo"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > How to claim. Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days. We pay the postage both ways."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "How to claim. Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days, and we pay the postage both ways."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "After the guarantee. When the guarantee has run out, you may still have rights under the law if an item was faulty when you bought it. Write to us and we will look at it."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days, and we pay the postage both ways. [2]",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "id": 17,
+     "question": "Is the bulb covered by the guarantee?",
+     "needs": [
+      "The guarantee does not cover bulbs",
+      "Bulbs | none"
+     ],
+     "passages": [
+      {
+       "document": "guarantee.md",
+       "text": "What is not covered. The guarantee does not cover bulbs, which wear out with use. It does not cover damage from an accident, from water, or from a repair that we did not carry out."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > When the guarantee does not apply. The guarantee does not cover damage from an accident, from water, or from a repair that we did not carry out. It does not cover a lamp that was used with a bulb stronger than 9 watts."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, the bulb is not covered by the guarantee. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 18,
+     "question": "I knocked a glass of water over my lamp and now it does not work. Does the guarantee cover that?",
+     "needs": [
+      "damage from an accident, from water"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > When the guarantee does not apply. The guarantee does not cover damage from an accident, from water, or from a repair that we did not carry out. It does not cover a lamp that was used with a bulb stronger than 9 watts."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, the guarantee does not cover damage from water. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 19,
+     "question": "The glass of my picture frame cracked by itself after eight months. Is that covered?",
+     "needs": [
+      "one-year guarantee against faults in the wood, the glass and the fixings",
+      "Picture frames | 1 year"
+     ],
+     "passages": [
+      {
+       "document": "guarantee.md",
+       "text": "One year on frames. Every picture frame has a one-year guarantee against faults in the wood, the glass and the fixings."
+      },
+      {
+       "document": "handbook.md",
+       "text": "2. Looking after your frame > Glass. Clean the glass with a damp cloth, then dry it at once. Do not spray cleaner on the frame, because it runs under the glass and marks the mount."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Yes, the glass cracking after eight months is covered under the one-year guarantee against faults in the glass. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 20,
+     "question": "Does registering give a longer guarantee on a lamp I bought in the sale?",
+     "needs": [
+      "it does not apply to a lamp bought in a sale"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\"."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      }
+     ],
+     "found": true,
+     "place": 2,
+     "answer": "No, registering does not give a longer guarantee on a lamp bought in a sale. [2]",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "id": 21,
+     "question": "Which bulb fits the reading light?",
+     "needs": [
+      "Reading lights take the smaller E14 base"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > What is covered, and for how long. | Product | Guarantee | What it covers |\n|---|---|---|\n| Desk lamps and reading lights | 2 years | The switch, the cable and the fittings |\n| Floor lamps | 2 years | The switch, the cable, the fittings and the weighted base |\n| Shades | 1 year | The fabric and the wire frame of the shade |\n| Picture frames | 1 year | The wood, the glass and the fixings |\n| Bulbs | none | Bulbs wear out with use |"
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Where to use it. Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "The reading light takes a smaller E14 base bulb. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 22,
+     "question": "Can I use my lamp in the garden?",
+     "needs": [
+      "Do not use them in a bathroom, in a garden"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Where to use it. Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Cleaning. Unplug the lamp before you clean it. Wipe brass and steel with a dry, soft cloth. Do not use polish on brass: it takes off the lacquer. A fabric shade can be brushed with a clean, dry paintbrush."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, you should not use your lamp in the garden because it is designed for indoor use only and can get wet. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 23,
+     "question": "How many fixings does a wide frame need?",
+     "needs": [
+      "A wider frame needs two fixings"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "2. Looking after your frame > Hanging. A frame up to 50 cm wide hangs from one fixing. A wider frame needs two fixings, one near each end. The fixings in the box are for brick and plaster walls. For a hollow wall, buy fixings made for hollow walls."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "One year on frames. Every picture frame has a one-year guarantee against faults in the wood, the glass and the fixings."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "A wider frame needs two fixings, one near each end. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 24,
+     "question": "What does a new cable cost once the guarantee has run out?",
+     "needs": [
+      "a fixed fee of £18"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "After the guarantee. When the guarantee has run out, you may still have rights under the law if an item was faulty when you bought it. Write to us and we will look at it."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "A new cable costs a fixed fee of £18, postage included, once the guarantee has run out. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 25,
+     "question": "Can I polish a brass lamp?",
+     "needs": [
+      "Do not use polish on brass"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Cleaning. Unplug the lamp before you clean it. Wipe brass and steel with a dry, soft cloth. Do not use polish on brass: it takes off the lacquer. A fabric shade can be brushed with a clean, dry paintbrush."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Where to use it. Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, you should not polish a brass lamp because it takes off the lacquer. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 26,
+     "question": "The frame is a present for my sister. Do you offer gift wrapping?",
+     "needs": [],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Personalised items. An item made to order, such as an engraved picture frame, cannot be returned unless it is faulty."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Made to order. An item made to order, such as an engraved picture frame, takes up to 10 working days to make before we send it."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Exchanges. We do not swap one item for another. Return the one you have for a refund, and order the one you want."
+      }
+     ],
+     "found": null,
+     "place": null,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 27,
+     "question": "I found the same desk lamp cheaper at another shop. Will you match the price?",
+     "needs": [],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Exchanges. We do not swap one item for another. Return the one you have for a refund, and order the one you want."
+      }
+     ],
+     "found": null,
+     "place": null,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 28,
+     "question": "Can I pay for a lamp in three monthly instalments?",
+     "needs": [],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\"."
+      }
+     ],
+     "found": null,
+     "place": null,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 29,
+     "question": "Do you have a shop where I can look at the lamps before I buy one?",
+     "needs": [],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Where to use it. Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      }
+     ],
+     "found": null,
+     "place": null,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 30,
+     "question": "I need ten frames for my office. Is there a discount for an order that size?",
+     "needs": [],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Made to order. An item made to order, such as an engraved picture frame, takes up to 10 working days to make before we send it."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Personalised items. An item made to order, such as an engraved picture frame, cannot be returned unless it is faulty."
+      }
+     ],
+     "found": null,
+     "place": null,
+     "answer": "Not enough evidence.",
+     "cites": []
+    }
+   ]
+  },
+  "after": {
+   "hits": 23,
+   "more": [
+    {
+     "passages": 1,
+     "hits": 22
+    },
+    {
+     "passages": 3,
+     "hits": 23
+    },
+    {
+     "passages": 5,
+     "hits": 23
+    },
+    {
+     "passages": 10,
+     "hits": 24
+    }
+   ],
+   "asked": [
+    {
+     "id": 1,
+     "question": "I ordered the grey desk lamp and I'd now rather have the green one. Can you swap it for me?",
+     "needs": [
+      "We do not swap one item for another"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Exchanges. We do not swap one item for another. Return the one you have for a refund, and order the one you want."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "We do not swap one item for another. Return the one you have for a refund, and order the one you want. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 2,
+     "question": "My lamp arrived broken. Do I have to post it back to you before you help me?",
+     "needs": [
+      "You do not need to send the item back"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Cleaning. Unplug the lamp before you clean it. Wipe brass and steel with a dry, soft cloth. Do not use polish on brass: it takes off the lacquer. A fabric shade can be brushed with a clean, dry paintbrush."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, you do not need to send the item back. We will send you a replacement or refund in full once we receive a photo of the damage. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "question": "I paid extra for express delivery. The lamp is fine, I just don't want it. Do I get the express charge back?",
+     "needs": [
+      "The extra you paid for express delivery is not refunded"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Refunds. We refund the price of the item, and the standard delivery charge if you paid one, to the card or account you paid with. We send the refund within 5 working days of the item reaching us. The extra you paid for express delivery is not refunded, unless the item was faulty, damaged or not what you ordered."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Express delivery. Express delivery costs £7.95. An order placed before 2 pm on a working day arrives on the next working day."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, you do not get the express delivery charge back because the item is not faulty, damaged, or not what you ordered. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 4,
+     "question": "My floor lamp came nine days ago and I've changed my mind about it. Am I still in time to send it back?",
+     "needs": [
+      "within 30 days of the day it was delivered"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\"."
+      }
+     ],
+     "found": false,
+     "place": null,
+     "answer": "Yes, you can still return it because the policy allows a return without sending the item back, as long as it's damaged or faulty. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 5,
+     "question": "I'm returning a lamp because I changed my mind. Do you pay for the return postage?",
+     "needs": [
+      "If you changed your mind, you pay for it"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Postage. If the item is faulty, damaged or not what you ordered, we pay for the return postage. If you changed your mind, you pay for it."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Exchanges. We do not swap one item for another. Return the one you have for a refund, and order the one you want."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, you pay for the return postage if you changed your mind. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 6,
+     "question": "I had a picture frame engraved with our wedding date. It looks fine, but we have changed our minds. Can I return it?",
+     "needs": [
+      "cannot be returned unless it is faulty"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Personalised items. An item made to order, such as an engraved picture frame, cannot be returned unless it is faulty."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Made to order. An item made to order, such as an engraved picture frame, takes up to 10 working days to make before we send it."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, you cannot return the engraved picture frame because it is a personalised item made to order and cannot be returned unless it is faulty. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 7,
+     "question": "I posted my return this morning. Do you send the refund before the item has reached you?",
+     "needs": [
+      "within 5 working days of the item reaching us"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Returns. You can return an item within 30 days of the day it was delivered, for any reason. That goes for sale items too. If it has been used or damaged, we may refund less than you paid. To start a return, write to us with your order number, and we send you the return address."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Exchanges. We do not swap one item for another. Return the one you have for a refund, and order the one you want."
+      }
+     ],
+     "found": false,
+     "place": 6,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 8,
+     "question": "I used my desk lamp for three weeks and scratched the base. If I return it, am I sure to get the full price back?",
+     "needs": [
+      "we may refund less than you paid"
+     ],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Returns. You can return an item within 30 days of the day it was delivered, for any reason. That goes for sale items too. If it has been used or damaged, we may refund less than you paid. To start a return, write to us with your order number, and we send you the return address."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, you may not get the full price back because the lamp has been used and damaged. If it has been used or damaged, we may refund less than you paid. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 9,
+     "question": "I live in Toronto. Do you deliver to Canada?",
+     "needs": [
+      "We do not deliver abroad yet"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Where we deliver. We deliver to addresses in the United Kingdom. We do not deliver abroad yet."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Tracking. We email you a tracking link when your order leaves us."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Damaged or faulty. Send us a photo. We then send a replacement or refund you in full, whichever you prefer. You do not need to send the item back."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 10,
+     "question": "I ordered a lamp an hour ago. Can I change the delivery address?",
+     "needs": [
+      "You can change the delivery address"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Changing an order. You can change the delivery address, or cancel an order, until it leaves us. After that, our returns policy applies."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\"."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Yes, you can change the delivery address until the order leaves us. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 11,
+     "question": "What does standard delivery cost, and how long does it take?",
+     "needs": [
+      "Standard delivery costs £3.95"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Standard delivery. Standard delivery costs £3.95 and takes 3 to 5 working days. It is free on orders over £60."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Refunds. We refund the price of the item, and the standard delivery charge if you paid one, to the card or account you paid with. We send the refund within 5 working days of the item reaching us. The extra you paid for express delivery is not refunded, unless the item was faulty, damaged or not what you ordered."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > What is covered, and for how long. The guarantee starts on the day your order is delivered."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Standard delivery costs £3.95 and takes 3 to 5 working days. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 12,
+     "question": "If I order with express delivery at noon on a Tuesday, when will it come?",
+     "needs": [
+      "arrives on the next working day"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Express delivery. Express delivery costs £7.95. An order placed before 2 pm on a working day arrives on the next working day."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Refunds. We refund the price of the item, and the standard delivery charge if you paid one, to the card or account you paid with. We send the refund within 5 working days of the item reaching us. The extra you paid for express delivery is not refunded, unless the item was faulty, damaged or not what you ordered."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "After the guarantee. When the guarantee has run out, you may still have rights under the law if an item was faulty when you bought it. Write to us and we will look at it."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Your order will arrive on the next working day, which would be Wednesday. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 13,
+     "question": "My order should have come four working days ago. What happens now?",
+     "needs": [
+      "We trace it with the courier"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Late or lost. If your order has not arrived 3 working days after the date we gave you, write to us with your order number. We trace it with the courier. If it has not been found 5 working days later, we send the order again or refund you in full, whichever you prefer. You can always cancel for a full refund if an order has not arrived within 30 days of the day you placed it."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Made to order. An item made to order, such as an engraved picture frame, takes up to 10 working days to make before we send it."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Changing an order. You can change the delivery address, or cancel an order, until it leaves us. After that, our returns policy applies."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "If your order has not arrived 3 working days after the date we gave you, you can write to us with your order number, and we will trace it with the courier. If it hasn't been found 5 working days later, we will send the order again or refund you in full, whichever you prefer. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 14,
+     "question": "How long does an engraved frame take before you send it?",
+     "needs": [
+      "takes up to 10 working days to make"
+     ],
+     "passages": [
+      {
+       "document": "delivery_policy.md",
+       "text": "Made to order. An item made to order, such as an engraved picture frame, takes up to 10 working days to make before we send it."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Personalised items. An item made to order, such as an engraved picture frame, cannot be returned unless it is faulty."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "How to claim. Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days, and we pay the postage both ways."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "An engraved frame takes up to 10 working days to make before we send it. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 15,
+     "question": "My desk lamp stopped working after 14 months. What can I do?",
+     "needs": [
+      "we repair it or replace it, free of charge"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > What is covered, and for how long. | Product | Guarantee | What it covers |\n|---|---|---|\n| Desk lamps and reading lights | 2 years | The switch, the cable and the fittings |\n| Floor lamps | 2 years | The switch, the cable, the fittings and the weighted base |\n| Shades | 1 year | The fabric and the wire frame of the shade |\n| Picture frames | 1 year | The wood, the glass and the fixings |\n| Bulbs | none | Bulbs wear out with use |"
+      }
+     ],
+     "found": true,
+     "place": 2,
+     "answer": "You can have it repaired or replaced free of charge, as every lamp comes with a two-year guarantee from the day it was delivered. [2]",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "id": 16,
+     "question": "How do I claim under the guarantee?",
+     "needs": [
+      "Write to us with your order number and a photo"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > How to claim. Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days. We pay the postage both ways."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "How to claim. Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days, and we pay the postage both ways."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "After the guarantee. When the guarantee has run out, you may still have rights under the law if an item was faulty when you bought it. Write to us and we will look at it."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Write to us with your order number and a photo or a short video of the fault. We answer within 2 working days, and we pay the postage both ways. [2]",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "id": 17,
+     "question": "Is the bulb covered by the guarantee?",
+     "needs": [
+      "The guarantee does not cover bulbs",
+      "Bulbs | none"
+     ],
+     "passages": [
+      {
+       "document": "guarantee.md",
+       "text": "What is not covered. The guarantee does not cover bulbs, which wear out with use. It does not cover damage from an accident, from water, or from a repair that we did not carry out."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > When the guarantee does not apply. The guarantee does not cover damage from an accident, from water, or from a repair that we did not carry out. It does not cover a lamp that was used with a bulb stronger than 9 watts."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > What is covered, and for how long. The guarantee starts on the day your order is delivered."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, the bulb is not covered by the guarantee. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 18,
+     "question": "I knocked a glass of water over my lamp and now it does not work. Does the guarantee cover that?",
+     "needs": [
+      "damage from an accident, from water"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > When the guarantee does not apply. The guarantee does not cover damage from an accident, from water, or from a repair that we did not carry out. It does not cover a lamp that was used with a bulb stronger than 9 watts."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "What is not covered. The guarantee does not cover bulbs, which wear out with use. It does not cover damage from an accident, from water, or from a repair that we did not carry out."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, the guarantee does not cover damage from water. [2]",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "id": 19,
+     "question": "The glass of my picture frame cracked by itself after eight months. Is that covered?",
+     "needs": [
+      "one-year guarantee against faults in the wood, the glass and the fixings",
+      "Picture frames | 1 year"
+     ],
+     "passages": [
+      {
+       "document": "guarantee.md",
+       "text": "One year on frames. Every picture frame has a one-year guarantee against faults in the wood, the glass and the fixings."
+      },
+      {
+       "document": "handbook.md",
+       "text": "2. Looking after your frame > Glass. Clean the glass with a damp cloth, then dry it at once. Do not spray cleaner on the frame, because it runs under the glass and marks the mount."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > What is covered, and for how long. | Product | Guarantee | What it covers |\n|---|---|---|\n| Desk lamps and reading lights | 2 years | The switch, the cable and the fittings |\n| Floor lamps | 2 years | The switch, the cable, the fittings and the weighted base |\n| Shades | 1 year | The fabric and the wire frame of the shade |\n| Picture frames | 1 year | The wood, the glass and the fixings |\n| Bulbs | none | Bulbs wear out with use |"
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "Yes, the glass is covered under the one-year guarantee for picture frames, which includes faults in the glass, wood, and fixings. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 20,
+     "question": "Does registering give a longer guarantee on a lamp I bought in the sale?",
+     "needs": [
+      "it does not apply to a lamp bought in a sale"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. Register a lamp with us within 30 days of its delivery, and the guarantee on that lamp is one year longer than the table above says. You register by replying to your order confirmation with the word \"register\"."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, registering does not give a longer guarantee on a lamp bought in a sale. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 21,
+     "question": "Which bulb fits the reading light?",
+     "needs": [
+      "Reading lights take the smaller E14 base"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > What is covered, and for how long. | Product | Guarantee | What it covers |\n|---|---|---|\n| Desk lamps and reading lights | 2 years | The switch, the cable and the fittings |\n| Floor lamps | 2 years | The switch, the cable, the fittings and the weighted base |\n| Shades | 1 year | The fabric and the wire frame of the shade |\n| Picture frames | 1 year | The wood, the glass and the fixings |\n| Bulbs | none | Bulbs wear out with use |"
+      },
+      {
+       "document": "guarantee.md",
+       "text": "What is not covered. The guarantee does not cover bulbs, which wear out with use. It does not cover damage from an accident, from water, or from a repair that we did not carry out."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "The reading light takes a smaller E14 base bulb. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 22,
+     "question": "Can I use my lamp in the garden?",
+     "needs": [
+      "Do not use them in a bathroom, in a garden"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Where to use it. Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Cleaning. Unplug the lamp before you clean it. Wipe brass and steel with a dry, soft cloth. Do not use polish on brass: it takes off the lacquer. A fabric shade can be brushed with a clean, dry paintbrush."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, you should not use your lamp in the garden because it is for indoor use only and can get wet. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 23,
+     "question": "How many fixings does a wide frame need?",
+     "needs": [
+      "A wider frame needs two fixings"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "2. Looking after your frame > Hanging. A frame up to 50 cm wide hangs from one fixing. A wider frame needs two fixings, one near each end. The fixings in the box are for brick and plaster walls. For a hollow wall, buy fixings made for hollow walls."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "One year on frames. Every picture frame has a one-year guarantee against faults in the wood, the glass and the fixings."
+      },
+      {
+       "document": "handbook.md",
+       "text": "5. Spare parts. We keep spare shades, switches and fixings for at least five years after a product is last sold. Write to us with the name of the product, and we tell you the price and how long it takes."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "A wider frame needs two fixings, one near each end. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 24,
+     "question": "What does a new cable cost once the guarantee has run out?",
+     "needs": [
+      "a fixed fee of £18"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "After the guarantee. When the guarantee has run out, you may still have rights under the law if an item was faulty when you bought it. Write to us and we will look at it."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > What is covered, and for how long. | Product | Guarantee | What it covers |\n|---|---|---|\n| Desk lamps and reading lights | 2 years | The switch, the cable and the fittings |\n| Floor lamps | 2 years | The switch, the cable, the fittings and the weighted base |\n| Shades | 1 year | The fabric and the wire frame of the shade |\n| Picture frames | 1 year | The wood, the glass and the fixings |\n| Bulbs | none | Bulbs wear out with use |"
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "A new cable costs a fixed fee of £18, postage included, once the guarantee has run out. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 25,
+     "question": "Can I polish a brass lamp?",
+     "needs": [
+      "Do not use polish on brass"
+     ],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Cleaning. Unplug the lamp before you clean it. Wipe brass and steel with a dry, soft cloth. Do not use polish on brass: it takes off the lacquer. A fabric shade can be brushed with a clean, dry paintbrush."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Where to use it. Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet."
+      },
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      }
+     ],
+     "found": true,
+     "place": 1,
+     "answer": "No, you should not polish a brass lamp because it takes off the lacquer. [1]",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "id": 26,
+     "question": "The frame is a present for my sister. Do you offer gift wrapping?",
+     "needs": [],
+     "passages": [
+      {
+       "document": "returns_policy.md",
+       "text": "Exchanges. We do not swap one item for another. Return the one you have for a refund, and order the one you want."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Personalised items. An item made to order, such as an engraved picture frame, cannot be returned unless it is faulty."
+      },
+      {
+       "document": "handbook.md",
+       "text": "2. Looking after your frame > Hanging. A frame up to 50 cm wide hangs from one fixing. A wider frame needs two fixings, one near each end. The fixings in the box are for brick and plaster walls. For a hollow wall, buy fixings made for hollow walls."
+      }
+     ],
+     "found": null,
+     "place": null,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 27,
+     "question": "I found the same desk lamp cheaper at another shop. Will you match the price?",
+     "needs": [],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Bulbs. Every lamp is sent with one bulb. Desk lamps and floor lamps take a screw bulb with an E27 base. Reading lights take the smaller E14 base. Use an LED bulb of 9 watts or less. A stronger bulb can scorch the shade."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Exchanges. We do not swap one item for another. Return the one you have for a refund, and order the one you want."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      }
+     ],
+     "found": null,
+     "place": null,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 28,
+     "question": "Can I pay for a lamp in three monthly instalments?",
+     "needs": [],
+     "passages": [
+      {
+       "document": "guarantee.md",
+       "text": "Two years on lamps. Every lamp we sell has a two-year guarantee, counted from the day it was delivered. If it stops working in that time, we repair it or replace it, free of charge. If we can do neither, we refund you in full."
+      },
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      }
+     ],
+     "found": null,
+     "place": null,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 29,
+     "question": "Do you have a shop where I can look at the lamps before I buy one?",
+     "needs": [],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "1. Looking after your lamp > Where to use it. Our lamps are made for indoor use. Do not use them in a bathroom, in a garden, or anywhere they can get wet."
+      },
+      {
+       "document": "guarantee.md",
+       "text": "After the guarantee. When the guarantee has run out, you may still have rights under the law if an item was faulty when you bought it. Write to us and we will look at it."
+      },
+      {
+       "document": "handbook.md",
+       "text": "4. Repairs after the guarantee. When the guarantee has run out, we still repair our own lamps. A new switch or a new cable costs a fixed fee of £18, postage included. We do not repair shades or frames, but we sell spare glass for every frame we have made since 2022."
+      }
+     ],
+     "found": null,
+     "place": null,
+     "answer": "Not enough evidence.",
+     "cites": []
+    },
+    {
+     "id": 30,
+     "question": "I need ten frames for my office. Is there a discount for an order that size?",
+     "needs": [],
+     "passages": [
+      {
+       "document": "handbook.md",
+       "text": "3. The guarantee > A longer guarantee if you register. This longer guarantee is for lamps only. It does not apply to shades or picture frames, and it does not apply to a lamp bought in a sale."
+      },
+      {
+       "document": "returns_policy.md",
+       "text": "Personalised items. An item made to order, such as an engraved picture frame, cannot be returned unless it is faulty."
+      },
+      {
+       "document": "delivery_policy.md",
+       "text": "Changing an order. You can change the delivery address, or cancel an order, until it leaves us. After that, our returns policy applies."
+      }
+     ],
+     "found": null,
+     "place": null,
+     "answer": "Not enough evidence.",
+     "cites": []
+    }
+   ]
+  }
+ }
+}
