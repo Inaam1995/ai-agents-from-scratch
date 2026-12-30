@@ -79,8 +79,8 @@ services:
       retries: 60
 
   # A larger open model that can hold a conversation: it writes the answers that episode 13
-  # measures. Qwen3-4B-Instruct-2507 (Apache-2.0) is a download of 2.5 GB and needs about 4 GB of
-  # memory, so it has a profile of its own too:
+  # measures, and episodes 14 and 15 run on it. Qwen3-4B-Instruct-2507 (Apache-2.0) is a download
+  # of 2.5 GB and needs about 4 GB of memory, so it has a profile of its own too:
   #   docker compose --profile chat run --rm examples python R8-measuring-rag/measure.py
   # --parallel 1 gives the whole window of 8,192 tokens to one conversation at a time. Docker
   # refuses more CPUs than the computer has, so with fewer than 6, lower --threads and cpus.

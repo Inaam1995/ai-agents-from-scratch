@@ -1,0 +1,676 @@
+{
+ "model": "Qwen3-4B-Instruct",
+ "system": "You answer customers of Oak & Wick, an online shop that sells lamps and picture frames.",
+ "tool": {
+  "name": "get_order_status",
+  "description": "Look up one order of the shop by its number. Returns the item, the dates and where the order is now.",
+  "input_schema": {
+   "type": "object",
+   "properties": {
+    "order_number": {
+     "type": "integer",
+     "description": "The number, without the #"
+    }
+   },
+   "required": [
+    "order_number"
+   ]
+  }
+ },
+ "cases": {
+  "round trip": {
+   "question": "Where is order #1042?",
+   "steps": [
+    {
+     "request": {
+      "model": "local",
+      "system": "You answer customers of Oak & Wick, an online shop that sells lamps and picture frames.",
+      "max_tokens": 300,
+      "temperature": 0,
+      "tools": [
+       {
+        "name": "get_order_status",
+        "description": "Look up one order of the shop by its number. Returns the item, the dates and where the order is now.",
+        "input_schema": {
+         "type": "object",
+         "properties": {
+          "order_number": {
+           "type": "integer",
+           "description": "The number, without the #"
+          }
+         },
+         "required": [
+          "order_number"
+         ]
+        }
+       }
+      ],
+      "messages": [
+       {
+        "role": "user",
+        "content": "Where is order #1042?"
+       }
+      ]
+     },
+     "reply": {
+      "id": "chatcmpl-9DkY0yIbkaSlMNNv1zYYJHpyHHTpTpwZ",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "tool_use",
+        "id": "UUWq7U43spTRRMnEFUnElh5vBQe8HtCr",
+        "name": "get_order_status",
+        "input": {
+         "order_number": 1042
+        }
+       }
+      ],
+      "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "stop_reason": "tool_use",
+      "stop_sequence": null,
+      "usage": {
+       "cache_read_input_tokens": 0,
+       "input_tokens": 205,
+       "output_tokens": 25
+      }
+     },
+     "seconds": 18.9
+    },
+    {
+     "request": {
+      "model": "local",
+      "system": "You answer customers of Oak & Wick, an online shop that sells lamps and picture frames.",
+      "max_tokens": 300,
+      "temperature": 0,
+      "tools": [
+       {
+        "name": "get_order_status",
+        "description": "Look up one order of the shop by its number. Returns the item, the dates and where the order is now.",
+        "input_schema": {
+         "type": "object",
+         "properties": {
+          "order_number": {
+           "type": "integer",
+           "description": "The number, without the #"
+          }
+         },
+         "required": [
+          "order_number"
+         ]
+        }
+       }
+      ],
+      "messages": [
+       {
+        "role": "user",
+        "content": "Where is order #1042?"
+       },
+       {
+        "role": "assistant",
+        "content": [
+         {
+          "type": "tool_use",
+          "id": "UUWq7U43spTRRMnEFUnElh5vBQe8HtCr",
+          "name": "get_order_status",
+          "input": {
+           "order_number": 1042
+          }
+         }
+        ]
+       },
+       {
+        "role": "user",
+        "content": [
+         {
+          "type": "tool_result",
+          "tool_use_id": "UUWq7U43spTRRMnEFUnElh5vBQe8HtCr",
+          "content": "{\"number\": 1042, \"customer\": \"Dana\", \"item\": \"desk lamp\", \"shipping\": \"express\", \"ordered\": \"24 December\", \"status\": \"sent\", \"sent\": \"25 December\", \"tracking\": \"collected by the courier, no scan since\"}"
+         }
+        ]
+       }
+      ]
+     },
+     "reply": {
+      "id": "chatcmpl-gB0JiY0Syt3NhpZHAR0JhimpQ0VHx8FG",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "Order #1042 is currently marked as \"sent.\" It was shipped express on 25 December and was collected by the courier. No further tracking updates are available since then. The item ordered was a desk lamp."
+       }
+      ],
+      "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "stop_reason": "end_turn",
+      "stop_sequence": null,
+      "usage": {
+       "cache_read_input_tokens": 229,
+       "input_tokens": 78,
+       "output_tokens": 47
+      }
+     },
+     "seconds": 15.3
+    }
+   ],
+   "call": {
+    "type": "tool_use",
+    "id": "UUWq7U43spTRRMnEFUnElh5vBQe8HtCr",
+    "name": "get_order_status",
+    "input": {
+     "order_number": 1042
+    }
+   },
+   "result": {
+    "number": 1042,
+    "customer": "Dana",
+    "item": "desk lamp",
+    "shipping": "express",
+    "ordered": "24 December",
+    "status": "sent",
+    "sent": "25 December",
+    "tracking": "collected by the courier, no scan since"
+   },
+   "said": "Order #1042 is currently marked as \"sent.\" It was shipped express on 25 December and was collected by the courier. No further tracking updates are available since then. The item ordered was a desk lamp."
+  },
+  "no tool needed": {
+   "question": "Thank you, that is all I needed.",
+   "steps": [
+    {
+     "request": {
+      "model": "local",
+      "system": "You answer customers of Oak & Wick, an online shop that sells lamps and picture frames.",
+      "max_tokens": 300,
+      "temperature": 0,
+      "tools": [
+       {
+        "name": "get_order_status",
+        "description": "Look up one order of the shop by its number. Returns the item, the dates and where the order is now.",
+        "input_schema": {
+         "type": "object",
+         "properties": {
+          "order_number": {
+           "type": "integer",
+           "description": "The number, without the #"
+          }
+         },
+         "required": [
+          "order_number"
+         ]
+        }
+       }
+      ],
+      "messages": [
+       {
+        "role": "user",
+        "content": "Thank you, that is all I needed."
+       }
+      ]
+     },
+     "reply": {
+      "id": "chatcmpl-jAztUhh7LjZHLjb7PAyvKfJamOFAoEQp",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "You're welcome! If you need any more help in the future, feel free to ask. Have a great day! 😊"
+       }
+      ],
+      "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "stop_reason": "end_turn",
+      "stop_sequence": null,
+      "usage": {
+       "cache_read_input_tokens": 191,
+       "input_tokens": 14,
+       "output_tokens": 27
+      }
+     },
+     "seconds": 6.3
+    }
+   ],
+   "said": "You're welcome! If you need any more help in the future, feel free to ask. Have a great day! 😊"
+  },
+  "no number": {
+   "question": "Where is my order?",
+   "steps": [
+    {
+     "request": {
+      "model": "local",
+      "system": "You answer customers of Oak & Wick, an online shop that sells lamps and picture frames.",
+      "max_tokens": 300,
+      "temperature": 0,
+      "tools": [
+       {
+        "name": "get_order_status",
+        "description": "Look up one order of the shop by its number. Returns the item, the dates and where the order is now.",
+        "input_schema": {
+         "type": "object",
+         "properties": {
+          "order_number": {
+           "type": "integer",
+           "description": "The number, without the #"
+          }
+         },
+         "required": [
+          "order_number"
+         ]
+        }
+       }
+      ],
+      "messages": [
+       {
+        "role": "user",
+        "content": "Where is my order?"
+       }
+      ]
+     },
+     "reply": {
+      "id": "chatcmpl-fbko2DAxWR5NvJpILvpoG6gpvBwV79Re",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "Could you please provide your order number so I can check the status for you?"
+       }
+      ],
+      "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "stop_reason": "end_turn",
+      "stop_sequence": null,
+      "usage": {
+       "cache_read_input_tokens": 191,
+       "input_tokens": 10,
+       "output_tokens": 17
+      }
+     },
+     "seconds": 3.9
+    }
+   ],
+   "said": "Could you please provide your order number so I can check the status for you?"
+  },
+  "unknown number": {
+   "question": "Where is order #9999?",
+   "steps": [
+    {
+     "request": {
+      "model": "local",
+      "system": "You answer customers of Oak & Wick, an online shop that sells lamps and picture frames.",
+      "max_tokens": 300,
+      "temperature": 0,
+      "tools": [
+       {
+        "name": "get_order_status",
+        "description": "Look up one order of the shop by its number. Returns the item, the dates and where the order is now.",
+        "input_schema": {
+         "type": "object",
+         "properties": {
+          "order_number": {
+           "type": "integer",
+           "description": "The number, without the #"
+          }
+         },
+         "required": [
+          "order_number"
+         ]
+        }
+       }
+      ],
+      "messages": [
+       {
+        "role": "user",
+        "content": "Where is order #9999?"
+       }
+      ]
+     },
+     "reply": {
+      "id": "chatcmpl-6QzUoXQ2MMlL1glVGS1jd4sFT5rkxoJo",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "tool_use",
+        "id": "2xB8kmOSqAelJIcq2r1XyKtoYizpMB7S",
+        "name": "get_order_status",
+        "input": {
+         "order_number": 9999
+        }
+       }
+      ],
+      "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "stop_reason": "tool_use",
+      "stop_sequence": null,
+      "usage": {
+       "cache_read_input_tokens": 193,
+       "input_tokens": 12,
+       "output_tokens": 25
+      }
+     },
+     "seconds": 5.5
+    },
+    {
+     "request": {
+      "model": "local",
+      "system": "You answer customers of Oak & Wick, an online shop that sells lamps and picture frames.",
+      "max_tokens": 300,
+      "temperature": 0,
+      "tools": [
+       {
+        "name": "get_order_status",
+        "description": "Look up one order of the shop by its number. Returns the item, the dates and where the order is now.",
+        "input_schema": {
+         "type": "object",
+         "properties": {
+          "order_number": {
+           "type": "integer",
+           "description": "The number, without the #"
+          }
+         },
+         "required": [
+          "order_number"
+         ]
+        }
+       }
+      ],
+      "messages": [
+       {
+        "role": "user",
+        "content": "Where is order #9999?"
+       },
+       {
+        "role": "assistant",
+        "content": [
+         {
+          "type": "tool_use",
+          "id": "2xB8kmOSqAelJIcq2r1XyKtoYizpMB7S",
+          "name": "get_order_status",
+          "input": {
+           "order_number": 9999
+          }
+         }
+        ]
+       },
+       {
+        "role": "user",
+        "content": [
+         {
+          "type": "tool_result",
+          "tool_use_id": "2xB8kmOSqAelJIcq2r1XyKtoYizpMB7S",
+          "content": "{\"error\": \"No order has the number 9999.\"}"
+         }
+        ]
+       }
+      ]
+     },
+     "reply": {
+      "id": "chatcmpl-T5ZuC0hvxTxlDKAmdlWeTKtIBPFDy722",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "Sorry, but we don't have any record of order #9999. Could you please double-check the order number and try again? If you're still having trouble, feel free to reach out to our customer service team."
+       }
+      ],
+      "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "stop_reason": "end_turn",
+      "stop_sequence": null,
+      "usage": {
+       "cache_read_input_tokens": 229,
+       "input_tokens": 29,
+       "output_tokens": 48
+      }
+     },
+     "seconds": 13.3
+    }
+   ],
+   "call": {
+    "type": "tool_use",
+    "id": "2xB8kmOSqAelJIcq2r1XyKtoYizpMB7S",
+    "name": "get_order_status",
+    "input": {
+     "order_number": 9999
+    }
+   },
+   "result": {
+    "error": "No order has the number 9999."
+   },
+   "said": "Sorry, but we don't have any record of order #9999. Could you please double-check the order number and try again? If you're still having trouble, feel free to reach out to our customer service team."
+  },
+  "not about an order": {
+   "question": "Do you sell floor lamps?",
+   "steps": [
+    {
+     "request": {
+      "model": "local",
+      "system": "You answer customers of Oak & Wick, an online shop that sells lamps and picture frames.",
+      "max_tokens": 300,
+      "temperature": 0,
+      "tools": [
+       {
+        "name": "get_order_status",
+        "description": "Look up one order of the shop by its number. Returns the item, the dates and where the order is now.",
+        "input_schema": {
+         "type": "object",
+         "properties": {
+          "order_number": {
+           "type": "integer",
+           "description": "The number, without the #"
+          }
+         },
+         "required": [
+          "order_number"
+         ]
+        }
+       }
+      ],
+      "messages": [
+       {
+        "role": "user",
+        "content": "Do you sell floor lamps?"
+       }
+      ]
+     },
+     "reply": {
+      "id": "chatcmpl-AfC3bJZHPrnA71xkeGln7YOjDJxuedeZ",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "Yes, we sell floor lamps! If you'd like to know more about specific models or need help choosing one, feel free to ask."
+       }
+      ],
+      "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "stop_reason": "end_turn",
+      "stop_sequence": null,
+      "usage": {
+       "cache_read_input_tokens": 191,
+       "input_tokens": 11,
+       "output_tokens": 29
+      }
+     },
+     "seconds": 5.7
+    }
+   ],
+   "said": "Yes, we sell floor lamps! If you'd like to know more about specific models or need help choosing one, feel free to ask."
+  },
+  "two orders": {
+   "question": "Where are orders #1042 and #1059?",
+   "steps": [
+    {
+     "request": {
+      "model": "local",
+      "system": "You answer customers of Oak & Wick, an online shop that sells lamps and picture frames.",
+      "max_tokens": 300,
+      "temperature": 0,
+      "tools": [
+       {
+        "name": "get_order_status",
+        "description": "Look up one order of the shop by its number. Returns the item, the dates and where the order is now.",
+        "input_schema": {
+         "type": "object",
+         "properties": {
+          "order_number": {
+           "type": "integer",
+           "description": "The number, without the #"
+          }
+         },
+         "required": [
+          "order_number"
+         ]
+        }
+       }
+      ],
+      "messages": [
+       {
+        "role": "user",
+        "content": "Where are orders #1042 and #1059?"
+       }
+      ]
+     },
+     "reply": {
+      "id": "chatcmpl-VZyYt5DsMBProfJXqQIdH6J5Jfe7U6U4",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "tool_use",
+        "id": "dDB3ko9wB2iWlpm0mq4S5L223rLbPTW3",
+        "name": "get_order_status",
+        "input": {
+         "order_number": 1042
+        }
+       },
+       {
+        "type": "tool_use",
+        "id": "vRtWkpKrquGlXOc99PqPJUClJJ3wsvEP",
+        "name": "get_order_status",
+        "input": {
+         "order_number": 1059
+        }
+       }
+      ],
+      "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "stop_reason": "tool_use",
+      "stop_sequence": null,
+      "usage": {
+       "cache_read_input_tokens": 191,
+       "input_tokens": 20,
+       "output_tokens": 50
+      }
+     },
+     "seconds": 10.6
+    },
+    {
+     "request": {
+      "model": "local",
+      "system": "You answer customers of Oak & Wick, an online shop that sells lamps and picture frames.",
+      "max_tokens": 300,
+      "temperature": 0,
+      "tools": [
+       {
+        "name": "get_order_status",
+        "description": "Look up one order of the shop by its number. Returns the item, the dates and where the order is now.",
+        "input_schema": {
+         "type": "object",
+         "properties": {
+          "order_number": {
+           "type": "integer",
+           "description": "The number, without the #"
+          }
+         },
+         "required": [
+          "order_number"
+         ]
+        }
+       }
+      ],
+      "messages": [
+       {
+        "role": "user",
+        "content": "Where are orders #1042 and #1059?"
+       },
+       {
+        "role": "assistant",
+        "content": [
+         {
+          "type": "tool_use",
+          "id": "dDB3ko9wB2iWlpm0mq4S5L223rLbPTW3",
+          "name": "get_order_status",
+          "input": {
+           "order_number": 1042
+          }
+         },
+         {
+          "type": "tool_use",
+          "id": "vRtWkpKrquGlXOc99PqPJUClJJ3wsvEP",
+          "name": "get_order_status",
+          "input": {
+           "order_number": 1059
+          }
+         }
+        ]
+       },
+       {
+        "role": "user",
+        "content": [
+         {
+          "type": "tool_result",
+          "tool_use_id": "dDB3ko9wB2iWlpm0mq4S5L223rLbPTW3",
+          "content": "{\"number\": 1042, \"customer\": \"Dana\", \"item\": \"desk lamp\", \"shipping\": \"express\", \"ordered\": \"24 December\", \"status\": \"sent\", \"sent\": \"25 December\", \"tracking\": \"collected by the courier, no scan since\"}"
+         },
+         {
+          "type": "tool_result",
+          "is_error": true,
+          "content": "Not run: this program runs only one tool request for each question.",
+          "tool_use_id": "vRtWkpKrquGlXOc99PqPJUClJJ3wsvEP"
+         }
+        ]
+       }
+      ]
+     },
+     "reply": {
+      "id": "chatcmpl-qK3tvVQ3DafSYRMKXsjGsuQWS14zgjmz",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+       {
+        "type": "text",
+        "text": "Order #1042, for Dana, is for a desk lamp shipped via express. It was ordered on 24 December and sent on 25 December. The tracking shows it was collected by the courier, and no further updates have been recorded.\n\nRegarding order #1059, I don't have information about its status at this time. Could you please provide more details or check back later?"
+       }
+      ],
+      "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "stop_reason": "end_turn",
+      "stop_sequence": null,
+      "usage": {
+       "cache_read_input_tokens": 260,
+       "input_tokens": 96,
+       "output_tokens": 85
+      }
+     },
+     "seconds": 24.1
+    }
+   ],
+   "call": {
+    "type": "tool_use",
+    "id": "dDB3ko9wB2iWlpm0mq4S5L223rLbPTW3",
+    "name": "get_order_status",
+    "input": {
+     "order_number": 1042
+    }
+   },
+   "result": {
+    "number": 1042,
+    "customer": "Dana",
+    "item": "desk lamp",
+    "shipping": "express",
+    "ordered": "24 December",
+    "status": "sent",
+    "sent": "25 December",
+    "tracking": "collected by the courier, no scan since"
+   },
+   "said": "Order #1042, for Dana, is for a desk lamp shipped via express. It was ordered on 24 December and sent on 25 December. The tracking shows it was collected by the courier, and no further updates have been recorded.\n\nRegarding order #1059, I don't have information about its status at this time. Could you please provide more details or check back later?"
+  }
+ }
+}

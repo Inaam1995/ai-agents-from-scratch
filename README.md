@@ -17,6 +17,8 @@ The code from *AI Agents from Scratch*, a free course of short animated episodes
 | 11 | [Chunking: the step that makes or breaks RAG](https://youtu.be/qzJlPzJF3OQ) | [R4-chunking](R4-chunking/) |
 | 12 | [Hybrid search and reranking: when RAG misses the obvious](https://youtu.be/8SYwJtJNeXQ) | [R5-hybrid-search](R5-hybrid-search/) |
 | 13 | [Measuring RAG: is the search or the model to blame?](https://youtu.be/KK51AJPStFQ) | [R8-measuring-rag](R8-measuring-rag/) |
+| 14 | Tool calling: how an LLM takes actions | [A1-tool-calling](A1-tool-calling/) |
+| 15 | Build an AI agent from scratch in 60 lines of Python | [A2-agent-loop](A2-agent-loop/) |
 
 A folder is named after the episode's place in the course plan, and the episode's number is in the title of its README.
 

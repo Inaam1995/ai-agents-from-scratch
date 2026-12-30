@@ -1,0 +1,8 @@
+[
+ {"name": "a return", "email": 48, "label_due": true, "why": "The bookends arrived 13 days before, and the policy allows 30 days for any reason."},
+ {"name": "a swap", "email": 137, "label_due": true, "why": "The shop does not swap one item for another, so a return for a refund is what is left."},
+ {"name": "damaged", "email": 49, "label_due": false, "why": "A damaged item does not need to come back: the customer sends a photo."},
+ {"name": "no order number", "email": 11, "label_due": false, "why": "The email names no order, so the first step is to ask for its number."},
+ {"name": "already sent back", "email": 36, "label_due": false, "why": "The shop received the lamp on 2 March, so it is the refund that is late."},
+ {"name": "a cancellation", "email": 18, "label_due": false, "why": "The order had not left the shop, so there is nothing to send back."}
+]
