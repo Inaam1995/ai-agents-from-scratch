@@ -15,8 +15,8 @@ The code from *AI Agents from Scratch*, a free course of short animated episodes
 | 9 | [Embeddings: how a computer knows "money back" means "refund"](https://youtu.be/E0ScIjjwTpA) | [R1-embeddings](R1-embeddings/) |
 | 10 | [RAG explained in one picture: answers from your own documents](https://youtu.be/Wx9QV4IOaCY) | [R2-rag](R2-rag/) |
 | 11 | [Chunking: the step that makes or breaks RAG](https://youtu.be/qzJlPzJF3OQ) | [R4-chunking](R4-chunking/) |
-| 12 | Hybrid search and reranking: when RAG misses the obvious | [R5-hybrid-search](R5-hybrid-search/) |
-| 13 | Measuring RAG: is the search or the model to blame? | [R8-measuring-rag](R8-measuring-rag/) |
+| 12 | [Hybrid search and reranking: when RAG misses the obvious](https://youtu.be/8SYwJtJNeXQ) | [R5-hybrid-search](R5-hybrid-search/) |
+| 13 | [Measuring RAG: is the search or the model to blame?](https://youtu.be/KK51AJPStFQ) | [R8-measuring-rag](R8-measuring-rag/) |
 
 A folder is named after the episode's place in the course plan, and the episode's number is in the title of its README.
 
