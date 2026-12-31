@@ -60,7 +60,7 @@ Every email took three requests. In the first reply the model asked for two or t
 
 **The limit was never near.** The loop stops after eight requests. No run needed more than three.
 
-## Nine things that are not obvious
+## Ten things that are not obvious
 
 - **A reply that asks for no tool ends the loop, whatever its reason.** `agent` stops on any `stop_reason` other than `tool_use`. That is usually the model's answer, `end_turn`, but a reply cut off at `max_tokens` (500 here) would stop it too, and so would a refusal. A real program checks the reason. In this run 12 replies stopped at `tool_use` and 6 at `end_turn`, and the longest was 248 tokens, so none was cut off.
 - **Two tools in one reply.** The model often asks for several tools at once. The loop runs each and sends all the results back in one message, one result for each request, which is what Anthropic's page on handling tool calls asks for.
@@ -71,5 +71,6 @@ Every email took three requests. In the first reply the model asked for two or t
 - **What was due is an agent's reading.** `label_due` in `../shop/desk_cases.json` was written from the shop's policies after the first trial runs. Read the six before trusting the count.
 - **The step limit is checked without the model.** The last lines of `returns_desk.py` swap the request for one that asks for a tool every time, and check that the loop stops after eight.
 - **Two runs gave the same replies, word for word.** At a temperature of 0, with the emails in the same order, the second and third full runs saved the same tool requests and the same replies. Only the seconds differed.
+- **A first run words one reply differently.** In the saved run the model had the instructions and the tools in its cache already, 419 tokens, from the run before. When it reads them for the first time, its reply to Kofi has other words and no invented address. That happened in three tries of three on 31 December 2026, and once another email had gone before his, Kofi got the saved reply again, word for word, in two tries of two. In a whole first run, the tool requests and the other five replies were the same. So run the program twice, with the model left running in between, to see what the video shows.
 
 `returns_desk.py` ends with its checks: `agent.py` is 60 lines, every request is longer than the one before it, Kofi's order was looked up and a label made for it, the link to that label is in his reply, and the loop stops at its limit.
